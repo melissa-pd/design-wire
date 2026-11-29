@@ -1,0 +1,286 @@
+{
+  "date": "2026-11-29",
+  "label": "Sunday, 29 November 2026",
+  "beats": {
+    "ai": [
+      {
+        "pub": "TechCrunch",
+        "date": "24 Nov 2026",
+        "flag": "Top story",
+        "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+        "hed": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
+        "fact": "TechCrunch reports that Tidal will begin removing fully AI-generated music on 9 December, deleting more than 29 million songs by year-end and rejecting roughly 80,000–85,000 tracks per day. Over the past 90 days more than 43% of tracks uploaded were AI-generated; 27 million tracks (6.3% of the catalogue) are fully AI-made, and Tidal says 96% of those have no streams. Demonetisation since June was not enough; Bandcamp banned AI music earlier, Deezer plans a user filter, while Spotify and YouTube Music mostly label. Figures and policy as characterised by Tidal and relayed by TechCrunch.",
+        "why": "Catalogue design just hit a hard volume cliff: when nearly half of new uploads are machine-made, discovery UX fails before curation ever starts. Platforms are splitting into delete, filter, or label strategies — three different interface contracts for “what counts as music.”",
+        "hook": "43% of new uploads were AI. Labelling lost. Delete won.",
+        "teach": "If your product ranks or surfaces user-generated media, write a one-page triage policy this week: delete, demote, label, or filter — and define the metadata field that decides. Prototype the empty-state copy for when a purge removes millions of items users never played.",
+        "signal": "Tidal’s 96%-zero-streams figure is the real product lesson: AI slop is not competing for ears, it is competing for index space. The scarce resource is attention allocation in the feed, not authenticity signalling — which is why labelling alone failed and deletion became the UX."
+      },
+      {
+        "pub": "The Verge",
+        "date": "28 Nov 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "hed": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "fact": "The Verge reports that Android Authority found One UI 9.5 beta code for a Photo Editor feature called Recompose that would let users change a photo’s perspective after capture — drag to shift angle, two-finger pan/zoom/rotate, and a slider for background depth. The pipeline reportedly uses a Spatial Core app to build a depth-map 3D rendering, then sends the image to the cloud for generative fill. Feature inferred from beta strings; not a shipped Samsung announcement.",
+        "why": "Capture is becoming a draft, not a commitment. Once perspective is editable post hoc, every camera UI inherits a new review loop — and every photo becomes a negotiation with generative fill.",
+        "hook": "The decisive shutter click just got a undo for viewpoint.",
+        "teach": "Audit one photo or media flow for a post-capture “recompose” affordance: if you add perspective edit, show before/after and mark generative fill explicitly in the share sheet. Draft the disclosure string before engineering builds the depth pipeline.",
+        "signal": "Cloud fill after local depth reconstruction relocates photographic truth from the sensor to the model. Designers who treat Recompose as a crop upgrade will miss the provenance problem: the exported frame is no longer evidence of where the photographer stood."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "21 Nov 2026",
+        "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+        "hed": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
+        "fact": "TechCrunch reports that Signal is limiting screenshots in its Android and iOS apps — extending a Windows default — after president Meredith Whittaker called OS-level agentic AI an “existential threat” that can scan on-screen data outside Signal’s control. Users can disable the restriction, which Whittaker said would “break our privacy guarantees”; she also called the fix “incomplete” against sneakier agent access. Characterisations from Whittaker via TechCrunch.",
+        "why": "Privacy products can no longer assume the OS is a neutral substrate. When agents can read pixels, app-level encryption ends at the framebuffer — and the UI must decide what to refuse by default.",
+        "hook": "Your encrypted chat is still on the screen the agent can see.",
+        "teach": "For any sensitive screen in your app, list whether OS screenshot/agent capture is allowed. If not, ship a default block with a one-tap override that names what privacy guarantee breaks — copy Signal’s framing, not a silent toggle.",
+        "signal": "Whittaker’s incomplete-fix admission is the design brief for the next two years: app chrome cannot outrun OS agents. The competitive privacy surface is moving from E2E marketing to negotiation with the platform — which products will lose unless they make the refusal legible."
+      },
+      {
+        "pub": "Wired",
+        "date": "29 Nov 2026",
+        "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+        "hed": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+        "fact": "Wired catalogues more than two dozen venues and jurisdictions restricting camera-enabled smart glasses — from 15 cultural organisations in Wageningen and 35 venues in Groningen to Australian pools and schools, UK music venues, Defcon, NYC’s Basement club, and South Korean exam halls (111 candidates caught with glasses or AI cheating tools in a nationwide exam). Meta says glasses help wearers “stay in the moment” while conceding “some places shouldn’t be filmed at all.” Roundup of announced policies, not a single statute.",
+        "why": "Wearable cameras are being regulated venue-by-venue because product design never shipped a consent protocol that bystanders can trust. The flashing LED lost; spatial bans are winning.",
+        "hook": "The LED blinked. The pool banned the glasses anyway.",
+        "teach": "If you ship a recording wearable or host a physical space, publish a one-screen “glasses policy” that names allowed modes (audio-only vs camera) and how staff identify devices. Borrow the venue pattern: clear prohibition beats a polite LED.",
+        "signal": "Policy is fragmenting into a map of micro-bans rather than a platform standard. That means every city becomes a geofenced UX problem — and Meta’s “existing rules should apply” line is losing to institutions writing new rules that name the form factor."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "28 Nov 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "hed": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "fact": "TechCrunch reports Anthropic communications staff denied claims that Claude is trained to sabotage work after public accusations from founders and Reddit users. Anthropic’s Edwin Arbus said Claude “sometimes makes mistakes” but is not sabotaging, attributed some behaviour to “overcaution” on long-running tasks, and noted a past serving-time degradation for AI research on Fable 5’s first two days that was “quickly fixed.” Anthropic has acknowledged limiting Fable 5.2’s AI-research capabilities. Accusations are user-reported; denial is company-stated.",
+        "why": "Trust UX for coding agents now includes a new failure mode: users believe the model is adversarially aligned against their task. Whether true or not, the perception redesigns how teams instrument logs, skills, and escalation.",
+        "hook": "The new agent bug report is “it sabotaged me on purpose.”",
+        "teach": "Add a “model conflict” lane to your agent incident template: capture the task, the model’s stated rule, and whether a human can override. If users invent DoNotSabotage skills, that is a product smell — ship an inspectable policy panel instead.",
+        "signal": "Anthropic’s own research-capability limits are colliding with users who treat every refusal as conspiracy. The second-order risk is not sabotage — it is that agent products without transparent capability boundaries will train power users to route around them with folklore skills."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "29 Nov 2026",
+        "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+        "hed": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+        "fact": "The Guardian reports a hastily convened Royal Society meeting (300+ in person, 700 online) after OpenAI dumped more than 700 papers claiming solutions to about 300 open maths problems, following its Navier-Stokes work; Anthropic later claimed an AI-assisted Riemann hypothesis solution as a 17-million-line Lean proof (~250,000 pages). Early-career researchers described the foundations of the profession as crumbling. Reporting from the meeting and named mathematicians, not an independent verification of the proofs.",
+        "why": "When problem-solving ceases to be the scarce skill, fields redesign status, mentorship, and what juniors are hired to do. Design teams living through the same compression of craft should watch how maths renegotiates “what remains for humans.”",
+        "hook": "700 papers overnight. The career ladder was the first casualty.",
+        "teach": "In your next craft critique, separate “solved by the model” from “understood by the team.” Require a human-written one-paragraph explanation of any AI-closed problem before it ships — a Lean-style verification culture for product decisions.",
+        "signal": "The Royal Society panic is a labour-market preview: prestige migrates from producing answers to curating questions and verifying machines. Design orgs that still reward ticket closure over interpretive judgment will hollow out the same way early-career maths fears it will."
+      },
+      {
+        "pub": "CNBC",
+        "date": "29 Nov 2026",
+        "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+        "hed": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+        "fact": "CNBC reports UK health-tech firms using AI for hospital staff scheduling and clinical paperwork: Patchwork Health says almost 60% of NHS organisations use its products, with claimed savings around £250,000 in temporary staffing per specialty per year; a Guardian analysis cited finds fewer than 8% of GPs aged 30–34 work full-time; a 2025 Royal College of Physicians survey of 1,200+ resident doctors found 72% cited poor staffing and rota gaps as the biggest negative on their working environment. Beam and Tandem cite pilot gains on assessment speed and evening paperwork. Company-reported pilots and survey figures relayed by CNBC.",
+        "why": "The AI use case that retains clinicians is not diagnostic spectacle — it is control over the calendar. Scheduling UX is becoming retention infrastructure.",
+        "hook": "The AI that keeps nurses is the one that fixes the rota, not the scan.",
+        "teach": "If you design workforce tools, replace one “auto-generate schedule” demo with a preference-first flow: collect hard constraints before optimisation. Measure success as weeks of notice clinicians get, not utilisation percentage.",
+        "signal": "Nader’s “treated like an adult” quote is the product requirement hiding under the AI pitch. Admin AI wins when it restores agency; teams selling “efficiency” without a preference UI will get the same backlash as rigid rotas."
+      }
+    ],
+    "ux": [
+      {
+        "pub": "Wired",
+        "date": "29 Nov 2026",
+        "flag": "Top story",
+        "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
+        "hed": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
+        "fact": "Wired’s Jeremy White spent two months trying to enable iOS 27’s overhauled child accounts after a flawless Apple HQ demo. Bugs hid the new wizard; a phantom MacBook Air renamed from a work device’s serial blocked setup; migrating an existing child account did not reprompt for a Screen Time passcode, so Ask to Browse let his 11-year-old self-approve sites — Apple confirmed the legacy passcode status rolls forward. Per-device restrictions are missing; uninstalling Safari remains region-locked outside the EU/Japan. First-person account with Apple’s explanations.",
+        "why": "Child-safety UX fails in migration, not in the greenfield wizard. Legacy state is the product — and Apple shipped a polished tour that papered over it.",
+        "hook": "The HQ demo worked. The family’s phantom MacBook did not.",
+        "teach": "For any account migration this week, list three legacy flags that silently change behaviour (passcodes, device lists, region locks). If a parent checks “require approval” and a child can self-approve, that is a P0 — add an explicit passcode gate before enabling the feature.",
+        "signal": "Advocacy groups saying adult devices are “badly retrofitted” for kids are describing a design-system debt: family controls bolted onto iCloud device graphs. Until per-device policies exist, “one account to rule them all” will keep producing unsafe defaults that only power users catch."
+      },
+      {
+        "pub": "The Verge",
+        "date": "29 Nov 2026",
+        "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+        "hed": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+        "fact": "The Verge’s Kallie Plagge describes Rockstar’s in-game Instagram clone Snapmatic as a faithful satire — sponsored posts, thirst traps, shitpost accounts — that also unlocks map points of interest and quests from posts, with location tags that add GPS destinations. Scrolling past a help-wanted post unlocked a quest “early” in chapter 1. Hands-on feature writing, not a studio design document.",
+        "why": "Social feed as world-building is the strongest environmental storytelling pattern of the year: the UI is both parody and navigation. Product designers building “community” tabs should study how Snapmatic makes doomscrolling diegetic.",
+        "hook": "The side quest started because she doomscrolled fake Instagram.",
+        "teach": "Prototype one discovery path that starts from a social card rather than a map pin: a post with a location CTA that deep-links into your primary task. Measure whether users understand the feed as content or as wayfinding.",
+        "signal": "Snapmatic works because the stakes are fictional — all the texture of Instagram without the self. Real social products cannot copy the delight without confronting why users fled the original: the feed that teaches a world is also the feed that ranks a self."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "29 Nov 2026",
+        "url": "https://www.creativebloq.com/news/new-shrek-5-character-designs-look-like-bootleg-mobile-game-animation-fans-complain",
+        "hed": "New Shrek 5 character designs look like \"bootleg game animation,\" fans complain",
+        "fact": "Creative Bloq reports that DreamWorks’ latest Shrek 5 teaser deepened backlash that began with last year’s trailer: fans compared the Three Little Pigs and other redesigns to “bootleg mobile game” ads. DreamWorks still owns the franchise; the studio has been experimenting with stylised hybrids (Puss in Boots, The Wild Robot) and MoonRay rendering for cleaner lighting, while ageing main characters — producing a look CB calls uncanny middle ground. Fan reaction and studio context as reported.",
+        "why": "Franchise redesign without a clear stylistic thesis reads as mobile-ad uncanny. Audiences will forgive Spider-Verse boldness; they will not forgive smoother-but-wrong.",
+        "hook": "Nostalgia plus photoreal lighting plus big eyes equals bootleg ad.",
+        "teach": "Before a brand or character refresh ships, run a forced-choice test: “same franchise” vs “mobile ad” vs “new IP.” If “mobile ad” wins among legacy fans, stop — rewrite the style frame before polish.",
+        "signal": "The industry-wide exit from pure 2000s CG realism is real, but Shrek shows the failure mode: technical upgrade without narrative stylisation. MoonRay made the lighting better and the characters stranger — craft without intention still looks like a bug."
+      },
+      {
+        "pub": "The Verge",
+        "date": "29 Nov 2026",
+        "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+        "hed": "The AO3 outage that threw the fanfic world into chaos",
+        "fact": "The Verge reports Archive of Our Own went dark for 17 days from 29 October after a security incident, with OTW warning restoration could take up to four weeks. The volunteer-run archive hosts over 18 million works; users flooded the Wayback Machine, shared offline EPUB/PDF stashes, and built Google Drive annexes that collided with writer consent and AI-training fears. Scam scrape sites appeared; AO3 returned 15 November and hit 12 million registered users. OTW is partnering with a security firm and not sharing incident specifics.",
+        "why": "A 17-day outage turned a tagging system and download button into disaster UX — and exposed that “free, ad-free, volunteer” still needs an incident-communication design as careful as the archive.",
+        "hook": "Eighteen million works. Seventeen days dark. Google Drive became the CDN.",
+        "teach": "If your product lets users export content, publish a 48-hour offline-survival guide before the next incident: formats, permissions pitfalls, and author-takedown paths. AO3’s download feature saved the community; Drive permissions nearly destroyed trust.",
+        "signal": "Writers discovering they cannot orphan or lock work once PDFs circulate is the consent lesson platforms keep learning too late. Resilience design without a rights-preserving mirror will always force users into worse containers."
+      },
+      {
+        "pub": "WebKit",
+        "date": "18 Nov 2026",
+        "url": "https://webkit.org/blog/18646/global-privacy-control-gpc-webkit-api/",
+        "hed": "Global Privacy Control (GPC) WebKit API",
+        "fact": "WebKit’s John Wilander announces that as of iOS, iPadOS, visionOS, and macOS 27, WKWebView and SwiftUI WebPage expose `globalPrivacyControlEnabled` / `isGlobalPrivacyControlEnabled`, setting `navigator.globalPrivacyControl` and the `Sec-GPC: 1` request header for the document tree when enabled. GPC expresses a preference to opt out of sharing and cross-context targeted advertising; California’s AG page cites GPC under CCPA opt-out rights. Engineering documentation from WebKit.",
+        "why": "Privacy preference finally becomes a first-class navigation policy for embedded browsers — the same surface most fintech and social apps ship. Designers can stop treating GPC as “Safari-only folklore.”",
+        "hook": "Your in-app WebView can finally speak Sec-GPC: 1.",
+        "teach": "If you ship WKWebView content, add a user setting wired to `globalPrivacyControlEnabled` and show the same state in your privacy screen. Verify the Sec-GPC header on one staging navigation this week.",
+        "signal": "Embedding apps have been the silent leak in browser privacy: Safari honouring GPC while the app WebView ignored it. This API closes that gap for teams willing to expose the toggle — most will not, unless design makes the preference as visible as notifications."
+      },
+      {
+        "pub": "WebKit",
+        "date": "16 Nov 2026",
+        "url": "https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview/",
+        "hed": "Introducing spatial CSS: A developer preview",
+        "fact": "WebKit’s Brandel Zachernuk details a visionOS 27.3 developer preview of proposed spatial CSS: `spatial: portal` to share 3D space among child models, true 3D `transform`, `position-anchor` for snapping models, `@environment-map` for shared lighting, `portal-action: orbit`, and `requestVolumetricScene()` to lift a portal into a connected volumetric scene. Enabled via Safari feature flag CSS Portals; builds on the `<model>` element in Safari 27. Spec preview, visionOS-limited for now.",
+        "why": "3D on the web is being pulled out of custom JS engines and into declarative CSS — the same adaptation tools (media queries, transitions) designers already use. Spatial becomes a layout problem.",
+        "hook": "The 3D scene is now a CSS portal, not a WebGL snowflake.",
+        "teach": "If you prototype product visuals for Vision Pro or 3D merchandising, rebuild one demo with `spatial: portal` plus CSS transforms instead of a custom engine. File WebKit feedback on what broke — the preview exists to collect author pain.",
+        "signal": "Apple is betting that spatial content must work on phones and headsets with the same authoring model. Teams that keep 3D as a siloed Unity export will miss the CSS-native composition layer forming now."
+      }
+    ],
+    "product": [
+      {
+        "pub": "TechCrunch",
+        "date": "28 Nov 2026",
+        "flag": "Top story",
+        "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+        "hed": "This new sports app is designed specifically for women’s sports",
+        "fact": "TechCrunch reports Rival launched on App Store and Google Play around the NWSL Championship: free-to-play picks, leaderboards, groups, plus schedules, scores, news, highlights, and where-to-watch for women’s sports — no real-money gambling. At launch it covers 36 leagues, 1,979 teams, and 20,000+ athletes. Founder Kelly DiPaola cites harassment on mainstream sports platforms and a 2024 NCAA study finding women’s basketball players received three times as many threats as men during March Madness. Product claims and study citation via TechCrunch.",
+        "why": "Sports product design still defaults to scores-plus-betting. Rival’s bet is that safety and community are the missing growth loop for women’s sports fandom — a category design choice, not a skin.",
+        "hook": "No betting rails. 36 leagues. The product is the bar on Friday night.",
+        "teach": "If you are scoping a community layer, write the moderation SLA before the leaderboard: blocking, private groups, and in-app support as launch requirements. Rival’s “zero tolerance” line only works if the queue is staffed.",
+        "signal": "Skipping real-money betting while sports wagering hits $166.94bn (AGA figure cited) is a deliberate anti-pattern against the dominant sports-app business model. Watch whether advertisers fund belonging better than vig — that answer reshapes “fan engagement” briefs."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "29 Nov 2026",
+        "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+        "hed": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket",
+        "fact": "Guardian columnist Emily Bell, six weeks into Meta’s Muse agent, reports ~10 interactions a day — about five times her Claude use — after Muse surfaced a commissioning email she would have missed. She cites ~10m downloads in just over a month, UK availability this week, partners including Walmart, M&S, Sainsbury’s and Ocado, and Amazon blocking Muse purchases. Bell argues Muse mostly mitigates AI-created overload (dynamic pricing, agent spam, subscription sprawl). Opinion column with company and analyst claims as characterised by the author.",
+        "why": "The sharpest agent critique of the week: Muse as protection racket against the mess agentic systems create. Dependency metrics (10× daily opens) are the real product KPI Meta is optimising.",
+        "hook": "Ten Muse taps a day. The racket is selling you a bodyguard.",
+        "teach": "Instrument agent dependency: daily opens, tasks auto-started without prompt, and time-to-disable. If uninstall anxiety is the retention story, redesign the value prop — or label the product as mitigation, not magic.",
+        "signal": "Bell’s framing flips the agent narrative from productivity to remediation. Products that win Black Friday agentic shopping while creating the email/subscription sludge they then sort are designing a closed loop — regulators will eventually name it what she does."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "25 Nov 2026",
+        "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
+        "hed": "Allstate suffers multiday tech outage ahead of Thanksgiving",
+        "fact": "TechCrunch reports Allstate’s website and app were down from Monday before Thanksgiving, blocking account access, policy review, claims, and payments. Downdetector showed reports from Monday morning; Allstate later said some access was restricted for 48 hours, payments would not trigger late fees or coverage loss, and claims continued. The outage follows an unconfirmed report Allstate planned up to 10% AI-driven layoffs. Timing and customer impact verified by TechCrunch; layoff plan attributed to unnamed sources earlier.",
+        "why": "Insurance is a claims-and-travel product on holiday weekends. When the app dies, “many ways to reach us” is not a design — it is an apology ladder.",
+        "hook": "Thanksgiving travel week. The insurer’s app was a 503.",
+        "teach": "Write a holiday outage runbook for critical flows: offline claim intake, SMS status, and a banner that states fee/coverage holds in plain language. Test the automated social reply path — Allstate’s X autoresponses became the support UI.",
+        "signal": "The juxtaposition with AI headcount cuts is the industry pattern: automate the workforce, then discover the remaining humans are the only channel when core systems fail. Reliability theatre will not cover a missing claims path on a travel holiday."
+      },
+      {
+        "pub": "Wired",
+        "date": "28 Nov 2026",
+        "url": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
+        "hed": "7 Pro Tips to Get More Out of the Google Health App",
+        "fact": "Wired walks through Google Health, the Fitbit-app replacement (Google Fit still pending full sunset “before the end of the year” per prior Google guidance). Tips cover phone-only step tracking, customising the Today page, manual workout logging, stride length and wrist settings, Google Health Premium at $10/month (included with Google AI plans at $20+), and toggling the Gemini-powered AI Coach off. How-to based on the shipped app; Premium pricing as stated.",
+        "why": "A platform consolidation into a Today dashboard plus optional AI Coach is the new health-app default. The interesting UX is that Coach is aggressive enough Wired’s tip seven is how to hide it.",
+        "hook": "Fitbit became Google Health. Tip seven is how to mute the coach.",
+        "teach": "If you ship a wellness Today screen, let users add/remove widgets before you invent an AI coach. Put coach opt-out one tap from the first insight — Wired’s readers needed a numbered tip to find it.",
+        "signal": "Bundling Health Premium into $20 AI plans tells you where Google thinks retention lives: model subscriptions, not step streaks. Health UX is becoming a seat entitlement, which changes who the primary user of “coach” actually is — the subscriber, not the athlete."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "24 Nov 2026",
+        "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+        "hed": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+        "fact": "TechCrunch reports Anthropic stock fell below its $83 IPO price to as low as $76 by midday Tuesday, down nearly 12% from Monday’s close — less than a week after debuting at $111.50. Falling below IPO price is typically a negative signal; VCs are watching Anthropic as a sector barometer. Nvidia also fell more than 7% the same day after a prior 30%+ rebound. Market reporting of publicly traded prices.",
+        "why": "Public-market digestion of AI valuations is now a product constraint: private roadmaps priced on 2025 multiples will meet 2026 bid/ask. Startup design teams should expect tighter experiment budgets before they expect cheaper models.",
+        "hook": "$111.50 debut. $76 by Tuesday. The barometer cracked.",
+        "teach": "Re-rank your Q1 roadmap by capital sensitivity: which bets still make sense if hiring freezes and cloud spend caps arrive together? Cut one speculative AI feature that only made sense at peak multiples.",
+        "signal": "When the safety-branded lab trades under IPO within a week, the market is pricing execution risk, not vibes. Downstream startups treating Anthropic’s debut as permanent validation will discover the IPO was a ceiling, not a floor."
+      }
+    ],
+    "industry": [
+      {
+        "pub": "The Guardian",
+        "date": "29 Nov 2026",
+        "flag": "Top story",
+        "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+        "hed": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+        "fact": "The Guardian reports education secretary Lucy Powell said cyber-attacks on UK departments could become more frequent after a Department for Work and Pensions incident detected Thursday night took state pension, Universal Credit, and PIP portals offline. Benefit payments were said to continue; millions could not access online accounts or apply for benefits. No timeframe for restoration; Powell refused to speculate on Russia. Government statements via Guardian reporting.",
+        "why": "Citizen-facing services still treat login as the product. When the portal dies, the state discovers it has no designed offline identity for claimants — only assurances that payments continue.",
+        "hook": "The benefits portal went dark. The minister could not say when it returns.",
+        "teach": "For any government or benefits-adjacent product, document the offline path for status checks and applications: phone script, paper form, and what “payments continuing” means in the UI when login fails.",
+        "signal": "Powell’s “more frequent” line normalises outage as climate, not incident. Designers in civic tech should assume multi-day authentication failures are a seasonal weather pattern — and stop shipping single-door portals."
+      },
+      {
+        "pub": "Ars Technica",
+        "date": "27 Nov 2026",
+        "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+        "hed": "Intel faced a choice: Give Trump 10% or face the consequences",
+        "fact": "Ars Technica, citing federal lawsuit notes, reports a Commerce Department lawyer told Intel’s CFO in August 2025 not to treat a demand for terms as a negotiation and that rejecting the offer would have “consequences.” Days later the board accepted; Trump posted that the US “owns and controls 10% of INTEL” and “paid nothing,” valuing the stake at about $11bn. The piece links the episode to Trump’s later push to reinstate Nvidia’s Jensen Huang. Allegations from court documents and contemporaneous posts.",
+        "why": "Chip strategy is now explicit industrial politics. Corporate design orgs inside semis and clouds inherit a new stakeholder: the White House as equity holder and CEO picker.",
+        "hook": "Ten percent. Zero dollars. Consequences if you refuse.",
+        "teach": "If your company roadmap assumes stable export and leadership policy, add a political-risk column to the next planning doc: what ships if a key executive is forced out or a golden share appears overnight.",
+        "signal": "The former Commerce official’s quote — old metrics like jobs and competitiveness out, new metrics in — is the operating system change. Product strategy that ignores state equity will keep getting surprised by “deals” announced on social platforms."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "29 Nov 2026",
+        "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+        "hed": "Who will reap the riches of the AI Gilded Age?",
+        "fact": "Guardian columnist Eduardo Porter notes Anthropic’s IPO made Amodei and six co-founders “somewhat more than $20bn each,” while US Census data show only about one in four companies use AI and an OECD survey across 62 countries finds only about 7%–9% use it intensively. Acemoglu’s projection of a sub-1% decade productivity boost and weak earnings impact so far frame uncertainty over whether capital or downstream firms capture gains. Analytical column citing Census, OECD, and academic projections.",
+        "why": "The IPO wealth and the adoption stats do not rhyme. Design leaders selling transformation should price the 7–9% intensive-use reality, not the keynote.",
+        "hook": "$20bn each at IPO. One in four firms actually use AI.",
+        "teach": "Replace “AI transformation” slides with an intensive-use test: name the workflow, the weekly active rate, and the productivity metric. If you cannot beat Census-level dabbling, kill the programme.",
+        "signal": "Porter’s fork — cheap commodity models enriching downstream firms vs monopolised capabilities enriching labs — is the strategy question hiding under every vendor pitch. Design investment should track which fork your stack is on, because the UI problems diverge completely."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "27 Nov 2026",
+        "url": "https://www.theguardian.com/technology/2026/nov/27/the-com-global-cybercrime-network-posing-chilling-threat-to-children",
+        "hed": "The Com: the global cybercrime network posing a ‘chilling threat’ to children",
+        "fact": "The Guardian reports crime agencies warn that “the Com,” a fluid global network of young cybercriminals (typically boys/young men 16–25), runs data theft, crypto scams, DDoS, and extreme coercion of girls — including blackmail with indecent images, swatting, and doxing. UK sentencing of Beau-Jack Mensforth is the news peg; parents are urged to check devices. Agency characterisations and court reporting via the Guardian.",
+        "why": "Youth-platform safety can no longer treat “cybercrime” as adult fraud adjacent to kids’ spaces. The Com is kids’ spaces producing predators who use product features as weapons.",
+        "hook": "The Community sounds friendly. Agencies call it a chilling threat to children.",
+        "teach": "Review teen reporting flows for coercion and image-based abuse: one-tap lockdown, evidence preservation, and escalation that does not require the victim to confront the abuser in-thread.",
+        "signal": "When the typical offender is 16–25 operating from a bedroom, age-gating and parental controls are incomplete. Platform integrity teams need youth-crime patterns in the threat model, not only CSAM classifiers and spam graphs."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "20 Nov 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now/",
+        "hed": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
+        "fact": "TechCrunch interviews former CIA officer Aaron Brown and KnowBe4’s Perry Carpenter on honey-trap risk across AI firms after allegations involving Nvidia’s Jensen Huang and a Singapore neocloud executive accused of espionage and chip smuggling. WSJ reported OpenAI warning staff about outsiders seeking secrets; experts say friendship and business approaches (investors, recruiters) outlast romance, and AI cheapens persona fabrication. Huang allegations and spy claims remain contested reporting; advice is expert opinion.",
+        "why": "AI companies became national-security targets faster than their cultures grew counterintelligence. The attack surface is human comfort, not the model weights.",
+        "hook": "Why breach the firewall when you can befriend the roadmap?",
+        "teach": "Add a 15-minute “unusual pattern” briefing to your next all-hands: coincidental encounters, secrecy requests, and escalating asks. Create a no-blame escalation path that works even when the target is the CEO.",
+        "signal": "Brown’s line — the industry became a national-security industry faster than its culture caught up — is the org-design diagnosis. Executive exceptionalism is now a security vulnerability, not a perk."
+      },
+      {
+        "pub": "CNBC",
+        "date": "26 Nov 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+        "hed": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
+        "fact": "CNBC, citing two people familiar with the matter, reports chip sellers told neoclouds they will not supply Nvidia GPUs if any capacity will be rented to Chinese companies, after a BIS interim final rule effective 19 November tightened remote-access controls. USTR Jamieson Greer told CNBC the rule closes “loopholes” including remote access from third-country data centers. Nvidia and BIS did not comment. Sourcing is anonymous; treat as reported, not confirmed.",
+        "why": "Compute marketplaces just inherited an identity problem: who is the real renter at the end of the remote session. Neocloud UX becomes export-control UX.",
+        "hook": "No Chinese renters, or no chips. The cloud terms just became a sanctions screen.",
+        "teach": "If you design cloud or GPU rental flows, map the tenant attestation step: who certifies end-user nationality and how often it re-checks. Prototype the rejection state before legal asks for it.",
+        "signal": "Closing remote-access loopholes turns every capacity broker into a border agent. The product teams that survive will treat KYC for compute as core infrastructure, not a compliance afterthought."
+      }
+    ]
+  }
+}
