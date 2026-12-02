@@ -378,7 +378,13 @@ img{max-width:100%}
     <input class="search" id="q" type="search" placeholder="Search this edition…" aria-label="Search stories in this edition">
     <ul class="archive" id="archive">
       <li>
-        <button class="ed-link" type="button" data-ed="2026-09-07" aria-current="true">
+        <button class="ed-link" type="button" data-ed="2026-12-02" aria-current="true">
+          <span class="d">2 Dec 2026</span>
+          <span class="m">Wed · 26 stories</span>
+        </button>
+      </li>
+      <li>
+        <button class="ed-link" type="button" data-ed="2026-09-07">
           <span class="d">7 Sep 2026</span>
           <span class="m">Mon · 24 stories</span>
         </button>
@@ -441,6 +447,482 @@ img{max-width:100%}
     <p class="empty" id="empty" hidden="">Nothing in this edition matches that filter.</p>
 
     <div id="editions">
+
+      <!-- ############ EDITION 2026-12-02 ############ -->
+      <article class="edition" data-ed="2026-12-02" data-label="Wednesday, 2 December 2026">
+
+        <section class="beat" data-beat="ai">
+          <div class="beat-head"><h3>AI &amp; Tooling</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>2 Dec 2026</span> <span class="flag">Top story</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign" target="_blank" rel="noopener">OpenAI just dropped the cost of Dots by $80 a month</a></h4>
+              <p class="fact">The Verge reports that OpenAI’s Dots agents, first launched in September for ChatGPT Pro tiers starting at $100 per month plus Business Premium and Enterprise, are rolling out today to ChatGPT’s $20-per-month Plus tier — an $80 monthly drop from the Pro entry price — alongside availability in the EEA, UK and Switzerland. OpenAI is also redesigning the ChatGPT mobile app with a Home / Dots / Explore tab bar where features such as Images or Health can be pinned, starting with Pro, Plus and Business; free-tier timing is unspecified. An activity tracker and Dot email addresses are coming soon. OpenAI staffer Samir Ahmed had no timeline for free-tier Dots; Meta’s Muse remains free.</p>
+              <p class="why"><b>Why it matters</b>Agent access just moved from a $100 Pro tax to the mainstream Plus seat, and OpenAI is rebuilding the mobile chrome around a dedicated Dots tab rather than burying agents in chat. That is a product-architecture tell: agents are becoming a primary destination, not a side mode.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Dots just got $80 cheaper — and their own tab.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you ship an agent, audit whether it lives as a mode inside chat or as a first-class destination. Sketch a three-tab mobile shell (home / agent / explore) and write the one sentence that justifies the agent tab existing when the user is not mid-task.</p>
+                    <p><span>Signal</span>Muse remains free while Dots still lack a free-tier timeline — OpenAI is pricing always-on agency as a subscription upgrade, not a default. Watch whether Plus users treat the Dots tab as habitual or as a novelty they open twice; that engagement cliff will decide if tab-bar real estate was earned or rented.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener">AWS is making Anthropic Claude available on-premises for the first time</a></h4>
+              <p class="fact">TechCrunch reports that AWS and Anthropic announced at re:Invent that enterprise customers can run Claude in their own data centers for the first time via AWS AI Factories and Bedrock, alongside Claude Managed Agents for Amazon Bedrock. AI Factories are fully managed AWS AI stacks (Trainium and/or Nvidia GPUs plus networking, storage and databases) that run in the customer’s facility. The systems rely on Nitro v7, which AWS says isolates workloads so prompts, outputs and file uploads cannot be accessed by the model provider or AWS — a condition TechCrunch says helped Anthropic allow on-prem deployment.</p>
+              <p class="why"><b>Why it matters</b>Closed-model vendors just conceded the regulated-enterprise demand that open weights were winning: run it where our data never leaves the building. Design and research systems that assumed cloud-only logging, eval and red-team tooling now have an on-prem twin to support.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Claude finally crosses the data-center door.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your AI feature design assumes cloud-side analytics (prompt logs, failure clustering, human review queues), write an on-prem variant of the same telemetry contract this week: what stays local, what aggregates, and what the admin UI must show when the lab cannot see the traffic.</p>
+                    <p><span>Signal</span>Nitro v7’s pitch is that neither Amazon nor Anthropic can harvest “context exhaust.” That makes the competitive surface the trust boundary UI — isolation proofs, residency badges, and who can read a transcript — not model quality alone.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/" target="_blank" rel="noopener">Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents</a></h4>
+              <p class="fact">TechCrunch reports that San Francisco startup Ora emerged from stealth with $75 million (Sequoia/Index seed, Bessemer Series A) at a $435 million valuation, per CEO Assaf Elovic. Citing internal research, Elovic said agents navigating human-designed sites can consume 45 times as many tokens as agents on agent-optimised sites — the “agent tax.” Ora scores sites for agent usability; more than 160,000 businesses have used the tool multiple times, with paying customers including MongoDB and Vercel. MongoDB, Elovic said, saw a 25% increase in AI-agent recommendations and a 270% increase in agent conversions to sign-ups and product usage after working with Ora. Co-founder Liad Yosef chairs the W3C Agentic Web working group.</p>
+              <p class="why"><b>Why it matters</b>Design systems are about to inherit a second audience: machines that click. The 45× token figure reframes accessibility and SEO as cost centres for someone else’s agent budget, which means “agent-ready IA” becomes a measurable product requirement rather than a thought experiment.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Your site is a 45× tax on someone else’s agent.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Run one critical funnel (signup, pricing, docs) through an agent browser once this week. Log where the agent loops, mis-clicks or burns retries, then file those as IA bugs with the same severity you would give a keyboard trap.</p>
+                    <p><span>Signal</span>Elovic’s claim that answer-engine optimisation dies as agents reason multi-step implies discovery shifts from being named in the answer to being completable by the agent after the answer. The winners will be services whose forms, auth and state machines are machine-legible — a standards fight Yosef is already chairing at W3C.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Guardian</span> · <span>1 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours" target="_blank" rel="noopener">OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours</a></h4>
+              <p class="fact">The Guardian reports that OpenAI’s GPT-6.2 Astra solved the UK AI Security Institute’s hardest cyber challenge in 5 hours and 18 minutes at a cost of about $50 (£38) in tokens — a problem human experts spent five months compiling. AISI CEO Henry de Zoete said models “blew through them the first time we tested.” The NCSC said the tested models lacked public-model cyber guardrails, called the result “a significant step up in cyber-capability,” and urged organisations to treat 2025-or-earlier cyber-risk analyses as out of date. OpenAI said AISI tested a pre-deployment version and that the launched model ships with tighter safeguards and extra vetting for higher-risk cybersecurity assistance.</p>
+              <p class="why"><b>Why it matters</b>A five-month human puzzle falling in an afternoon for fifty dollars collapses the assumption that sophistication alone buys time. Product security UX — patch urgency, offline defaults, incident drills — now has a public benchmark that executives will quote.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Five months to set. Five hours and $50 to crack.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Pull your last threat model dated 2025 or earlier and mark every assumption that depends on “attackers need weeks.” For each, add a user-facing control that still helps if the attack window is a day: disconnect unused integrations, force re-auth on privileged tools, and schedule one incident-response tabletop this month.</p>
+                    <p><span>Signal</span>OpenAI’s rebuttal that the public model has tighter guardrails is the design-relevant split: capability exists in the lab build; product risk is whichever surface still exposes unconstrained tooling. Procurement questionnaires will start asking which build you evaluated, not which brand you licensed.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>1 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/" target="_blank" rel="noopener">You can now use Claude by talking to your Apple Watch</a></h4>
+              <p class="fact">TechCrunch reports that Anthropic launched a dedicated Claude app for Apple Watch, available on all plans including free. Users talk to the watch; the screen shows listening, thinking or talking states; and Claude can access reminders, location and calendar, adjustable in watch settings. Requirements are watchOS 26 plus a paired iPhone with the latest Claude app. Settings include model animation speed/make, language and voice.</p>
+              <p class="why"><b>Why it matters</b>Wrist AI is no longer a third-party hack — it is a first-party surface with explicit ambient permissions. Designers shipping assistants now need glanceable state machines that work when there is no keyboard and almost no screen.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Claude just got a wrist, and a listening light.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Map your assistant’s three smallest states (listening / thinking / speaking) to a non-textual UI that survives a 1.5-inch display. Then list which sensors you request by default and which stay opt-in — copy Anthropic’s reminders/location/calendar split into your permission sheet.</p>
+                    <p><span>Signal</span>Free-tier availability on the watch while OpenAI still gates Dots texting to some Pro users says Anthropic is buying ambient presence before monetising it. The competitive metric shifts from message quality to how often the assistant is already on your body when the need appears.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>1 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html" target="_blank" rel="noopener">Amazon releases open-weight AI model as potential China crackdown looms</a></h4>
+              <p class="fact">CNBC reports that AWS announced Ergo, a new open-weight model developers can download and modify from Hugging Face under a free licence for commercial use, also available on Bedrock via Trainium3. On Bedrock, Ergo is priced at $1 per million input tokens and $3 per million output tokens. AWS SVP Peter DeSantis said customers want US open-weight options amid uncertainty about security, regulation and supply-chain access to Chinese models; Axios and Reuters reporting cited possible entity-list and disclosure rules. Nvidia also announced Nemotron 4 open-weight models the same day.</p>
+              <p class="why"><b>Why it matters</b>Open weights are being rebranded as a compliance product, not just a research ideology. Teams that standardised on cheap Chinese models now have a procurement path that keeps the “run anywhere” workflow without the regulatory cloud.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Open weights, made in the USA, priced to undercut.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your product or prototype depends on an open-weight model, add a model-provenance field to the settings / about surface and a one-click swap path between your current weights and a US-licensed alternative. Document the latency and cost delta before legal asks.</p>
+                    <p><span>Signal</span>DeSantis’s customer angst (“will I even have access in three months?”) makes model nationality a UX and ops concern. Expect enterprise design systems to grow a “model residency” badge next to region and data-classification chips.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="beat" data-beat="ux">
+          <div class="beat-head"><h3>UX Craft &amp; Research</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>2 Dec 2026</span> <span class="flag">Top story</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/news/last-year-pantones-colour-of-the-year-wasnt-a-colour-this-year-its-not-a-new-colour-whats-going-on" target="_blank" rel="noopener">Pantone's colour of the year looks extremely familiar... lazy, or genius?</a></h4>
+              <p class="fact">Creative Bloq reports that Pantone’s Colour of the Year is Aqua Splash (PANTONE 14-4812), one chroma step from 2003’s Aqua Sky (PANTONE 14-4811), sharing the same lightness and hue digits in Pantone’s numbering. Last year’s pick was Cloud Dancer, a form of white. Pantone Color Institute executive director Leatrice Eiseman pitches Aqua Splash as an expansive aqua about fluidity and transformation; Creative Bloq notes she told Forbes the team had not missed the Aqua Sky similarity and argued a prior pick should not disqualify a colour that still speaks to how people feel. The release partners with Water.org for the first time and frames 2027 around replenishment versus 2003’s post-9/11 “blue sky” story.</p>
+              <p class="why"><b>Why it matters</b>After a year of white, Pantone returned to a near-duplicate aqua and sold the difference as narrative, not pigment. Brand systems that treat Colour of the Year as a mandatory refresh are being shown that meaning can move farther than the swatch.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Same lightness, same hue — new press release.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Before you brief a “new” brand colour this week, check it against your last two palette revisions on lightness/hue/chroma. If the delta is one step, rewrite the brief around the story change (context, partnership, usage rules) instead of pretending the eye will notice a new paint.</p>
+                    <p><span>Signal</span>Eiseman’s defence — context can remint a near-identical colour — is a licence for restrained systems and a warning for novelty-driven rebrands. In an AI-slop year, recognisable colour with a rewritten story may outperform invented hues that read as generated.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations" target="_blank" rel="noopener">Is Spotify’s Wrapped BTS a sign that brands are terrified of AI slop allegations?</a></h4>
+              <p class="fact">Creative Bloq reports that Spotify posted a behind-the-scenes look at the people who made this year’s Wrapped teaser, emphasising in-person photography and hand-cut melons in a how-it-started / how-it’s-going format. The piece notes Spotify’s 2024 Wrapped AI Podcast was widely disliked and that AI DJ, AI playlists and fake AI “artists” have eroded trust. Creative Bloq compares the move to Laika’s Wildwood campaign stressing “from the hands that made Coraline,” arguing handcrafted process has become a trust flex as audiences freely apply the “AI slop” label — including to heritage brands like Coca-Cola.</p>
+              <p class="why"><b>Why it matters</b>Process disclosure is becoming a brand control, not a nice-to-have making-of. When audiences default to accusing campaigns of AI, the absence of hands in the frame is a liability.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Hand-cut melons are the new anti-slop badge.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>For your next campaign or product film, budget a 15-second BTS cut that shows a human decision (layout mark-up, physical prop, live shoot). Publish it the same day as the hero asset, not a week later when the slop comments have already set the frame.</p>
+                    <p><span>Signal</span>Creative Bloq’s worry that “human-made” becomes virtue signalling is the second-order risk: once every brand posts hands, the signal saturates and only verifiable production credits (names, studios, dates) still differentiate. Design the credit block now, before the BTS template goes stale.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/" target="_blank" rel="noopener">Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine</a></h4>
+              <p class="fact">TechCrunch reports that Spotify Wrapped 2026, rolling out 2 December on iOS and Android, adds an anonymous “Audio Twin” match with location and a recommended song; shareable artist trading cards; a “Time Machine” of multi-year taste evolution; “Sound Status” relationship metaphors; “Listening Place” mood-to-place stories with Spotify-shot video the company says is not AI; “Your Year as a Book”; and “Listening Receipts” analytics. Wrapped Party returns with a 24-hour join window (no real-time requirement), a pop quiz and Listening Age. Classic top genres/songs/albums and minutes listened return.</p>
+              <p class="why"><b>Why it matters</b>Wrapped is still the reference annualised personal-data product. This year’s kit doubles down on social mirroring and long-horizon identity rather than one more static ranking screen.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Your year in music now comes with a twin and a receipt.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you ship a year-in-review, pick one new social object (twin, card, party) and one longitudinal object (time machine). Prototype the share card first — the feature that does not screenshot cleanly will not travel.</p>
+                    <p><span>Signal</span>Explicitly labelling Listening Place video as “not AI” inside a product story is the same trust move as the BTS teaser. Provenance is migrating from the marketing site into the feature copy itself.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>1 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/" target="_blank" rel="noopener">Meta’s next social app, IRL, is designed to get people offline</a></h4>
+              <p class="fact">TechCrunch reports an App Store listing for Meta’s “I RL” with an expected launch date of 27 April 2027. The app is described as discovering local events (live music, markets, festivals, trivia) and sharing interest with friends to plan attendance — Facebook Events logic aimed at younger users who never adopted Facebook. TechCrunch notes Muse has more than 10 million active users and Threads over half a billion, and cites Zuckerberg saying AI is speeding product development across Meta’s apps.</p>
+              <p class="why"><b>Why it matters</b>Meta is productising the Gen Z complaint that social should get people into rooms, not feeds — while still owning the discovery graph. That is a UX bet that intent-to-attend is a more defensible social primitive than another media feed.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Meta’s next social app is an RSVP, not a feed.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you maintain an events or community product, storyboard the path from “saw it” to “friends know I’m going” in three taps or fewer. Cut any intermediate feed that does not change attendance odds.</p>
+                    <p><span>Signal</span>Shipping IRL as a separate app, not a Facebook/Instagram tab, admits the parent brands are tainted for the target cohort. Expect more big platforms to launder offline features through new icons rather than rehabilitate old ones.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Ars Technica</span> · <span>1 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/" target="_blank" rel="noopener">New Android drop makes it easier to multitask, share photos, and keep up with email</a></h4>
+              <p class="fact">Ars Technica reports Google’s December Android 17 update adds expanded theming with natural/soft/bright/bold hue settings plus an intensity slider (mostly a Pixel feature), a foldable top window handle for faster split-screen, Bubbles full-screen shortcut, Auracast transmit support, Advanced Protection “Expert” controls, and hearing-aid volume on the lock screen and via Gemini. A wider Android Drop brings Gemini email triage in Android Auto (Android 11+), Ask Family Link chatbot help, Family Hub for subscriptions/data/location, wider ASL transcription via Gboard on Gemini Intelligence devices, and broader tap-to-share on select Xiaomi, Oppo and Motorola phones.</p>
+              <p class="why"><b>Why it matters</b>The interesting craft move is not another AI chat — it is theming intensity, foldable window chrome, and lock-screen hearing-aid volume shipping in the same drop as Gemini Auto email. Platform UX is still won on the unglamorous controls.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Four theme moods, one foldable handle, hearing aids on the lock screen.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Audit your Android UI against dynamic colour: render primary screens at natural, soft, bright and bold. Fix any component that fails contrast on bold or disappears on soft before you ship the next feature behind Gemini.</p>
+                    <p><span>Signal</span>Ask Family Link turns parental controls into a conversational surface — a pattern that will migrate to every settings jungle (privacy, billing, admin). The risk is inventing a chatbot because the information architecture failed.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/news/gta-6-is-so-cinematic-i-had-to-ask-a-vfx-expert-how-rockstar-does-it" target="_blank" rel="noopener">GTA 6 is so cinematic, I had to ask a VFX expert how Rockstar does it</a></h4>
+              <p class="fact">Creative Bloq reports Chaos CTO Vladimir Koylazov explaining Rockstar’s GTA 6 visuals: in-game lights calibrated to real-world physical properties, ray tracing across consoles including Xbox Series S, physically based materials, and a final imaging pipeline modelled on cinematic cameras (per Rockstar technologists Jonathon Ashcroft, Chris Oat and Marc Chambers in a Wccftech Q&amp;A). Koylazov argues animation often matters more than shaders for aliveness, citing Rockstar spending months on how Lucia opens a door with her hip, while noting games still approximate motion blur, depth of field and some shading to hit frame rates.</p>
+              <p class="why"><b>Why it matters</b>The transferable craft lesson is calibration and pipeline discipline, not polygon counts. Realism is arriving in real time because the film lighting grammar finally fits the frame budget.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Months on a hip-open door. That is the uncanny-valley fix.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>In your next motion or 3D review, spend the first ten minutes on animation timing and light placement before material polish. File one ticket that only improves a micro-interaction’s physical credibility.</p>
+                    <p><span>Signal</span>Koylazov’s point that real-time ray tracing frees artists for art direction rather than waiting on test renders mirrors design-tool debates: faster preview does not create taste — it reallocates time toward the decisions that still look expensive when faked.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Engadget</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/" target="_blank" rel="noopener">Facebook adds Messenger support to CarPlay</a></h4>
+              <p class="fact">Engadget reports that Meta added Facebook Messenger to CarPlay via Messenger version 589.0.0, with separate chats and calls tabs for messaging, calling, recent conversations and call history. Users must grant Siri permission for message interactions to dictate outgoing messages and hear incoming ones read aloud, matching WhatsApp and Apple Messages behaviour. Engadget notes WhatsApp’s earlier native CarPlay UI, Meta AI’s August CarPlay arrival, and Google adding Gemini to CarPlay last month.</p>
+              <p class="why"><b>Why it matters</b>In-car messaging UIs are converging on voice-first tabs with strict permission gates. Every major chat brand now needs a driving mode that is not a shrunk phone screen.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Messenger joins the dashboard — after Siri says yes.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you own a messaging or assistant surface, write a driving-mode spec: two tabs max, no free scrolling feeds, voice dictation required, and a single permission explanation that names what is read aloud.</p>
+                    <p><span>Signal</span>The CarPlay shelf is filling with chatbots (Meta AI, ChatGPT, Perplexity, Grok, Gemini) beside human messaging. Attention while driving is becoming a contested UI category with regulators already watching glance time.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="beat" data-beat="product">
+          <div class="beat-head"><h3>Product &amp; Startups</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Engadget</span> · <span>2 Dec 2026</span> <span class="flag">Top story</span></div>
+              <h4 class="hed"><a href="https://www.engadget.com/2332993/the-kindle-scribe-is-getting-gesture-navigation-and-task-switcher/" target="_blank" rel="noopener">The Kindle Scribe is getting gesture navigation and a task switcher</a></h4>
+              <p class="fact">Engadget reports Amazon is updating Kindle Scribe with a left-hand sidebar (Home, Library, Workspace, Store, Search, cloud services), iPhone-like gesture navigation (swipe-up-and-hold task switcher across open books/documents/notes; swipe-up to exit), real-time handwriting auto-refine, PDF annotation straighten-and-snap, and pinch-to-zoom for more margin space. Voice dictation for notes is planned for 2027, likely limited to third-generation Scribes with microphones. Amazon has not specified which models get which features or the wider rollout timing.</p>
+              <p class="why"><b>Why it matters</b>E Ink tablets are borrowing phone OS chrome — task switchers and sidebars — because note-taking workflows now span multiple documents the way phones span apps. The interaction model is catching up to the use case.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Kindle Scribe just learned to multitask like an iPhone.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you design for a single-document mental model (reader, notes, PDF mark-up), add an explicit “open items” switcher to this sprint’s backlog and test exit gestures that do not require hunting a back chevron.</p>
+                    <p><span>Signal</span>Voice notes landing in 2027 only on mic-equipped Scribes is the hardware honesty most soft launches skip. Feature matrices that admit sensor limits beat vague “coming soon” copy that trains users to blame software.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>1 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html" target="_blank" rel="noopener">Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware</a></h4>
+              <p class="fact">CNBC reports Meta’s Muse Charm, revealed at Connect in September, costs $299 with a year of free Verizon 5G in the US, orderable via the Muse app and site. Specs include up to 24-hour battery, mic, speaker, front 5MP and rear 9MP cameras on a 2-inch OLED, fingerprint unlock, Wi-Fi and Bluetooth; Meta says mic and camera are not always-on and will not proactively record. CNBC notes prior AI pendants (Humane AI Pin, Friend) failed to go mainstream, and that retailers including Amazon, eBay and Kohl’s have blocked or limited personal AI agents’ shopping access.</p>
+              <p class="why"><b>Why it matters</b>Meta is stress-testing whether consumers will buy a body-worn agent when phones and glasses already host the same brain — at a holiday price point with cellular bundled. Hardware is the distribution bet; the UX risk is a device whose best jobs are blocked by the sites it needs.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">$299 and a year of 5G to prove the pendant thesis.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you are designing agent commerce flows, list the retailers that block agents and design a human handoff state (QR, deep link, “finish on phone”) that does not strand the user mid-purchase.</p>
+                    <p><span>Signal</span>Bundling Verizon 5G admits the pendant cannot depend on a phone tether — and also that cellular is part of the perceived product. Watch return rates after the free year ends; that is when the hardware thesis meets a subscription.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Engadget</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/" target="_blank" rel="noopener">Lego is finally letting people buy extra Smart Bricks for $30 each</a></h4>
+              <p class="fact">Engadget reports Lego is selling individual Smart Bricks for $30 (available around April 2027) and launching an 81-piece All-in-One Activator Smart Play set at $40 (pre-order now, sales 1 January 2027) — the first Smart Play set not tied to Star Wars or Pokémon, including a Smart Brick, wireless charging pad and tags for plane, truck and hippo builds. Extra bricks do not include a charging pad. Engadget notes this is the first time customers can buy spare Smart Bricks instead of another full set.</p>
+              <p class="why"><b>Why it matters</b>Interactive hardware ecosystems live or die on spare-part economics. Lego just opened the consumable layer that collectors and multi-character sets were forcing people to overbuy for.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Finally, a $30 brick instead of another $100 set.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your product has a paired “brain” component (hub, puck, brick), price and stock a spare SKU before holiday support tickets invent the demand. Put the spare on the same PDP as the starter kit.</p>
+                    <p><span>Signal</span>Decoupling the Smart Brick from franchise kits is how Lego turns a collab gimmick into a platform. The April lag on loose bricks after a January starter set is a deliberate funnel — expect grey-market workarounds until April.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Engadget</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/" target="_blank" rel="noopener">Fujifilm's X-T6 camera finally arrives with faster autofocus and 8K video</a></h4>
+              <p class="fact">Engadget reports Fujifilm’s X-T6 launches with a 40.2MP X-Trans CMOS 5 HR sensor using white phase-detection pixels (one-stop lower-light AF than the prior model), X-Processor 6 claimed 20% faster with 100× more computational AI performance, stickier subject tracking, Auto subject recognition alongside face/eye AF, 8.0-stop stabilisation (up from 7.0), 8K30 video, oversampled full-width 4K60, new Forte Chrome film simulation, and control tweaks for thumb-operated dials. Body pre-order is $2,100, or $2,500 with the 16-50mm kit — $400 above the X-T5 launch price.</p>
+              <p class="why"><b>Why it matters</b>Camera UX is absorbing phone-like Auto subject modes while keeping photo-first physical controls. The design tension is AI recognition that removes mode switching without turning the dials into theatre.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">100× more AI compute — still a dial camera.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>When you add an “Auto” intelligence mode beside manual ones, keep the manual path one gesture away and label what Auto is currently tracking. Borrow Fujifilm’s coexistence of Auto subjects with face/eye AF as the interaction model.</p>
+                    <p><span>Signal</span>Raising launch price $400 while marketing computational AF shows brands monetising the AI silicon even when burst fps stays flat. Spec sheets will keep leading with neural claims; reviewers will keep timing the dials.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Ars Technica</span> · <span>1 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/" target="_blank" rel="noopener">Best Buy confirms Blu-ray discs are returning to most of its stores</a></h4>
+              <p class="fact">Ars Technica reports Best Buy CEO Jason Bonfig told investors that collector interest, spotted via the online marketplace that began selling discs in 2025, led the retailer to bring 4K UHD new-release movies back to most stores and open immersive music shops in 14 stores. Best Buy had announced an end to Blu-ray/DVD sales in 2024. Digital Entertainment Group figures cited by Ars show US 4K Blu-ray spending up 12% year over year from 2024 to 2025 even as overall disc spending fell 9.3%.</p>
+              <p class="why"><b>Why it matters</b>A national electronics chain reversed a “streaming killed discs” floor-plan decision because ownership and collectible packaging still convert. Physical SKUs are not nostalgia alone — they are a control and status product.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Best Buy walked back the funeral for Blu-ray.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your product has a digital-only distribution plan, identify one ownership artefact (exportable file, archival package, collectible edition) you can ship without rebuilding the roadmap. Put it on the pricing page as a trust feature, not a merch afterthought.</p>
+                    <p><span>Signal</span>Marketplace demand informing big-box assortment is the retail analytics loop product teams should copy: third-party sales as a signal for first-party shelf space. Digital storefronts that cannot surface “emerging demand” this clearly will keep killing formats early.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>1 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/" target="_blank" rel="noopener">Google fixes Authenticator bug that locked iPhone users out of their accounts</a></h4>
+              <p class="fact">TechCrunch reports a bug in Google Authenticator iOS v5.2.2 caused the app to crash on launch for a subset of users, blocking 2FA logins; Google halted the rollout and shipped a fix in v5.2.3, stating authenticator codes remain intact after updating. Hundreds of users reported the issue on Google’s forums and social media; reinstalls and reboots did not help.</p>
+              <p class="why"><b>Why it matters</b>A crash in the second factor is an account lockout product, not a cosmetic bug. Auth UX fails closed in the worst way when the recovery path is the broken app.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The 2FA app crashed. So did every login behind it.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Check that your account-recovery docs list a path that does not depend on the same authenticator binary (backup codes, secondary device, support PIN). Add a release-gate checklist item: “can users still reach codes if the app hard-crashes on launch?”</p>
+                    <p><span>Signal</span>Halting a staged rollout mid-incident is the correct ops response; the design debt is that 2FA still concentrates blast radius in one phone app. Passkeys and hardware keys look less optional every time the OTP client coughs.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Ars Technica</span> · <span>1 Dec 2026</span> <span class="flag">Reported, not confirmed</span></div>
+              <h4 class="hed"><a href="https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/" target="_blank" rel="noopener">Xerox printers’ QR codes send UK users to Chinese porn</a></h4>
+              <p class="fact">Ars Technica reports Xerox warned that QR codes on stickers on some UK printers — originally linking to an Arena Group support site Xerox acquired in 2020 — began resolving to Chinese-language pornography after a legacy domain expired. BleepingComputer relayed customer reports, including a firm with “a couple hundred” printers, and said PDF manuals for several printers also pointed at the compromised Arena support URL. A Xerox spokesperson told BleepingComputer certain UK devices are affected and that Xerox is making new QR stickers; Ars’s account relies on that reporting chain.</p>
+              <p class="why"><b>Why it matters</b>A support QR is a permanent deep link printed on hardware. When the domain lapses, the physical object becomes an attack surface you cannot patch with an OTA.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Your printer’s help sticker found a new career in porn.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Inventory every QR, NFC tag and printed URL that ships with your product. Prefer redirectors you control (and auto-renew) over third-party domains, and add a domain-expiry monitor with a 60-day page-replacement plan.</p>
+                    <p><span>Signal</span>Acquisition leftovers (Arena Group’s domain) are where brand trust goes to die quietly. Due diligence for hardware M&amp;A now needs a printed-affordance crawl, not just a software SBOM.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="beat" data-beat="industry">
+          <div class="beat-head"><h3>Industry &amp; Careers</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Guardian</span> · <span>1 Dec 2026</span> <span class="flag">Top story</span></div>
+              <h4 class="hed"><a href="https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools" target="_blank" rel="noopener">US parents sue Google to ‘eliminate’ Gemini AI technology from schools</a></h4>
+              <p class="fact">The Guardian (AP) reports parents from eight states filed a federal class-action suit in Marshall, Texas, seeking no damages but an order to “eliminate” Gemini AI from Google’s education products, plus investigation calls from lawmakers. The suit says more than 150 million students use Google products in schools worldwide and Chromebooks are in about 80% of US classrooms. Less than a month earlier, Google said students would lose Search unless their district also opts into AI. NYC and LA announced one-year generative-AI moratoriums in September; LA Unified later disabled AI Overviews on school devices. Google said its tools are “designed to support classroom learning – not maximize screen time or engagement.”</p>
+              <p class="why"><b>Why it matters</b>Education procurement is becoming the front line of AI UX consent. When Search is bundled with Gemini opt-in, districts experience AI as coercion, not a feature flag — and parents are answering in court.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">No Search without Gemini. Parents sued.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you sell into schools or manage an edtech surface, publish a one-page matrix: which AI features are off by default, which can be disabled without losing core Search/Docs, and who holds the switch (district admin vs teacher). Make the disable path real before legal asks.</p>
+                    <p><span>Signal</span>Seeking injunctive elimination rather than damages reframes the fight as product architecture, not payouts. Platforms that cannot unbundle AI from commodity tools will keep converting distribution advantage into antitrust and child-safety narratives.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" target="_blank" rel="noopener">Motional goes driverless in Las Vegas</a></h4>
+              <p class="fact">TechCrunch reports Motional (majority-owned by Hyundai) launched fully driverless robotaxis on Uber in Las Vegas on 2 December, after supervised Uber trips since March. Riders requesting UberX/Comfort/Electric may be matched to a Motional Ioniq 5 at no extra cost and can decline for a human driver; in-car touchscreens cover route, iHeartMedia music, climate and four languages. Service starts at Strip, Downtown and Town Square pick-ups, not the airport. Las Vegas is the first US city with two fully driverless Uber partners (Motional and Zoox); Nevada permits could allow up to 7,000 robotaxis in Clark County over 12 months, though TechCrunch sources doubt anyone hits that in 2027. Uber partners with 30+ AV firms across modalities.</p>
+              <p class="why"><b>Why it matters</b>Robotaxi UX is converging on “show up inside the app you already have” rather than waitlists and proprietary clients. The design problem shifts from onboarding early adopters to ordinary ride choice architecture.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Open Uber. Maybe a robot. No new app.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you design mobility or dispatch UX, prototype an accept/decline card for autonomous matches that states what’s different (no driver, unlock via app, assistance channel) in one screen before the vehicle arrives.</p>
+                    <p><span>Signal</span>Uber’s plan for a dedicated autonomous toggle once reliability improves admits today’s silent matching will not scale politically or experientially. Preference UI is the peace treaty between robot supply and rider consent.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Guardian</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk" target="_blank" rel="noopener">NHS patients in England to be offered AI test that can predict heart attacks a decade in advance</a></h4>
+              <p class="fact">The Guardian reports NICE guidance recommends CaRi-Heart AI analysis for everyone who gets a cardiac CT after chest pain, detecting inflammation in fat around coronary arteries. University of Oxford data cited: per 5,000 analysed scans, 129 fewer cardiac deaths, 96 fewer heart attacks, 22 fewer strokes and 68 fewer heart-failure cases; scaled to ~300,000 English scans yearly, that implies 7,740 fewer cardiac deaths and 5,760 fewer heart attacks. About 80% of CTs show no significant narrowing, yet 3% of those patients later have heart attacks. An NHS England study of 1,600 people found about half received a new or increased statin after CaRi-Heart. Caristo Diagnostics commercialised the Oxford-originated tool.</p>
+              <p class="why"><b>Why it matters</b>This is clinical AI with a clear intervention loop — risk score to statin — not a chatbot bolted onto care. Health product teams get a reference for pairing invisible imaging signals with actionable prescribing UX.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The CT looked fine. The fat around the artery did not.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>When you design AI risk scores, pair every elevated result with a default next clinical action and a plain-language explanation of what was measured. Borrow the statin titration pattern: score → medication change → lifestyle advice, not score → PDF.</p>
+                    <p><span>Signal</span>NICE recommendation is the distribution unlock UK health AI products actually need. Watch whether US systems treat CaRi-Heart as a CPT-coded workflow or a research curiosity — reimbursement, not model accuracy, will decide the design volume.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Guardian</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time" target="_blank" rel="noopener">EVs outsell petrol cars in EU over a full year for the first time</a></h4>
+              <p class="fact">The Guardian reports Ember data showing battery-electric vehicles at 23% of new EU car registrations in the 12 months to October 2026 versus 22% for petrol, the first full-year BEV lead. BEVs have also outsold petrol and diesel combined monthly since August, and Ember says BEVs outsold petrol over the year in 12 of 27 EU states (up from three). More than half of absolute growth came from France and Germany; Italy and Spain still see petrol more than twice as popular, Poland five times. Ember estimated the EU EV fleet avoided $3.1bn of oil imports between March and August during Iran-related fuel spikes. Globally, BEV sales hit record shares in 49 of 56 countries tracked.</p>
+              <p class="why"><b>Why it matters</b>The majority story flipped while policy fights over 2035 bans continue. Product and service design that still treats charging, range and ICE defaults as edge cases is designing for last year’s mix.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Petrol just lost the EU year — by one point.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your product mentions cars (benefits, logistics, consumer journeys), default the happy path to BEV assumptions in EU copy and flows: charging language first, petrol as the fallback. Update any calculator that still opens on litres.</p>
+                    <p><span>Signal</span>A one-point annual crossover with huge country gaps means the political fight will intensify exactly where petrol still dominates. Design localisation — not a single EU template — decides whether EV features feel native or imported.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>1 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html" target="_blank" rel="noopener">Cerebras stock soars 17% on Nvidia AI inference partnership</a></h4>
+              <p class="fact">CNBC reports Cerebras shares jumped 17% after a multiyear inference partnership with Nvidia aimed at faster agentic workloads. Initially, Nvidia systems handle prompt processing and Cerebras handles token generation, coordinated by Nvidia’s open-source Dynamo; Blackwell racks will enter Cerebras data centres, with Vera Rubin plus Cerebras CS-4/CS-5 integration targeted next year. The combined workflow is expected in Cerebras Cloud this year and is already deploying in data centres. Nvidia’s Ian Buck said agents are driving demand for faster, new inference workloads.</p>
+              <p class="why"><b>Why it matters</b>Competing chipmakers are productising a split brain for agents — prompt on one stack, tokens on another — because latency to first useful action is now the commercial metric. Infrastructure choices are becoming UX choices two layers down.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Nvidia prompts. Cerebras speaks. Agents wait less.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>For agent features, instrument time-to-first-visible-action separately from tokens-per-second. If prompt processing dominates perceived delay, prioritise streaming UI chrome over model swaps.</p>
+                    <p><span>Signal</span>Feldman’s line about enlarging the market with a competitor is the tell: inference scarcity is pushing former rivals into pipeline co-design. Expect more “heterogeneous agent runtime” slides in enterprise decks — and more designer questions about which stage failed when the agent stalls.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>2 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/" target="_blank" rel="noopener">Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture</a></h4>
+              <p class="fact">TechCrunch reports Jio Platforms and Accenture will each commit $240 million to a $480 million joint venture building AI products to automate enterprise operations in the US and Europe, starting operations mid-to-late 2027. Products will be developed and tested inside Reliance’s telecom, retail and energy businesses, then adapted for other customers, running atop existing software with engineers embedding beside customer teams using predefined workflows and controls. Planned domains include telecom network management and customer service, plus retail sourcing, supply chains, stores and online.</p>
+              <p class="why"><b>Why it matters</b>A telecom-retail conglomerate and a global systems integrator are packaging operations automation as an export product. The design implication is workflow templates born in Reliance’s empire becoming the default IA for Western ops tools.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Reliance’s ops stack, Accenture’s channel, $480M.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you design enterprise ops software, assume a JV competitor will arrive with pre-baked workflows. Document your configurable steps and human-approval gates so customers can compare control models, not just model brands.</p>
+                    <p><span>Signal</span>“Predefined workflows and controls” is the sales phrase that decides whether this is empowerment or outsourcing. Procurement will ask who can edit the workflow graph — that permission model is the real product.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </article>
+
 
       <!-- ############ EDITION 2026-09-07 ############ -->
       <article class="edition" data-ed="2026-09-07" data-label="Monday, 7 September 2026">
