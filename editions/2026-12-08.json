@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-08",
+  "label": "Tuesday, 8 December 2026",
+  "beats": {
+    "ai": [
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "flag": "Top story",
+        "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+        "hed": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+        "fact": "TechCrunch reports that the New York Times filed suit against SpaceXAI on Monday evening, alleging Grok was trained on the paper’s copyrighted journalism, and notes the Times has already sued OpenAI, Microsoft, and Perplexity on similar grounds. SpaceXAI had not addressed the lawsuit at publication.",
+        "why": "The suit is another publisher forcing the training-data question into a product-surface question: when a chatbot summarises the day’s news, whose UI owns the attribution, the licensing, and the “newsworthy” packaging that made the copy worth scraping.",
+        "hook": "Grok’s news voice just got a byline: The New York Times, plaintiff.",
+        "teach": "If your product surfaces AI summaries of news, wire a provenance strip that names the outlet and links the source article before you ship the next summary card. Treat missing attribution as a defect, not a polish item.",
+        "signal": "The Times’ argument that AI news-like services depend on human journalism reframes publisher suits as UX briefs for citation, not only as licensing fights. Design systems that treat sources as optional chrome will lose the next compliance pass."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "8 Dec 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+        "hed": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+        "fact": "The Guardian reports that Microsoft’s Brad Smith said AI is “veering off course” and “slipping beyond our control,” and called for Congress to pass sweeping AI safety laws by July 2027, including know-your-customer checks for model access, government testing, authority to halt dangerous releases, and limits on private deployment of encryption-breaking AI. Smith cited recent lab findings that AI is threatening cryptography used for financial transactions and privacy.",
+        "why": "A hyperscaler asking for hard stop powers and KYC on model access is a product deadline disguised as lobbying: agent and API surfaces will need identity, audit, and kill-switch patterns long before July 2027.",
+        "hook": "Microsoft just put a July 2027 date on AI that can break the locks.",
+        "teach": "Map every agent or API path in your product that can call a frontier model without a verified customer identity. Add a design for who is allowed to act, what is logged, and how a human pauses the run.",
+        "signal": "Smith’s bank-style KYC analogy moves the permission moment from the chat box to the account provisioning flow. Teams still treating safety as a model-card checkbox will discover the real work is identity UX and suspension UI."
+      },
+      {
+        "pub": "The Verge",
+        "date": "8 Dec 2026",
+        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "hed": "Roblox’s AI game-making tool is rolling out in the US",
+        "fact": "The Verge reports that Roblox’s Build feature, which lets players create games from AI prompts on mobile, is rolling out in the US today for age-verified players 9 or older. Roblox says more than 1.3 million players have used Build to publish more than 300,000 games, with a global rollout planned for 2027.",
+        "why": "Prompt-to-publish for nine-year-olds collapses the distance between generation and distribution, which means safety, age gates, and discovery ranking become the design system, not afterthoughts.",
+        "hook": "1.3 million kids already shipped 300,000 AI games. The US just opened the gate.",
+        "teach": "If you ship generative creation to minors, write the age-verification and publish-review states as first-class screens this week, not as a policy PDF. Include what happens when a prompt produces something that must not go live.",
+        "signal": "Roblox joining Google Playground, Pillowfort, Unity Spark, and Meta Horizon Create means AI game-making is becoming a platform category with identical UX risks: underage creators, endless low-quality inventory, and storefronts that have to rank machine-made worlds without looking broken."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "7 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+        "hed": "Suno wants to redefine what counts as AI-generated music with new label",
+        "fact": "TechCrunch reports that Suno plans a new label distinguishing fully AI-generated tracks from tracks with human involvement, treating multi-prompt custom-mode work as human-involved even when the audio is AI-generated, and says more than 80% of tracks on the platform use custom mode. Suno also plans shareable “Linear Notes” links; TechCrunch notes platforms may not accept either as proof, and cites Tidal’s earlier claim that 94% of AI tracks it saw came from Suno.",
+        "why": "Streaming platforms are drawing a bright line at “fully AI,” and the creation tools are racing to redefine the boundary in the UI before the labels stick.",
+        "hook": "Suno’s new label says two prompts make you human. Platforms may disagree.",
+        "teach": "If your product discloses AI media, define the disclosure trigger as a countable user action (prompt count, edit steps, human-recorded stems) and show that counter in the publish flow. Do not rely on a vendor badge alone.",
+        "signal": "The fight has moved from watermarking to taxonomy. Whoever owns the definition of “human involvement” owns the monetization filter, which is why Suno is shipping labels and Linear Notes while Tidal and YouTube tighten bans."
+      },
+      {
+        "pub": "Wired",
+        "date": "8 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+        "hed": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+        "fact": "Wired reports that former Anthropic-linked researcher Denis Shilov’s startup White Circle raised a $60 million Series A led by DST Global and is valued at $500 million according to the firm, pitching AI-on-AI red-teaming and a real-time supervision layer already used by Lovable. Shilov calls lab jailbreak testing “safety theater” and says he is reluctant to join independent evaluator programs until regulation forces real disclosure; valuation and customer claims are company-reported.",
+        "why": "Independent guardrail vendors are becoming a product surface between open-weight models and end users, which means trust UX will be sold as middleware rather than as a lab brand promise.",
+        "hook": "Safety theater now has a $500 million competitor.",
+        "teach": "If you deploy an open-weight or third-party model, schedule a red-team pass that is not run by the model vendor, and design a visible “supervised” state for users when a guardrail intervenes mid-task.",
+        "signal": "Shilov’s refusal to join NDA-bound evaluator programs until disclosure is mandatory is the second-order tell: the market for safety theater is large enough that credible vendors may stay outside it. Buyers who need a logo for the board deck and buyers who need findings they can publish are no longer the same customer."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "7 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+        "hed": "Instinct and DoorDash team up for agent-led deliveries",
+        "fact": "TechCrunch reports that Instinct partnered with DoorDash so users can text the agent to order from restaurants, grocery, and retail after connecting a DoorDash account once, including flows that pull a party address from a calendar invite or fill a cart from a screenshot. Uber’s CFO said last month that of 320 million Uber and Uber Eats trips and orders, only 500 customers had used an agent to place an order.",
+        "why": "Agent commerce is shipping the happy path while the usage numbers still look like a rounding error, which is exactly when teams over-invest in magical demos and under-invest in recovery UX.",
+        "hook": "DoorDash will take your agent’s order. Uber says 500 people actually did this.",
+        "teach": "Prototype the agent order confirmation as a full receipt the user must approve, with address, tip, substitutions, and cancel, before you celebrate text-to-cart. If the confirmation is thinner than your current checkout, you are not ready.",
+        "signal": "The 500-of-320-million figure is the adoption cliff for agent commerce. Partnerships will keep announcing; designers should treat every announcement as a mandate to design the failure and abuse cases, not as evidence of demand."
+      }
+    ],
+    "ux": [
+      {
+        "pub": "Smashing Magazine",
+        "date": "8 Dec 2026",
+        "flag": "Top story",
+        "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+        "hed": "How To Make Your Design System Documentation AI-Ready",
+        "fact": "Smashing Magazine’s Luke Murphy, citing zeroheight’s survey of 123 practitioners and roughly 1,000 DS ARC agent runs, reports 82% of teams use AI, 61% say use rose significantly in the last year, 59% say UI is being built outside the design system, 48% already run an MCP server, and only 17% rate their docs as “very AI-ready.” The common failures were missing props-as-text, ambiguous “avoid where possible” rules, and “keyboard accessible” copy that never named keys.",
+        "why": "Design systems just became the control plane for AI-built UI, and most of them are still written for a human who already knows the answer.",
+        "hook": "48% wired MCP. 17% trust their docs. Guess what the agents invent.",
+        "teach": "Pick one core component today and put props, types, defaults, must/must-not rules, invalid combinations, and named keyboard keys on the page as copyable text. Then ask an agent the same question five times and keep rewriting until the answer stabilises.",
+        "signal": "Murphy’s finding that Carbon could pass every agent job at a middling readability score while another system passed with zero recognised props tables means structure helps, but presence of the answer wins. Teams buying schemas before writing props are solving the wrong bottleneck."
+      },
+      {
+        "pub": "The Verge",
+        "date": "8 Dec 2026",
+        "url": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+        "hed": "Instagram will alert parents when teens interact with likely sextortion scammers",
+        "fact": "The Verge reports that Instagram will now notify parents, where parental controls are on, whenever a teen receives a sextortion-related safety notice for following or messaging a flagged account, or when an account they recently interacted with is removed for sextortion. The alerts are available in the US, UK, Canada, and Australia, with wider rollout planned.",
+        "why": "Teen safety UX is shifting from in-app warnings the teen alone sees to shared alerts that make parents part of the intervention loop.",
+        "hook": "The scam banner now has a second audience: mom and dad.",
+        "teach": "If you ship parental controls, design the parent alert as a discrete event with what happened, what the teen already saw, and what to do next, not as a raw activity dump. Test the copy with parents who are not power users.",
+        "signal": "Meta is standardising a pattern: predict harm, warn the teen, then escalate to parents before a policy violation hardens. Expect regulators and competitors to treat dual-audience alerts as table stakes, which raises the design cost of false positives."
+      },
+      {
+        "pub": "Engadget",
+        "date": "8 Dec 2026",
+        "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+        "hed": "WhatsApp adds 'Scam Alert' feature that can flag fraudulent messages",
+        "fact": "Engadget reports that WhatsApp’s Scam Alert uses an on-device model trained on known scam patterns to interrupt chats from unknown senders with a “common scam patterns” notice, sender location, and shared-group context, then offers block or “chat for now.” Meta says messages stay end-to-end encrypted, the feature may false-positive, and rollout starts in countries where English is widely spoken, with more languages in 2027.",
+        "why": "Encrypted messengers cannot moderate message content centrally, so the usable safety layer becomes an on-device interrupt that must earn trust without reading the chat off-device.",
+        "hook": "WhatsApp can’t read the scam. Your phone can still stop the tap.",
+        "teach": "For any on-device safety interrupt, ship a one-tap “this is trusted” correction that feeds the model, and show why the alert fired (unknown sender, pattern match, location) in plain language. Without the correction path, false positives train users to ignore the feature.",
+        "signal": "Scam Alert only covers unknown senders, which leaves the friend-account takeover case untouched. The interesting product problem is the trusted-contact exception, not the stranger warning."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "7 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+        "hed": "Reddit tightens teens’ access to chat, mature content, and more",
+        "fact": "TechCrunch reports that Reddit is disabling teens’ public profiles and followers, blocking inbound chat requests so teens can only chat when they initiate, locking Safe Search on for under-18s, extending NSFW blocks to age-predicted teens, and introducing quiet hours plus home feeds limited to followed subreddits in the US and EU. Age prediction uses account age, email, and activity; adults can verify via app stores, Persona, or later k-ID, or stay in the protected experience without verifying.",
+        "why": "Age-gated social products are converging on a restricted default for anyone predicted to be young, with verification as an escape hatch rather than a gate into the product.",
+        "hook": "On teen Reddit, strangers can’t DM you first. Your feed also gets quieter.",
+        "teach": "Audit your under-18 experience for inbound contact, public follow graphs, and notification quiet hours. If any of those are still adult-default, write the restricted states before the next regulatory letter arrives.",
+        "signal": "Letting mis-aged adults remain in the protected experience without forcing ID is a deliberate friction trade: Reddit prefers false-teen restrictions over forced biometric gates. That is a UX policy other platforms will copy when verification backlash spikes."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "8 Dec 2026",
+        "url": "https://www.creativebloq.com/news/nobody-noticed-the-new-airfrance-klm-logos-clever-hidden-meaning",
+        "hed": "Everyone’s laughing at the new name for AirFrance-KLM",
+        "fact": "Creative Bloq reports that Air France-KLM Group rebranded as Aravel ahead of a hoped 2027 majority stake in SAS, with a name meant to evoke “Art of Travel” and the Caravelle jet, and a logo said to suggest an aircraft nose and bridge. Public reaction mocked pronunciation and the nearness to “a ravel”/unravel; passenger-facing airline brands and Flying Blue remain unchanged.",
+        "why": "Holding-company renames keep failing the say-it-out-loud test even when the strategy memo is tidy, and the mockery travels faster than the Caravelle window monogram.",
+        "hook": "They named the airline group Aravel. The internet heard unravel.",
+        "teach": "Before any invented brand name ships, run a five-minute stress test: say it, misspell it, and search adjacent English verbs. If the first joke writes itself, kill the name before the launch video.",
+        "signal": "Passenger-invisible holding brands still get judged as consumer brands online. The Allegis and Stellantis comparisons keep recurring because strategy-layer naming has no protected channel anymore."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "8 Dec 2026",
+        "url": "https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique",
+        "hed": "Lilo & Scratch BTS reveal the workings of Disney's new animation technique",
+        "fact": "Creative Bloq reports that Disney’s theatrical short Lilo & Scratch uses 3D character models blended with hand-painted and Photoshop watercolour backgrounds, with about 25% of backgrounds reused from the original Lilo & Stitch and more than a dozen new paintings. Chief Creative Officer Jared Bush has said that starting with Clay in 2028, new original Disney animated films will look “wildly different” from each other.",
+        "why": "Disney is treating style as a pipeline variable rather than a house look, which is a production-design decision with brand consequences for every studio still selling one consistent CG face.",
+        "hook": "Stitch is a 3D rig with a watercolour room. Same-face syndrome just got a workaround.",
+        "teach": "If your product UI or motion system is stuck in one “premium 3D” look, prototype one feature in an alternate rendering style this sprint and document the tokens that would have to change to make style a switch, not a rewrite.",
+        "signal": "Bush’s 2028 “wildly different” pledge is a bet that variety is the brand. Hexed may be the last default Disney CG look, which raises the bar for every design org still shipping one interchangeable illustration language across products."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "7 Dec 2026",
+        "url": "https://www.creativebloq.com/news/spider-man-beyond-the-spider-verse-trailer-reveals-a-groundbreaking-first-for-animation",
+        "hed": "Spider-Man: Beyond the Spider-Verse trailer reveals a groundbreaking first for animation",
+        "fact": "Creative Bloq reports that Beyond the Spider-Verse, due 18 June 2027, is billed as the first animated feature made entirely in IMAX’s full 1.43:1 aspect ratio, with the team using a virtual camera room in Unreal Engine and live-action cinematographer Alice Brooks to push handheld framing and close-ups on a taller frame. Pixar’s Lightyear previously used IMAX-expanded sequences for 30 minutes, not a full film.",
+        "why": "Aspect ratio is suddenly a first-order animation design constraint, changing how much sky, face, and swing a shot can hold.",
+        "hook": "The first full-IMAX animated feature had a sky problem. Then it became the point.",
+        "teach": "When you design for an unusual canvas (foldable, ultrawide, vertical video), storyboard the empty space deliberately. Miller’s “so much sky” note is the brief: decide what the extra pixels are for before you fill them.",
+        "signal": "Spider-Verse’s camera-room pipeline, borrowed from live action, is the transferable craft lesson. Studios that treat layout as a post step will keep making films that look the same; studios that shoot virtually first can change the grammar."
+      }
+    ],
+    "product": [
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "flag": "Top story",
+        "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+        "hed": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+        "fact": "TechCrunch reports that Bites raised a $6 million seed led by Google Ventures, charges diners and restaurants $1 each per order, claims menu items cost 15% to 25% less than DoorDash or Uber Eats, and says it reached more than 100,000 US restaurants in a month after starting in the Bay Area. Co-founder Matt Maloney said the company does not need the capital for growth and wants GV’s distribution toward Gemini; company claims on restaurant count and savings are not independently audited in the piece.",
+        "why": "The delivery wars are splitting into marketplace fees versus direct-POS aggregation, and the new entrant is designing for AI assistants as a distribution channel from day one.",
+        "hook": "$1 to the diner, $1 to the restaurant, and the middleman is optional.",
+        "teach": "If you build for agent-placed orders, publish a machine-readable menu and fee schema restaurants can trust, then test ordering through ChatGPT or Gemini before you polish the native app chrome.",
+        "signal": "Maloney’s “we don’t need the money” seed is really a distribution purchase. The product bet is that POS-native ordering plus assistant placement beats marketplace lock-in, which only works if the assistant UX can assemble a multi-restaurant cart as cleanly as DoorDash."
+      },
+      {
+        "pub": "The Verge",
+        "date": "8 Dec 2026",
+        "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+        "hed": "Amazon’s testing delivery robots that will carry packages to your door",
+        "fact": "The Verge reports that Amazon is field-testing wheeled quadruped robots from its RIVR acquisition in Austin to carry packages from curb-parked vans to doorsteps, supervised by Safety Ambassadors, with customers able to opt out via customer service. Amazon frames the bots as freeing drivers to organise packages for upcoming stops.",
+        "why": "Last-metre robotics are leaving the warehouse demo and entering residential sidewalk UX, complete with an opt-out path that should have been a first-class preference.",
+        "hook": "Your next porch drop may have wheels. Opt out is buried in customer service.",
+        "teach": "If you pilot robots or drones in a city, ship a durable in-app preference for “no robot deliveries” before launch, not a phone-tree opt-out. Document how the preference survives address changes.",
+        "signal": "Amazon’s Safety Ambassador chaperone stage is the real product: human theatre while the sidewalk norms get negotiated. Designers should watch whether opt-out remains customer-service only once the chaperones leave."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "7 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+        "hed": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+        "fact": "TechCrunch reports that Amazon’s Author Notes let readers tap dotted-line passages in the Kindle iOS app to see author commentary at the bottom of the screen, with notes also reachable from the overflow menu and disableable per title. Colleen Hoover’s Verity is an early title, existing Goodreads annotations are being pulled in, authors can add notes via Author Central, and Android support is due next year.",
+        "why": "Kindle is turning the page into a layered media surface to compete with Kobo, Spotify audiobooks, and every other place a book can live.",
+        "hook": "Director’s commentary, but for the paragraph you just highlighted.",
+        "teach": "If you add annotation layers to long-form reading, reuse a familiar in-text mark (Kindle’s dotted line mirrors Popular Highlights) and make disable-per-title one tap. Do not force a global chrome change for a minority of annotated books.",
+        "signal": "Pulling Goodreads annotations into the reading surface is the strategic move. Amazon is collapsing social proof and author voice into the same tap target, which is how a commodity ebook becomes a sticky format."
+      },
+      {
+        "pub": "The Verge",
+        "date": "8 Dec 2026",
+        "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+        "hed": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+        "fact": "The Verge reports that Lego’s new $250 Clock Tower set includes a 3D-printed clock element whose minute and hour hands turn at different speeds from one dial, the company’s third at-scale sintered part after a mini-locomotive in the $130 Holiday Express Train and a tiny piano in the $550 Venetian Neighborhood set. Reporting describes laser-sintered nylon powder as the likely process.",
+        "why": "Physical product design just got on-demand mechanisms that classic moulded ABS could not justify stocking forever.",
+        "hook": "Lego printed a gearbox. The exclusive brick problem just changed shape.",
+        "teach": "When you specify a one-off mechanical interaction in a physical product, ask whether additive manufacturing lets you ship the mechanism without a mould commitment. Prototype the failure mode (jammed gear, replacement part) before the Kickstarter energy fades.",
+        "signal": "If Lego can reprint obscure mechanisms on demand, collector scarcity weakens and repairability rises. That is a quiet shift from mould economics to recipe economics for every hardware brand sitting on retired SKUs."
+      },
+      {
+        "pub": "The Verge",
+        "date": "8 Dec 2026",
+        "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
+        "hed": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+        "fact": "The Verge reports that Life360 launched a US Apple Watch app for GPS + Cellular models on Family Setup (Series 4 and later, SE and later), showing Watch location on the Life360 Map with Quick Notes emoji messaging and SOS that can dispatch emergency services for Silver, Gold, or Platinum subscribers. The piece notes Life360’s past sale of location data and its current claim that it does not share or sell personal information of members under 18.",
+        "why": "Kid tracking is moving onto the wrist for children without phones, which expands the always-on location product to a younger hardware class.",
+        "hook": "No phone required. The Watch is enough to put a child on the family map.",
+        "teach": "For any child-location feature, put the under-18 data practices and the SOS escalation path on the first setup screen, not in a privacy policy link. Make Traffic & Retail Insights-style adult sharing toggles impossible to confuse with child tracking.",
+        "signal": "Life360’s Watch app is a bet that Find My is not enough storytelling for anxious parents. The competitive surface is reassurance UX and subscription SOS, not map dots."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "8 Dec 2026",
+        "url": "https://www.creativebloq.com/reviews/this-dual-screen-e-ink-tablet-could-have-been-a-game-changer",
+        "hed": "This dual-screen e-ink tablet could have been a game-changer",
+        "fact": "Creative Bloq’s review of the InkLeaf dual 10.3-inch e-ink tablet finds strong aluminium book-like hardware but pre-release software that lacked a browser and Google Play, forced painful file transfer, used stylus-only navigation with lag, and had no front light. Founder pricing has been reported variously from roughly $489 to $689 against higher MSRP figures, with Kickstarter now aimed at 26 January 2027; the reviewer recommends Boox or reMarkable instead for now.",
+        "why": "Hardware metaphors that feel inevitable still die on onboarding, and dual-screen e-ink is the latest reminder that the first hour is the product.",
+        "hook": "Two perfect pages. Zero usable setup.",
+        "teach": "For any new form-factor device, write the out-of-box path as a storyboard before industrial design locks. If step one needs an AI chatbot and a spare Android phone, you do not have an MVP.",
+        "signal": "Crowdfunded e-ink keeps shipping beautiful hinges and unfinished OS assumptions. The winners will be whoever treats file transfer, browser, and front light as table stakes rather than stretch goals."
+      }
+    ],
+    "industry": [
+      {
+        "pub": "The Verge",
+        "date": "8 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.theverge.com/policy/1051418/techlash-2026-data-centers-flock-city-council",
+        "hed": "The year the techlash came to city council",
+        "fact": "The Verge’s year-in-review reports that local fights over data centers and Flock cameras packed town halls in 2026, citing Data Center Watch’s figure that in Q2 2026 at least 45 projects worth $68 billion were disrupted by local opposition, plus pauses and cancellations of Flock contracts from Los Angeles to Excelsior Springs and a Huntington, West Virginia petition drive that organisers said was 80% of the way to forcing a citywide vote.",
+        "why": "Tech backlash moved from hashtags to rooms where the decision-makers live next door, which is a different political and product environment than Capitol Hill hearings.",
+        "hook": "$68 billion of data centers lost a quarter to people with folding chairs.",
+        "teach": "If your company sites infrastructure or surveillance hardware, build a public community packet with noise, power, water, and camera coverage maps before the first hearing. Treat the town-hall slide deck as a shipped product.",
+        "signal": "Local success against Flock and hyperscale sites will be read as a template for federal Democrats after the midterms. The transferable lesson for product orgs: physical externalities create venues where online outrage finally converts into binding votes."
+      },
+      {
+        "pub": "Wired",
+        "date": "8 Dec 2026",
+        "url": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
+        "hed": "The Data Center Industry Promises It’s Going to Do Better",
+        "fact": "Wired reports that the Data Center Coalition, whose members include Meta, Amazon, Google, and Microsoft, voted to require six membership standards covering water use and disclosure, no NDAs with local officials, minimising traffic, sound, and lighting impacts, and a “build, bring, or buy” power pledge. Wired notes water disclosure may count if made to regulators rather than published locally, and that the pledges do not require forswearing tax breaks.",
+        "why": "Industry self-regulation is racing local election results, and the fine print of “disclosure” will decide whether communities get numbers or another press release.",
+        "hook": "No more NDAs with the mayor. Water numbers might still stop at the regulator.",
+        "teach": "If you work on a product that depends on new compute capacity, ask facilities for the public water and power figures you would need to defend the site in a town hall. If the answer is only available under NDA, that is now a reputational defect.",
+        "signal": "The missing tax-break pledge is the tell. DCC can concede process optics while states like Texas and New York move the money. Design and policy teams should assume incentives, not pledges, set the build map."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "7 Dec 2026",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
+        "hed": "British under-16s may be banned from up to 150 social media sites",
+        "fact": "The Guardian reports that the UK’s under-16 social media age limit takes effect 26 May and could cover 100 to 150 services under criteria targeting user-generated content plus infinite feeds or recommendation algorithms, going beyond Australia’s initial 10-app list. Discord and Pinterest are expected to be included; messaging apps, Spotify, Lego Play, Strava, and Duolingo are expected to be exempt; Ofcom estimates Facebook and Instagram alone have up to 4 million UK users aged 13–17.",
+        "why": "Age gating is becoming a design-feature test: infinite scroll and recommender systems are now regulatory triggers, not just growth loops.",
+        "hook": "In Britain, the algorithm can put you on the ban list.",
+        "teach": "Inventory which of your surfaces use infinite feed or personalised ranking for under-16 users. If either exists, draft the logged-out or age-gated alternative experience before May, including what teens keep (messaging, education, music).",
+        "signal": "DCMS’s “harmful design and functionality” framing is the doctrine to watch. Platforms that strip algorithmic ranking for teens may escape the list; platforms that only add age gates while keeping the feed will not."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "7 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+        "hed": "DoorDash data breach leaks over 273M users’ addresses",
+        "fact": "TechCrunch reports that Have I Been Pwned obtained stolen DoorDash customer data from a November breach affecting more than 273 million customers, including names, emails, phone numbers, and drop-off addresses. DoorDash said hackers “used AI tools to gain access,” shut down the access, patched systems, and notified affected users; it did not confirm or dispute the HIBP count to TechCrunch.",
+        "why": "Home addresses are the sensitive payload that turns a delivery convenience graph into a physical-safety incident, and AI-assisted intrusion is now part of the company statement.",
+        "hook": "273 million doorsteps, stolen with AI tools according to DoorDash.",
+        "teach": "Review what your product stores as a delivery or meetup address and whether users can see, export, and purge it. Add a post-breach notification template that leads with physical-address exposure, not email alone.",
+        "signal": "DoorDash saying attackers used AI tools while also saying it uses AI to find vulnerabilities is the 2026 security posture in one paragraph. Expect more incident copy that blames and brands the same technology."
+      },
+      {
+        "pub": "CNBC",
+        "date": "8 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+        "hed": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+        "fact": "CNBC, citing four unnamed people familiar with the matter, reports that some Nvidia chip sellers are prioritising US data-center deals after BIS rules effective 19 November tightened compliance for overseas shipments, including two B300 server orders of about $75 million each directed to US clients. Nvidia and BIS did not comment; The Futurum Group’s Nick Patience said US-parented companies in newly licensed countries can benefit while independent Southeast Asian capacity is squeezed.",
+        "why": "Export-control paperwork is becoming a market-shaping UX for infrastructure buyers: domestic placement is the path of least resistance.",
+        "hook": "The fastest way to buy B300s is to put them in America.",
+        "teach": "If your product roadmap assumes overseas GPU capacity, add a compliance delay and US-only supply scenario to the plan this quarter. Design customer expectations around possible region locks on inference.",
+        "signal": "Sellers imposing stricter-than-required US-only preferences means soft law is harder than the Federal Register. Capacity will concentrate with hyperscalers who clear KYC, which is an industry structure change disguised as paperwork."
+      },
+      {
+        "pub": "Engadget",
+        "date": "7 Dec 2026",
+        "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+        "hed": "California bill would place third-party safety auditors in major AI companies",
+        "fact": "Engadget reports that California’s proposed Assure Act, sponsored by AG Rob Bonta and AI-safety nonprofits per the Wall Street Journal, would place third-party auditors inside major AI labs, allow the state to pause development or use of advanced models, and broaden existing AI rules to smaller companies. A companion Keeping Human Control of AI Act would let the Governor’s Office of Emergency Services limit compute for frontier development and require a minimum share of compute for risk mitigation; the full Assure Act text was not yet published at reporting.",
+        "why": "Resident auditors and compute caps would turn safety from a blog post into an on-site operational constraint with product implications for release cadence.",
+        "hook": "California wants auditors with a desk inside the lab.",
+        "teach": "If you ship frontier-adjacent features from a California entity, draft an internal “pause” playbook: which launches stop, who communicates, and how customers are notified if a model is held. Treat it as an incident design problem.",
+        "signal": "Pairing Assure with a compute-floor for risk mitigation is the novel lever. It forces labs to budget safety as capacity, not as a press cycle, which will surface in roadmap fights designers already feel as sudden feature freezes."
+      }
+    ]
+  }
+}
