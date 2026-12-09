@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-09",
+  "label": "Wednesday, 9 December 2026",
+  "beats": {
+    "ai": [
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "flag": "Top story",
+        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "hed": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "fact": "TechCrunch reports that Canva released Cora, a single AI assistant that builds posters, websites, spreadsheets, presentations and charts across the platform, after laying off 22% of staff and cutting its growth projection. Cora runs on Canva’s own image-generation and design-editing models plus an editable-design model; Canva says that approach cuts AI operating costs by 90% versus its April multi-agent assistant, which it paused after usage and costs spiked. Canva also says more than 80 million people — including two in three paid users — have used its AI features. Cost, usage and publishing-share claims are company-reported.",
+        "why": "Design software just restated the agent thesis as a unit-economics problem: one agent that knows brand, templates and editable layers beats a swarm of sub-agents that torch the GPU bill. The product move that matters for designers is the deliberate demotion of the assistant — templates stay prominent, Cora stays to the side — so sameness does not become the default aesthetic.",
+        "hook": "Canva cut 22% of people, then taught one agent to design cheaper than the last swarm.",
+        "teach": "Open Cora on one real brand job this week and force a template pick before the first prompt. Export the editable layers, then score the result against your brand checklist — type, spacing, contrast, asset rights — and write down which checks still need a human before anyone treats the agent as a ship button.",
+        "signal": "After an expensive April miss, Canva is betting that owned models plus a single coordinator beat renting frontier intelligence. That is the same fork every design platform now faces: pay the token tax for general models, or build mid-stack design intelligence cheap enough to leave on for free users. Whichever path wins will decide whether “AI design” stays a premium upsell or becomes table stakes chrome."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+        "hed": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+        "fact": "TechCrunch reports Google released Nano Banana 3 with object-level selection via tap, sketch or prompt; layered separation; transparent backgrounds; SVG export for text and icons; hex-aware recolor; and dynamic shadows that follow object changes. All outputs carry a Synth ID watermark. The model ships in Gemini, Search, Antigravity and Notebook, with Pro/Ultra access in Docs, Slides and Pics, plus Flow, the Gemini API, and integrations named for Adobe, Figma, Comfy and Unreal Engine. Google says users have generated more than 50 billion Nano Banana images — a company figure.",
+        "why": "Prompt-and-pray generation is losing the design floor to non-destructive editing. Layers, transparency and named fonts are not party tricks — they are the minimum vocabulary of a compositor, which means Gemini is competing with Photoshop’s middle of the funnel rather than Midjourney’s moodboard lane.",
+        "hook": "The banana learned layers. Prompt boxes just became a first draft.",
+        "teach": "Take one icon or sticker pack you usually rebuild from scratch and generate it in Nano Banana 3 with a transparent background and SVG export. Time the path from prompt to editable asset in Figma or Illustrator, then document the failure modes — text, edges, brand color — as your team’s “regen vs fix” rule.",
+        "signal": "Shipping into Adobe and Figma is the tell: Google wants Nano Banana inside the tools where production already happens, not only inside Gemini chat. Once layer-native gen sits next to your component library, the competitive surface stops being model demos and becomes how cleanly AI assets inherit tokens, naming and rights metadata."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "hed": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "fact": "TechCrunch reports Anthropic updated Claude’s usage policy to block research aimed at finding new ways to break widely used cryptography — including attacks on current standards, post-quantum replacements, or secure-protocol design — across Mythos 5.2, Opus 5.5 and Fable 5.2, including users in its Cyber Verification Program. Anthropic says the change may also block some non-violative maths research and will be refined. The move follows an NSA post-quantum warning, industry statements, and a joint Anthropic–OpenAI note that model-aided crypto research had raised federal alarms; the New York Times reported both labs found issues in elliptic-curve cryptography, with Anthropic first in October and OpenAI reproducing later — reporting Anthropic and NYT characterisations, not independent confirmation of exploitability.",
+        "why": "Safety product design just drew a hard line through a previously grey research surface. When even verified security researchers lose a capability, the interface problem for labs becomes how to refuse useful adjacent work without teaching every designer of sensitive tools that “AI help” silently disappears mid-task.",
+        "hook": "Claude can still encrypt your app. It just won’t help you break everyone else’s.",
+        "teach": "If your product uses Claude (or any frontier model) for security, crypto, or threat-model work, inventory the prompts your team relies on and run them against the new policy this week. Replace blocked flows with documented human review steps and a clear in-product refusal message so researchers are not left guessing why the tool went quiet.",
+        "signal": "A blanket ban that also hits verified cyber researchers is Anthropic choosing containment over calibrated access. That sets a template other labs will copy under political heat — and it quietly trains enterprises that “AI for security” is a feature that can be revoked overnight, which will push sensitive research back into air-gapped rooms and away from the chat UI."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "hed": "Concept raises $18M to teach AI agents how to be good coworkers",
+        "fact": "TechCrunch reports Concept emerged from stealth with $18 million in seed funding led by Andreessen Horowitz, with Abstract, Definition, Conviction and angels including Ramp’s Eric Glyman and Karim Atiyeh. Its product, Operator, is an AI agent meant to substitute for a human worker and already deployed at early-stage startups including robotics-data firm Mecka. Unlike plug-and-play agents, Operator requires a full onboarding — mission, job description, tools, access and first-week wins — because Concept argues corporate alignment and communication skills are the missing link in enterprise agents. Performance claims beyond early deployments are not independently verified.",
+        "why": "The agent market is pivoting from “give it a prompt” to “give it a job description.” That reframes onboarding UX as the product: scope, permissions, success criteria and feedback loops are no longer HR paperwork — they are the control surface for non-deterministic labour.",
+        "hook": "The agent does not install. It onboards.",
+        "teach": "Draft a one-page “agent job description” for the next workflow you want automated: mission, tools it may touch, wins for week one, and a human escalation path. Run a pilot that refuses any agent task lacking those four fields before you expand seat count.",
+        "signal": "Investors are funding corporate alignment as a training problem, not a prompt library. If that thesis holds, the scarce design skill becomes writing crisp role boundaries and feedback rituals for machines — the same organisational design work that used to sit with managers, now productised as agent harnesses."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+        "hed": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+        "fact": "TechCrunch reports Palo Alto’s Inco AI raised $45 million in seed funding led by B Capital, E14 and Tectonic to run and optimise customer inference with agents that tune serving in real time, building on open-source speculative-decoding research (DFlash) from co-founder Zhijian Liu’s UC San Diego lab. Inco claims about 4 trillion tokens a day, a robotics customer jumping from a couple hundred hours of video a week to more than a thousand hours a day, and a revenue run rate that has nearly doubled every month since August — company-reported figures without disclosed revenue or customer count.",
+        "why": "Agent products are colliding with the cost of running agents. Inference optimisation startups are the quiet middle layer that decides whether your “always-on” design assistant stays affordable after the demo week.",
+        "hook": "Agents that speed up agents. The bill is still the product.",
+        "teach": "For every AI feature on your roadmap, write the expected tokens-per-task and a kill threshold before build. If you cannot name both numbers, park the feature until infra or a vendor can give you a measured cost ceiling.",
+        "signal": "A $45M seed to shave inference costs tells you where the real bottleneck moved: not prettier UIs, but utilisation maths on rented GPUs. Design leaders who treat latency and token spend as “engineering’s problem” will discover their interaction patterns — long contexts, background agents, multistep tools — are the line items that blow the budget."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+        "hed": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+        "fact": "TechCrunch reports AI robotics-data startup Mecka raised a $126 million Series C led by Lightspeed at a $1.4 billion valuation, about two months after a $60 million Sequoia-led Series B. Mecka sells egocentric video of humans doing physical tasks to AI labs training robots; founded in April 2025, it says it recently surpassed $100 million annualised run-rate revenue and believes it is “on track to hit $300M by year-end” ARR — company claims relayed by TechCrunch, not audited figures.",
+        "why": "Human motion capture is being capitalised like foundation-model compute. For product designers, the story is upstream of the cute robot demo: someone is filming people do work so machines can copy the choreography.",
+        "hook": "The unicorn is the footage of humans doing the job robots want.",
+        "teach": "If your team is prototyping physical or spatial AI features, map which behaviours depend on third-party motion or egocentric datasets. Note consent, attribution and refresh cadence the way you already track stock-photo licences.",
+        "signal": "Two mega-rounds in two months on training data — not actuators — shows investors think the scarce input for humanoids is labelled human practice. That will pull more interface design into capture ethics: how workers are filmed, paid and represented when their gestures become someone else’s model weights."
+      }
+    ],
+    "ux": [
+      {
+        "pub": "Wired",
+        "date": "8 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+        "hed": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+        "fact": "Wired reports that former iPhone camera designer Johnnie Manzari, now a distinguished designer at Google DeepMind after 16 years at Apple, led a Gemini Images interface overhaul shipping with Nano Banana 3. The redesign moves past a blank prompt box toward style and creator templates (including partners such as Don Toliver, Shawna X and Katharine T. Jacobs), saved custom style tags, and element-level natural-language edits while leaving other layers intact. Outputs carry SynthID and C2PA Content Credentials; Wired notes watermarking can be tampered with. Google says the model is rolling out to Gemini users 18 and older with tiered limits.",
+        "why": "The craft argument is the story: convenience without control is how phone cameras started, and Manzari is trying to skip that insult for generative imagery. Studio-grade AI UX is becoming a gallery of starts plus pixel-level correction — not a cleverer text box.",
+        "hook": "The best camera is the one you have. Manzari says that was never good enough for images either.",
+        "teach": "Audit your generative features for a blank-prompt dead end. Add at least one visual starting set (styles, templates or references) and one object-level edit path, then usability-test whether people can change one detail without regenerating the whole composition.",
+        "signal": "Hiring the designer who matured the iPhone camera app is Google admitting that model quality without interaction maturity still looks like a toy. Expect rival labs to compete on authorship UX — credited styles, salvageable layers, visible credentials — because “amplify human creativity” only sticks if the interface makes authorship visible."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "9 Dec 2026",
+        "url": "https://www.creativebloq.com/news/the-new-york-philharmonic-identity-aint-no-stuffy-orchestra-rebrand",
+        "hed": "The New York Philharmonic identity ain’t no stuffy orchestra rebrand",
+        "fact": "Creative Bloq reports the New York Philharmonic, entering a new chapter under Gustavo Dudamel, launched a JKR-designed identity built around New York’s energy and the orchestra as a community force. The system replaces a minimalist logo with a flexible wordmark whose motion echoes a conductor’s baton; Commercial Type partnered on NYP Display (drawn from a 1960s Bernstein-era album cover) paired with the serif Items; and a vivid palette inspired by Dudamel’s Venezuelan roots joins candid city photography and contemporary illustration. JKR ECD Michael Ciancio says every element aims to bring the concert hall to the street.",
+        "why": "Heritage arts brands are quitting monochrome restraint for civic colour and baton-led motion. The craft lesson is specificity: a display face with a dated origin story beats a safe geometric sans when the brief is belonging.",
+        "hook": "The Philharmonic stopped whispering in navy. New York got the volume.",
+        "teach": "If you own a heritage wordmark, prototype one motion behaviour tied to a real physical gesture from the organisation (a baton flick, a door swing, a stamp). Show it on one campaign asset and one wayfinding piece before approving a static-only rollout.",
+        "signal": "Pairing candid street photography with a Bernstein-era type revival is a bet that classical institutions win younger audiences by looking like the city, not the foyer. Watch how many cultural rebrands copy the vibe without doing the harder work: a flexible mark that still reads at postage-stamp size on a season brochure."
+      },
+      {
+        "pub": "Smashing Magazine",
+        "date": "9 Dec 2026",
+        "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+        "hed": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+        "fact": "Smashing Magazine announces Maturing Design Systems by Ben Callahan, a 309-page book reframing systems work as organisational practice — culture, funding, adoption and change management — rather than tokens and component APIs alone. It introduces a maturity model with four stages (building v1, growing adoption, “teenage years,” and evolving a healthy program), drawing on Callahan’s research and consulting. The eBook is available now; print ships March 2027, with the first 149 print buyers offered a name credit.",
+        "why": "The industry finally has a mainstream book arguing that design-system failure is usually cultural, not Figma-hygiene. That gives mid-level systems designers language for the conversations that actually unblock adoption: incentives, origin stories and stage-appropriate goals.",
+        "hook": "Your design system is not under-documented. It is under-managed.",
+        "teach": "Name which of Callahan’s four stages your system is in this week — v1, adoption, teenage years, or healthy program — and write one success metric that matches that stage only. Kill any KPI that belongs to a later stage until the current one is stable.",
+        "signal": "Publishing a maturity model as a Smashing book marks systems work graduating from side project to organisational theory. Leaders who still fund systems as a component factory will keep wondering why adoption stalls; the scarce skill is stage diagnosis, not another button variant."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "7 Dec 2026",
+        "url": "https://www.creativebloq.com/features/designers-react-to-pantones-colour-of-the-year-2027",
+        "hed": "Designers react to Pantone’s Colour of the Year 2027",
+        "fact": "Creative Bloq gathers brand designers’ reactions to Pantone’s 2027 Colour of the Year, Aqua Splash: Elmwood’s Ryan Brown calls it a saturated break from recent brown/cream years that can read Tiffany-calm or neon depending on palette, while warning aqua is already common in wellness, skincare and fintech; Lippincott’s Jenifer Lehker links its crisp optimism to post-uncertainty appetite for clarity; Coley Porter Bell CEO Vicky Bullen argues familiarity is fine if brands reinterpret the cultural story; Damon (BAFTA-winning creative) notes its nearness to Tiffany’s 1837 Blue. Internet reaction had mixed “recession indicator” jabs; this piece is expert commentary, not a market study.",
+        "why": "Colour-of-the-year coverage is usually vibes. The useful craft takeaway from these practitioners is strategy: pick a pole of the colour’s dual mood and own it, or you will look like every fintech splash screen shipping in Q1.",
+        "hook": "Aqua Splash can be Tiffany or neon. Middle-ground aqua is wallpaper.",
+        "teach": "Before anyone drops Aqua Splash into your 2027 brand refresh, choose one pole — calm premium or electric synthetic — and build a three-swatch supporting palette that only works for that pole. Reject any comp that uses the colour as an uncommitted accent.",
+        "signal": "Experts praising a near-Tiffany aqua while the internet calls recession teal shows the gap between trend theatre and brand systems. Pantone sells a narrative; distinctive brands still have to do the Tiffany move — lock a meaning and police it — or next year’s feeds will be a sea of interchangeable wellness blues."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "8 Dec 2026",
+        "url": "https://www.creativebloq.com/features/5-ways-steven-spielberg-and-digital-domain-made-aliens-feel-real-in-disclosure-day",
+        "hed": "5 ways Steven Spielberg and Digital Domain made aliens feel real in Disclosure Day",
+        "fact": "Creative Bloq interviews Digital Domain VFX supervisor Joel Behrens on Spielberg’s Disclosure Day: the team built many one-off creature shots rather than reused assets; photoreal animal aliens were pushed to behave unnaturally (e.g. brighter fox eyes); a new muscle-simulation system improved fur and skin-tight alien motion; and the finale’s In Vivo 17 required wholesale CG replacement of a practical puppet, with skull “tectonic plates,” hue variation and wet, near-tearful eyes per Spielberg’s brief. Designs stayed grounded in documented sighting lore alongside Weta ship work.",
+        "why": "This is a masterclass in believable uncanny: photoreal base, behavioural offset, and material specificity (wet eyes, muscle under spandex-tight skin). Product and brand motion teams chasing “AI realism” keep skipping the second step — the intentional wrongness that makes the real feel other.",
+        "hook": "Make it photoreal. Then make it stare too hard.",
+        "teach": "On your next character or mascot motion pass, pick one realism rule to break on purpose — eye brightness, blink rate, or idle micro-movement — and A/B it against a fully naturalistic version with three non-design stakeholders. Keep the break only if recognition stays high.",
+        "signal": "Spielberg still wants actors reacting to a practical puppet while CG does the final alien. That hybrid pipeline is a rebuke to pure generative creature pipelines: presence on set remains a design constraint, not a nostalgic indulgence, because performance capture of human fear still beats a perfect mesh with nothing to look at."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "3 Dec 2026",
+        "url": "https://www.creativebloq.com/news/eurovision-song-contest-asia-debuts-hynotic-brand-identity",
+        "hed": "Eurovision Song Contest Asia debuts hypnotic brand identity",
+        "fact": "Creative Bloq reports NOT Wieden+Kennedy designed Eurovision Song Contest Asia’s identity around a kaleidoscope of overlapping multi-coloured Eurovision hearts, split into National Selection Show systems for 11 countries and a full-colour Grand Final motion system for Bangkok. Design director Lilia Quinaud says the brief was to feel fresh for a new audience yet familiar to Eurovision fans while honouring EBU master-brand guidelines. The piece frames the result as culturally vivid without leaning on continental stereotypes.",
+        "why": "Global event brands keep solving the same tension: master-brand compliance versus local electricity. The kaleidoscope heart is a modular motif that scales from social stubs to main-stage LEDs — a pattern system, not a logo lockup.",
+        "hook": "Eleven countries, one heart, infinite kaleidoscopes.",
+        "teach": "If you maintain a master brand with regional variants, define one generative motif (overlap, rotate, recolour) that local teams can play without redrawing the mark. Ship a one-page “allowed transformations” sheet before the next market launch.",
+        "signal": "Eurovision’s Asian expansion is a stress test for franchise identity: familiarity without cliché is now the brief more often than “make it iconic.” Agencies that only deliver a static lockup will lose these pitches to teams who design motion grammars first."
+      }
+    ],
+    "product": [
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+        "hed": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+        "fact": "TechCrunch reports Nothing launched the Ear (note) at $199 / £179: earbuds whose aluminum case acts as a retro tape-recorder with Talk and Record controls, Super Mics claiming pickup to 5 meters, 512 MB storage for up to 53 hours of recordings, and 28 hours of recording per charge. The Essential app (iOS, Android, Mac, web) transcribes, summarises and extracts action items; a recording LED and on-call audio alert exist, though Nothing still says consent is the user’s responsibility. Free tier includes 300 transcription minutes monthly; paid plans run $69.99/year for 1,200 minutes or $149.99/year unlimited, with MCP integration and a Granola partnership. Specs and privacy behaviour are company-described.",
+        "why": "AI hardware is converging on the boring thing that works: meeting capture. Nothing’s bet is form-factor piggybacking — improve the buds people already carry — while the real product is the Essential subscription and context export into other agents.",
+        "hook": "The meeting recorder hid inside the earbuds you already charge.",
+        "teach": "If you design any recording or transcript feature, ship a non-disableable disclosure signal (LED, audio chime, or both) and put consent copy next to the record control — not in a buried settings toggle. Test whether bystanders notice the signal in a noisy room.",
+        "signal": "Carl Pei’s line about not inventing a new daily wearable is the strategy note: AI gadgets win by parasitising existing habits. The privacy residual — long-range mics plus user-borne consent — is the design debt every “elegant” recorder ships with, and regulators will eventually price it."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "8 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+        "hed": "Nori launches an AI agent to help families manage their everyday lives",
+        "fact": "TechCrunch reports San Francisco’s Nori launched SuperNori, a family agent on its 15.6-inch Family Hub and apps that can meal-plan from household context, push shopping lists to Instacart, browse, email, place approved purchases, make phone calls, file school and medical documents, and control smart-home devices using mixed GPT and Gemini models. Nori says 200,000+ families use its apps, ~10,000 hubs sold since August, and 93%+ of hub buyers are paid subscribers — company figures. SuperNori is $59.99/year; advanced packs are $6.79/month; hub/app launch is 8 Dec for owners, app-only users next month.",
+        "why": "Most agent demos optimise one adult’s productivity. Nori is designing for shared household context — allergies, chores, school forms — which is a harder UX problem and a clearer job to be done than another personal secretary.",
+        "hook": "The agent gets a family email address. The mental load gets a delegate.",
+        "teach": "For any multi-user home or team agent, list which actions need shared consent versus individual approval. Prototype the purchase/call confirmation as a dual-gate (initiator + second adult) before you enable autonomous browsing.",
+        "signal": "A family agent with its own inbox and wallet is identity design as much as AI. The winners will be whoever solves shared memory without turning the kitchen tablet into a surveillance hub — permissions UX is the product moat, not the meal-plan prompt."
+      },
+      {
+        "pub": "Engadget",
+        "date": "8 Dec 2026",
+        "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
+        "hed": "Dex is making its AI language learning camera even more useful for kids",
+        "fact": "Engadget reports Dex launched the $279 Dex Pro, an AI kids’ camera that is 12% lighter with a mic claiming up to 90% background-noise reduction, plus software (also for existing Dex units) for voice notes, photo-launched stories managed in a Parents app, story reading from book pages, drawing/letter-stroke help, and Dex FM songs. Software supports 16 languages and 30+ dialects; colours add blue; a charging dock is included. Core features need internet (Wi-Fi or tether), with an optional international mobile plan whose pricing Engadget says was still pending.",
+        "why": "Kid AI hardware is drifting from single-purpose language toys toward always-online “companions.” That raises the design bar for parental controls, offline failure states and what counts as acceptable screen-adjacent time.",
+        "hook": "Point, shoot, learn a word — now also narrate, draw and lullaby.",
+        "teach": "If you ship any child-facing AI camera or voice feature, write the offline/degraded mode first: what still works without a network, what is blocked, and how the Parents app explains the outage in one sentence.",
+        "signal": "Connectivity as a requirement for a kids’ learning camera is the business model wearing a pedagogy costume. Expect schools and parents to start asking for local-processing tiers; products that only work as cloud pets will face the same trust cliff smart speakers hit."
+      },
+      {
+        "pub": "The Verge",
+        "date": "8 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+        "hed": "Apple’s robot HomeView may launch next year",
+        "fact": "The Verge, citing Bloomberg, reports Apple is looking to follow its HomeView smart display with a 2027 robotic version: a rectangular 9-inch screen on a moveable arm with a rotating base, sharing design elements with today’s HomeView and meant to feel “friendly” as an AI assistant. Bloomberg says Apple has discussed a WWDC reveal and is considering pricing from several hundred dollars up to $1,000. Unconfirmed rumour via Bloomberg as relayed by The Verge.",
+        "why": "Even as rumour, it sketches Apple’s likely domestic-robot thesis: not a biped butler, but a kinetic display whose motion design carries the personality. That puts industrial design and choreography ahead of LLM demos.",
+        "hook": "The HomePod grows an arm. Personality becomes a servo path.",
+        "teach": "If you are exploring animated hardware or on-screen agents, storyboard three non-verbal behaviours — idle, listening, escalating alert — before writing dialogue. Test whether people read intent from motion alone.",
+        "signal": "A lamp-like tabletop robot with undecided pricing is Apple testing whether presence can be a subscription to comfort. If it ships, every smart display without kinetic range will suddenly look socially dead — motion becomes a category checkbox overnight."
+      },
+      {
+        "pub": "The Verge",
+        "date": "9 Dec 2026",
+        "url": "https://www.theverge.com/tech/1052727/ikea-launches-its-first-smart-thermostat-for-just-e15",
+        "hed": "Ikea launches its first smart thermostat for just €15",
+        "fact": "The Verge reports Ikea’s Liljebagge is a €15 battery-powered smart thermostat for water-based radiators with a temperature display, using Matter-over-Thread to work with major smart-home platforms and Ikea’s Home Smart app via a Dirigera hub. It launches this month in select European countries, later including the UK, with no US plans because water-based radiators are uncommon there.",
+        "why": "Fifteen euros for a Matter thermostat is a pricing and interoperability flex. Ikea keeps teaching the market that smart-home UX wins when the SKU is disposable-cheap and standards-native.",
+        "hook": "A smart thermostat that costs less than lunch.",
+        "teach": "When scoping a hardware accessory, write the Matter/Thread (or equivalent) path before the companion-app exclusives. If the device cannot do its primary job through a third-party hub, cut scope until it can.",
+        "signal": "Ikea pricing a Thread thermostat at €15 compresses the mid-market smart climate category. Premium thermostat brands will have to sell comfort algorithms and service, not the valve — another reminder that industrial design at Ikea scale is a strategy weapon."
+      },
+      {
+        "pub": "The Verge",
+        "date": "8 Dec 2026",
+        "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+        "hed": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+        "fact": "The Verge reports Mophie’s Juice Pack Extreme ships this week at $99.95 — the same price as regular Juice Packs — adding a kickstand, MagSafe ring, tougher single-piece shell, raised camera/screen edges, lanyard loop and Camera Control cut-out for iPhone 18 Pro and Pro Max only. A 3,800mAh pack claims up to 50% extra battery life; Extreme adds ~163–185g and is a millimetre or two thicker than vanilla Juice Packs. Specs from Mophie as reported by The Verge.",
+        "why": "Accessory design rarely ships a real upgrade at flat price. Extreme is a case study in collapsing multi-piece assemblies into one rigid shell so battery cases stop feeling like temporary bricks.",
+        "hook": "Same price. Kickstand, MagSafe, fewer rattling parts.",
+        "teach": "On your next accessory or packaging redesign, list every multi-part seam users touch daily. Prototype a single-piece alternative and measure fit tolerance and failure modes before celebrating the BOM cut.",
+        "signal": "MagSafe as table stakes on a battery case shows Apple’s magnet ring won the accessory physics war. Competitors without magnetic ecosystems will keep shipping awkward clips while Mophie turns the case into a tiny dock — industrial design following the platform’s invisible standard."
+      }
+    ],
+    "industry": [
+      {
+        "pub": "The Guardian",
+        "date": "9 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+        "hed": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+        "fact": "The Guardian reports a previously unseen 2025 Scottish Enterprise impact evaluation implying that in a “max rollout” scenario £43.8bn of hyperscale datacentre investment would create about 40,000 one-off construction jobs but only 3,240 lasting full-time roles — roughly one direct FTE per £13.5m invested, counting operations only. Scotland launched a 26-week consultation on “green datacentre” criteria (renewables/low-carbon power, efficiency, water limits, heat reuse, community benefits) after a year-long planning moratorium; finance minister Hannah Mary Goodlad said proposals missing draft criteria would not be supported in principle. Experts quoted note profit leakage abroad and high public cost per job in US incentive studies.",
+        "why": "AI infrastructure politics just got a clean denominator: capital per permanent local job. Design and research leaders advising civic or enterprise site selection need that ratio in the brief beside latency and carbon slides.",
+        "hook": "£13.5 million per permanent job. The cloud has a headcount problem.",
+        "teach": "If your company or client pitches a datacentre or AI cluster to a city, add a one-page local-value scorecard: permanent FTEs, construction-only jobs, heat-reuse plan, and water disclosure. Refuse vanity investment totals without the per-job denominator.",
+        "signal": "Scotland’s consultation-plus-moratorium pattern will travel. Communities are done accepting “AI jobs” as a slogan when the spreadsheet shows a construction spike and a skeleton crew. Expect more design work on community-benefit UX — dashboards, heat networks, noise mitigation — as the price of planning consent."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "8 Dec 2026",
+        "url": "https://www.theguardian.com/society/2026/dec/08/forever-interns-rise-of-career-purgatory-graduate-jobs-uk",
+        "hed": "Forever interns: the rapid rise of career purgatory",
+        "fact": "In a Guardian “pass notes” piece, Adzuna data is cited showing UK graduate jobs almost halved between July 2025 and July 2026. The Intergenerational Foundation’s Toby Whelton describes a “constipated” labour market and about 650,000 “Sneets” (25–29-year-olds not in education, employment or training), arguing AI and costs shrink entry-level openings while incumbents cling to roles; creative fields are called out for a merry-go-round of underpaid internships and placements. Commentary format synthesising Adzuna and Intergenerational Foundation remarks.",
+        "why": "Junior design hiring is not merely slow — the rung is missing. Teams that still staff “internship to junior” pipelines without paid craft training are competing for a collapsing pool and training nobody.",
+        "hook": "Graduate jobs halved. The internship became a career.",
+        "teach": "Audit every unpaid or loosely paid placement on your team this week. Convert at least one into a paid 12-week role with a portfolio deliverable and a named mentor, or cancel it — stop using passion to subsidise production work.",
+        "signal": "When 25–29-year-olds are stuck in career purgatory branded as internships, mid-level designers become the new entry point — and burn out carrying work that used to train juniors. Orgs that do not redesign apprenticeship will import expensive mid-levels forever and wonder where the bench went."
+      },
+      {
+        "pub": "CNBC",
+        "date": "8 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/08/fortune-500-ai-career-skills.html",
+        "hed": "Fortune 500 jobs are going multidisciplinary. How workers can prepare for this AI-led shift",
+        "fact": "CNBC reports Guild CEO Bijal Shah telling the Changemakers podcast that Fortune 500 employers increasingly want multidisciplinary workers who connect silos, and that changing how people work is as hard as learning the tech. A Gallup study of more than 23,000 U.S. employees found 46% of non-users with AI access preferred current habits; 88% who strongly agreed AI fit existing processes used it at least a few times a week versus 55% who did not. Walmart, via Guild’s Live Better U, funds AI certificates (OpenAI, Google) and says a June survey of 2.1M+ associates found higher confidence among those who completed AI training — company-reported.",
+        "why": "Career advice for designers is shifting from tool fluency to cross-functional literacy. The Gallup split is the design insight: fit-into-workflow beats training theatre.",
+        "hook": "Fortune 500 does not want another specialist. It wants a dot-connector who will actually open the AI tab.",
+        "teach": "Run a 30-minute peer demo this week where one designer shows a live AI workflow inside an existing file (not a slide). Capture two adopted tactics from teammates and drop them into your team’s working agreement.",
+        "signal": "Shah’s message that employers talk more about multidisciplinary redeployment than layoffs is comforting until you notice the prerequisite: workers who can redefine their role. Pure craft specialists without product, data or ops fluency are the ones the silo collapse will strand."
+      },
+      {
+        "pub": "Campaign",
+        "date": "2 Dec 2026",
+        "url": "https://www.campaignlive.com/article/ai-causing-significant-changes-majority-entry-level-creative-roles-d-ad-finds/1976699",
+        "hed": "AI causing significant changes to majority of entry-level creative roles, D&AD finds",
+        "fact": "Campaign reports D&AD’s New Blood Early Careers Report surveyed 3,000+ emerging creatives, 45 practitioners and 20 educators across 88 countries: 43% of students/grads say the role they trained for “only somewhat exists” as expected; 84% of practitioners and 80% of educators report significant changes to entry-level creative roles in three to five years; 64% of practitioners say AI changed entry-level roles at their workplace quite/very significantly; 65% of early-career creatives say the industry is harder to enter; 86% are unclear what agency roles involve day to day. D&AD urges paid placements, live briefs and redesigned junior jobs.",
+        "why": "This is quantitative confirmation of the forever-intern vibe: the job description educators teach is drifting from the job that exists. Design managers who hire for 2019 junior shapes will keep complaining about “poorly prepared” grads.",
+        "hook": "84% of practitioners say the junior role already changed. The curriculum has not caught up.",
+        "teach": "Rewrite your junior designer job post around three weekly artefacts you actually need in 2026 (e.g. AI-assisted exploration, systems QA, research synthesis). Delete any requirement that describes a role you no longer staff.",
+        "signal": "D&AD saying the industry must co-own education is an admission that agencies automated away the apprenticeship tasks that taught judgment. Without redesigned junior work, AI does not just change roles — it deletes the on-ramp that made seniors possible."
+      },
+      {
+        "pub": "CNBC",
+        "date": "5 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+        "hed": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+        "fact": "CNBC reports President Trump signed the Bipartisan American Affordability and Jobs Act (BAAJA) on 3 Dec 2026, overhauling federal permitting, limiting permit revocation, narrowing some environmental reviews and shortening suit windows. For datacentres, analysts say benefits are mostly indirect via faster generation and transmission, while BAAJA makes datacentres pay full infrastructure costs built to serve them; Grid Strategies estimates $55B in transmission costs for datacentres, $35B from BAAJA ratepayer protections. White House claims larger bill savings than Rhodium’s $50–$78/year by 2040 estimate. Environmental and Tribal groups criticise the law.",
+        "why": "Federal permitting just shifted who pays for the wires feeding AI campuses. Product orgs planning US inference footprint need to treat interconnection cost and local politics as first-class constraints alongside GPU price.",
+        "hook": "Faster permits. Datacentres pick up more of the grid cheque.",
+        "teach": "Add a line to any AI capacity brief: expected share of transmission/upgrade costs and the local permitting path (federal vs state/zoning). If finance cannot answer, your launch geography is not decided.",
+        "signal": "BAAJA speeding power plants while leaving zoning to cities means the protest surface moves local — exactly where Scotland-style job maths bite. Hyperscalers may clear federal process faster and still lose years at county hearings where “community benefit” is the real UX brief."
+      }
+    ]
+  }
+}
