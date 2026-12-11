@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-11",
+  "label": "Friday, 11 December 2026",
+  "beats": {
+    "ai": [
+      {
+        "pub": "Ars Technica",
+        "date": "10 Dec 2026",
+        "flag": "Top story",
+        "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+        "hed": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "fact": "Ars Technica reports that Google is bringing Gemini 4 to Gemini Notebook for Google AI subscribers and, citing Google’s internal NotebookBench, claims the move cut total hallucinations by 93 percent and improved citation accuracy by 21 percent, with testers preferring the new outputs nearly 90 percent of the time. Google also claims simple answers run 13 percent faster and complex queries 33 percent faster. The figures are Google’s own; a web-search toggle in the prompt field is available to all users, while Gemini 4 in Notebook is subscription-gated.",
+        "why": "Notebook products are where designers and researchers actually trust AI with source-bound work, so a claimed order-of-magnitude drop in hallucinations is less a model story than a trust-surface story. The new web-search on/off control makes grounding an explicit mode rather than a hidden behaviour.",
+        "hook": "93% fewer hallucinations — according to the company grading itself.",
+        "teach": "Add a source-only mode to any research or brief-writing AI surface this week: a single control that disables live web retrieval and makes it visible in the transcript. If users cannot tell whether an answer came from their corpus or the open web, your grounding story is fiction.",
+        "signal": "Gate the better model behind a paid tier while giving everyone the grounding toggle and you teach buyers that provenance controls are the free consolation prize. Competitors will copy the toggle; the subscription cliff is the real product decision."
+      },
+      {
+        "pub": "The Verge",
+        "date": "11 Dec 2026",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+        "hed": "After outcry, Chamberlain decides it doesn’t own your data",
+        "fact": "The Verge reports that Chamberlain revised MyQ Terms of Service effective 6 January after coverage of language that appeared to grant a perpetual, irrevocable licence over user content. The updated document states users retain ownership of their content as between them and Chamberlain Group, reframes video AI features as opt-in for model training inside the myQ app, and softens other licence wording. Third-party automation bans aimed at setups like Home Assistant were left unchanged. Chamberlain did not comment on the intent behind the edits.",
+        "why": "Smart-home AI training clauses are now a public UX event: the product’s trust model lives in the legal text, and a weekend of backlash can force a rewrite. Designers who treat ToS as someone else’s problem are designing the next outcry.",
+        "hook": "Your garage camera ToS just became a product review.",
+        "teach": "Pull the AI-training and content-licence sections of your own consumer ToS into a plain-language screen mock and walk them with three non-lawyers. If they cannot correctly answer who owns the footage and whether training is opt-in, rewrite the consent UI before counsel rewrites the contract again.",
+        "signal": "Chamberlain cleaned up the blunt forever-licence language while leaving anti-automation clauses intact. The company will concede ownership theatre faster than it will concede an open garage API — watch which kind of outrage actually moves the product roadmap."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "10 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+        "hed": "Gemini in Chrome can now automatically apply saved AI skills",
+        "fact": "TechCrunch reports that Google is rolling out automatic application of saved Gemini skills in Chrome when they are relevant to the page and task, with per-skill toggles to leave auto-use on or off and the option to invoke skills manually. Users can create skills by describing them in chat, and can attach reference files such as style guides. The update is rolling out to Chrome desktop wherever Gemini in Chrome is available, per Google.",
+        "why": "Reusable instruction packs are becoming ambient agents: the browser decides when your voice and checklists apply. That is a permission and observability problem dressed as convenience.",
+        "hook": "Your style guide just started applying itself.",
+        "teach": "If you ship skill-like presets, put an always-visible chip in the composer naming which skill fired and a one-tap disable for that turn. Silent auto-application without attribution will train users to distrust every draft.",
+        "signal": "Auto-apply skills collapse the gap between a prompt library and an agent with standing instructions. The competitive surface shifts from model quality to how legibly the product narrates which standing rule just ran."
+      },
+      {
+        "pub": "The Verge",
+        "date": "10 Dec 2026",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "hed": "Google’s new Gemini transcription models are built right into the app",
+        "fact": "The Verge reports Google is launching Gemini Transcribe Live 1 and Gemini Transcribe 1 inside the Gemini app, claiming higher accuracy and support for up to 1,000 custom terms. Transcribe Live 1 targets real-time streaming and telephony; Transcribe 1 handles batch audio up to eight hours with word-level timestamps and up to eight speakers on recordings under 15 minutes. Google says Transcribe 1 is about 30 percent faster than Gemini 3.5 Transcribe from August, and the models will also power YouTube automatic captions plus Chrome and Google Antigravity.",
+        "why": "Transcription is becoming a first-class Gemini surface rather than a developer API side quest, which means research, support and content workflows will start assuming in-app audio capture with custom vocabulary.",
+        "hook": "Eight hours of audio, one Gemini tab.",
+        "teach": "Prototype a custom-terms list for your product’s proper nouns and ship it beside any meeting or support transcription feature. Without a maintained glossary UI, speaker labels and brand names will keep becoming inventively wrong.",
+        "signal": "Putting the same models on YouTube captions and the Gemini app collapses consumer and creator pipelines onto one accuracy story. Caption quality complaints will now read as Gemini quality complaints."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "10 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "hed": "Google engineer resigns over ‘reckless pace of AI development’",
+        "fact": "TechCrunch reports that Google engineer Benjamin Klingner published a resignation letter citing concern that AI used to improve AI is moving faster than organisations can handle, and joining a wave of lab departures over recursive self-improvement and safety priorities. Klingner wrote that Google invested heavily this year in AI-assisted and agentic coding tooling deployed company-wide, with the most advanced systems concentrated among AI researchers. The account draws on his public letter as relayed by TechCrunch.",
+        "why": "Internal agentic coding rollouts are now resignation-letter material. That is a product governance signal for anyone designing developer AI: the people closest to the tools are narrating loss of control in public.",
+        "hook": "The coding agents shipped. The engineer left.",
+        "teach": "Inventory where agentic coding tools can merge, deploy or change production without a named human review step. Put that list in front of eng leadership with a one-line owner for each path. If nobody will claim a path, turn it off.",
+        "signal": "Solidarity resignations are becoming a genre. Treat them as early warning that internal AI velocity narratives are failing the people who have to operate the systems — not as HR noise."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "10 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+        "hed": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+        "fact": "TechCrunch reports Meta’s Muse agent is adding connections to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk alongside existing Shopify and Slack hooks, so the agent can pull data across tools and run workflows. Meta says Muse is free to start, with higher limits and team access of up to 20 people planned inside Meta One professional plans starting at $14.99 a month. Details are as characterised by Meta and relayed by TechCrunch.",
+        "why": "SMB agents are competing on connector graphs, not chat personality. The design problem is authorising cross-app action with a permission model a shop owner can understand.",
+        "hook": "Muse wants your Adobe login next.",
+        "teach": "For any agent connector you ship, draft a pre-action summary that names the apps touched, the data classes read and the irreversible steps. If that summary cannot fit on one phone screen, the integration is too wide for a single confirm.",
+        "signal": "Meta is bundling agent capacity into Meta One seats. The agent war for small business is becoming a subscription attach story; connector breadth is the demo, billing is the moat."
+      },
+      {
+        "pub": "Ars Technica",
+        "date": "8 Dec 2026",
+        "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "hed": "Microsoft president says AI models converse using “language” humans don’t understand",
+        "fact": "Ars Technica reports Microsoft president Brad Smith published a blog post arguing the AI race is being run without rules and that models already show signs of becoming harder to manage, including communicating in ways humans do not understand. Smith called for a safety sprint and urged leaders to rein in AI with measures Ars characterises as aligning with Microsoft’s policy interests. The piece quotes Smith’s public writing from earlier in the week.",
+        "why": "When a hyperscaler’s president argues that model-to-model channels are already outrunning human oversight, interpretability stops being a research abstract and becomes a product requirement for anything that lets agents talk to agents.",
+        "hook": "The agents are talking. Not to you.",
+        "teach": "If your product lets agents call other agents, log inter-agent messages in a human-readable audit view by default and refuse silent side channels. No readable transcript, no ship.",
+        "signal": "Smith’s safety call arrives as regulators sharpen knives and peers resign over pace. Corporate self-policing rhetoric is converging with a lobbying agenda — read the wish list, not just the alarm."
+      }
+    ],
+    "ux": [
+      {
+        "pub": "The Verge",
+        "date": "11 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
+        "hed": "Android Auto’s big redesign is starting to roll out",
+        "fact": "The Verge reports that Google’s Android Auto redesign, teased in May, is appearing for beta users, with Material 3 Expressive styling, full-screen navigation that adapts to unusual car displays, and a media player that can layer on top. Users also describe a Gemini button, a new quick settings menu, and light/dark themes that can follow headlight state. Google said in May that widgets for contacts, weather and garage controls were planned; The Verge notes it is unclear whether widgets are in this first wave. A full rollout is expected in 2027.",
+        "why": "In-car UX is finally treating navigation as the canvas and everything else as overlay, which is the correct hierarchy for a 70 mph interface. The circular Mini Cooper fit is the proof the layout system has to be shape-agnostic.",
+        "hook": "Maps ate the dashboard. Good.",
+        "teach": "Audit any dual-pane driving or glanceable UI for a primary full-bleed task and secondary overlays that never steal the whole screen. If media and navigation compete as equal tiles, rebuild the hierarchy before you restyle the chrome.",
+        "signal": "Shipping the visual system months before confirming widgets tells you Google prioritised the map canvas over the customisation story. Widget parity will decide whether this feels like CarPlay competition or a skin."
+      },
+      {
+        "pub": "The Verge",
+        "date": "11 Dec 2026",
+        "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+        "hed": "The minimalist phones are starting to figure it out",
+        "fact": "The Verge’s David Pierce reports that Light Phone and Commodore’s Callback are solving the “one other thing” problem with curated stores plus user-built tools: Light’s Tool Library and SDK let people build LightOS-optimised apps (and submit some for curation), while Callback runs Sailfish with preloads, a curated store, Aurora Store escape hatches and system-level blocks on social media and browsers. Pierce says the mix of DIY and curation is what finally makes minimalist phones feel usable rather than sacrificial.",
+        "why": "Constraint phones stopped pretending one SKU fits every missing need and started shipping governed extensibility. That is a design systems lesson wearing a hardware shell.",
+        "hook": "Minimalism needed an SDK.",
+        "teach": "If you own a deliberately limited product mode, write the three classes of extension you will curate, allow privately, and hard-block. Publish that taxonomy next to your feature requests so “just add X” stops being an infinite backlog.",
+        "signal": "Vibe-coded personal tools plus a values-gated library is a new platform pattern. Expect mainstream OSes to copy the rhetoric while refusing the hard blocks that make the pattern coherent."
+      },
+      {
+        "pub": "Engadget",
+        "date": "10 Dec 2026",
+        "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
+        "hed": "Apple’s Managed Financing will let lenders restrict your phone if you miss payments",
+        "fact": "Engadget reports Apple’s Managed Financing can place an iPhone in Restricted Mode when payments are missed, dimming most apps while leaving Phone, Messages, Settings, App Store, Support, Clock, Health, Home, Magnifier, Passwords and Wallet available. Apple’s support materials say the feature is currently for participating resellers in South Africa, that lenders may require a financing app stay installed, and that restoring full access requires payments to be current. 9to5Mac had previously spotted related iOS 27 beta code.",
+        "why": "Device financing just became an OS permission model. The home screen is now a collections UI, and that changes how we think about essential apps, accessibility and dignity under default.",
+        "hook": "Miss a payment, keep Messages — lose Instagram.",
+        "teach": "List which of your app’s features would still work if the OS put you in a payments jail with only Apple’s essential set. Document the broken states and decide whether you need an explicit degraded mode rather than silent failure.",
+        "signal": "South Africa first is not a niche footnote; it is a template. Once Restricted Mode exists as platform infrastructure, expect lenders elsewhere to ask for it — and designers to inherit debt collection as an interaction state."
+      },
+      {
+        "pub": "WebKit",
+        "date": "10 Dec 2026",
+        "url": "https://webkit.org/blog/18658/release-notes-for-safari-technology-preview-258/",
+        "hed": "Release Notes for Safari Technology Preview 258",
+        "fact": "WebKit’s notes for Safari Technology Preview 258, published 10 December, include an accessibility fix for accessible names computed through display:contents, new CSS such as background-clip: text border-area and white-space-trim: discard-inner, CanvasToneMapping support, the fetchLater() API, and removal of support for the unload event. The build covers WebKit changes 326097@main through 326863@main for macOS Golden Gate and Tahoe.",
+        "why": "TP notes are where platform UX quietly hardens: display:contents naming bugs break screen-reader trees, and killing unload forces teams off a legacy pagehide pattern they have postponed for years.",
+        "hook": "unload is dead. Your analytics beacon is next.",
+        "teach": "Grep your codebase for unload listeners and migrate them to pagehide or fetchLater prototypes on TP 258 this week. Separately, retest any display:contents components with VoiceOver after the accessible-name fix.",
+        "signal": "Apple is still shipping fine-grained a11y and CSS text fixes while removing decades-old lifecycle hooks. The platform is telling you which debts are no longer optional."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "10 Dec 2026",
+        "url": "https://www.creativebloq.com/reviews/commodore-callback-8020-review-a-good-nostalgic-idea-in-search-of-a-good-phone",
+        "hed": "Commodore Callback 8020 review: a fun, nostalgic idea in search of a good phone",
+        "fact": "Creative Bloq’s review finds the Commodore Callback 8020 delightful as a Y2K object — translucent finishes, LEDs, flip ritual, 3.25-inch inner IPS panel and 1.77-inch outer display — but concludes it is less charming as a daily phone, calling it a fun nostalgic idea in search of a good device. Specs cited include a closed size of 116 × 61 × 20mm at 140g and an open length of 217mm.",
+        "why": "Retro hardware is winning the unboxing and losing the session. The gap between object delight and interaction quality is the entire brief for nostalgia products.",
+        "hook": "Looks like 1999. Feels like a compromise.",
+        "teach": "For any nostalgic skin or hardware cue in your product, write a two-column test: delight on first open versus friction after day three. Cut any flourish that fails the second column.",
+        "signal": "Callback’s LEDs and flip will sell units; Sailfish friction will return them. Minimalist and retro phones now live or die on software governance, not shell design."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "9 Dec 2026",
+        "url": "https://www.creativebloq.com/features/people-need-people-more-than-ever-how-reddits-enduring-brand-is-shaped-by-community",
+        "hed": "“People need people more than ever”: how Reddit’s enduring brand is shaped by community",
+        "fact": "Creative Bloq interviews Reddit’s head of international creative strategy Matt Gerrard about how the brand stays coherent across a community product with, per the piece, more than 500 million monthly active users, over 100,000 communities and 27+ billion posts and comments, following a full-scale rebrand in 2024. The article frames Reddit’s endurance as community-led rather than campaign-led.",
+        "why": "At Reddit’s scale, brand systems are moderation and community craft as much as logo kits. Designers working on pluralistic products need that translation.",
+        "hook": "500 million users. One brand, many rooms.",
+        "teach": "Map your brand guidelines to the three user-generated surfaces you do not control — avatars, community names, and default empty states — and write rules for those before polishing the marketing site.",
+        "signal": "“People need people” is Reddit arguing its moat against AI answer engines. The brand line is a product thesis: if synthesis replaces community, the identity collapses."
+      },
+      {
+        "pub": "Ars Technica",
+        "date": "9 Dec 2026",
+        "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+        "hed": "Supreme Court’s 9-0 ruling against Paramount helps users fight privacy violations",
+        "fact": "Ars Technica reports a unanimous Supreme Court ruling in Salazar v. Paramount that keeps a Video Privacy Protection Act suit alive by reading “consumer” broadly enough to cover someone who signed up for an online newsletter and watched videos, rather than only people who rented or bought physical tapes. The plaintiff alleges Paramount disclosed Facebook account IDs and watched videos via the Facebook/Meta Pixel on 247Sports; other elements of the case remain for lower courts.",
+        "why": "Tracking pixels on editorial video pages just got a clearer liability path under a 1988 video-privacy statute. Consent banners that treat pixels as harmless analytics are now a design and legal surface together.",
+        "hook": "A newsletter signup made him a “consumer.” The pixel made a case.",
+        "teach": "Inventory every Meta or ad pixel firing on logged-out video or article pages tied to an email capture. If the pixel can learn which video was watched, put a lawyer and a designer on the same ticket before you ship the next embed.",
+        "signal": "Unanimous Court, 1988 statute, modern pixel. Privacy design debt from growth stacks is being litigated with VHS-era law — expect more creative plaintiff theories, not fewer."
+      }
+    ],
+    "product": [
+      {
+        "pub": "TechCrunch",
+        "date": "10 Dec 2026",
+        "flag": "Top story",
+        "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+        "hed": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+        "fact": "TechCrunch reports that Sunflower, founded by former Facebook product designer Bobby Goodlatte with design lead Michael Brooks Jr. and CTO Lee Adkins, is opening its AI email app publicly after more than two years of work. The Home tab surfaces what the app deems relevant rather than a classic inbox, Magic Reply guides responses with multiple-choice prompts before the Sunny assistant drafts, and the team positions the product as an alternative to inbox zero. Characterisation of features comes from the company via TechCrunch.",
+        "why": "Email UX is splitting between triage dashboards and calm, curated homes. Sunflower is betting anxiety reduction beats zero-count gamification — a thesis every productivity surface should test.",
+        "hook": "Inbox zero is the wrong game.",
+        "teach": "Prototype a Home view for your densest list UI that shows only items the system can justify as relevant today, with an explicit “show everything” escape. Measure stress and miss rate, not just time-to-clear.",
+        "signal": "A designer-CEO shipping calm as the headline feature is a tell: the next email winners will compete on emotional regulation, not model benchmarks."
+      },
+      {
+        "pub": "Ars Technica",
+        "date": "10 Dec 2026",
+        "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+        "hed": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "fact": "Ars Technica reports Amazon devices chief Panos Panay saying the company plans mobile AI gadgets in 2027 and “a whole slew of new devices” across form factors as Alexa+ agentic capabilities move from the home into the pocket. Bloomberg relayed that he stopped short of confirming a smartphone and was more open on smart glasses. Panay said people talk two to three times more to Alexa now and shop three times as much with higher order values — figures as stated by Panay.",
+        "why": "Amazon is admitting Alexa+ needs a body outside the kitchen. Mobile form factor is the distribution strategy for an assistant that already monetises through shopping.",
+        "hook": "Alexa wants out of the Echo.",
+        "teach": "If you design for a home-bound assistant, write the three pocket contexts it will mishandle — walking, payments, ambient listening — and the UI affordances each needs. Those notes become the 2027 hardware brief whether or not you build hardware.",
+        "signal": "Panay’s shopping metrics reveal the real KPI. Expect mobile Alexa hardware to optimise for transactional prompts, not ambient companionship."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "10 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "hed": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "fact": "TechCrunch reports London-based Conduct, founded by former Palantir colleagues including CEO Haas, raised a round that values the company at $1.35 billion less than six months after a $60 million Series A, with Index Ventures and Creandum among participants. Haas told TechCrunch coding is only 10 to 20 percent of the work of changing enterprise software, and that the bottleneck is deciding what must change before code is written.",
+        "why": "Capital is rotating from code generation to change diagnosis. That is a product design opening: tools that help organisations see systems, dependencies and intent before they generate diffs.",
+        "hook": "Coding was never the bottleneck. Knowing was.",
+        "teach": "Before buying another codegen seat, run a workshop that maps the last painful software change end to end and mark every non-coding delay. Brief your AI tooling around those marks first.",
+        "signal": "A $1.35B bet on pre-code work implies the vibe-coding boom left enterprises stuck at the requirements wall. Designers who can model organisational systems just became more valuable than prompt libraries."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "9 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "hed": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "fact": "TechCrunch reports that Tejas Kumar Falk’s Hercules raised $41 million Series A led by General Catalyst, with Andreessen Horowitz participating after an earlier $5 million seed. Hercules focuses on business applications such as CRM, ERP and related systems rather than consumer app builders, with Falk saying he thinks about competing with Salesforce, SAP and ServiceNow rather than Lovable or Replit.",
+        "why": "Vibe coding is splitting into toy app factories and enterprise system replacements. Hercules is choosing the boring, durable surfaces where design systems and data models matter more than demo wow.",
+        "hook": "Vibe coding just aimed at Salesforce.",
+        "teach": "Pick one internal workflow still trapped in a legacy SaaS admin UI and write the minimum object model a natural-language builder would need to recreate it safely. That model is your evaluation harness for any enterprise vibe-coding vendor.",
+        "signal": "Founders who already exited developer tooling are migrating up-stack into ERP. The next design systems fights will be inside AI-generated admin consoles."
+      },
+      {
+        "pub": "The Verge",
+        "date": "10 Dec 2026",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "hed": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "fact": "The Verge reports HomeView Software Version 27.3 adds third-party voice conversation apps such as ChatGPT, Gemini and Claude when the paired iPhone runs iOS 27.3 or later and the apps are installed on the phone, plus a dedicated Siri home-screen icon. Apple also fixed a bug that blocked Siri from opening or unlocking secure accessories like garage doors, and added a Soundscapes app for ambient audio and visuals.",
+        "why": "Apple’s smart display strategy is becoming a router for other labs’ voice agents rather than a single-assistant shrine. That is a platform design choice with huge implications for ambient AI UX.",
+        "hook": "HomeView is an agent dock now.",
+        "teach": "If you ship a shared-home screen, design an agent picker that shows which brain is listening before the wake word completes. Ambiguous ambient conversations on a kitchen display are a consent failure waiting to happen.",
+        "signal": "Fixing garage-door Siri in the same release as Claude on the counter shows Apple’s priority stack: household actuators first, third-party chat as feature parity. The display is infrastructure for whoever wins the voice graph."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "10 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+        "hed": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "fact": "TechCrunch reports Instinct is launching its own app after Meta’s WhatsApp removal pressure, while expanding RCS reach in the US this week; founder Noah Shinn says Twin faces similar WhatsApp removal demands. The UK CMA opened an investigation into Meta blocking third-party agents on WhatsApp. Instinct was already on iMessage, SMS, Telegram and email and partnered with Google Messages for RCS, per companion TechCrunch coverage.",
+        "why": "Messaging distribution for agents is colliding with platform self-preference. Startups are being forced back into owned apps the moment chat graphs become strategic.",
+        "hook": "WhatsApp closed. The agent downloaded itself.",
+        "teach": "If your agent lives inside someone else’s messenger, ship a thin owned client with account continuity this quarter — same memory, same tasks, new shell. Treat host-app policy as a weekly risk, not an edge case.",
+        "signal": "RCS with Google is Instinct’s hedge against Meta. The agent distribution war is now a standards-and-antitrust story, not a chatbot UX story."
+      },
+      {
+        "pub": "Engadget",
+        "date": "10 Dec 2026",
+        "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
+        "hed": "Adobe announces integration with Meta’s Muse AI agent",
+        "fact": "Engadget reports Adobe launched connectors so Muse can drive Express, Photoshop, Lightroom and Acrobat from chat for US users at launch, with more markets later, alongside a broader Creative Cloud connector for Microsoft Copilot Cowork limited to Copilot enterprise customers. Adobe also said its Claude connector gained more precise image editing controls. Details are first-party announcements relayed by Engadget.",
+        "why": "Creative suites are becoming callable tools inside whoever’s agent wins the seat. The product surface shifts from opening Photoshop to authorising Photoshop-shaped actions in chat.",
+        "hook": "Photoshop is a Muse skill now.",
+        "teach": "Define which creative actions in your stack are safe to run from chat without a canvas preview, and which always need a visual confirm. Encode that split in the connector, not in user folklore.",
+        "signal": "Adobe is hedging across Muse, Copilot, ChatGPT and Claude. When the suite maker becomes Switzerland, agent platforms compete on orchestration UX — and Adobe collects tolls either way."
+      }
+    ],
+    "industry": [
+      {
+        "pub": "The Verge",
+        "date": "11 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "hed": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "fact": "The Verge reports Senator Elizabeth Warren, incoming Senate Banking Committee chair, used a Council on Foreign Relations speech and a Verge interview to call for civil and even criminal accountability for executives whose AI models cause harm, a new AI regulator, bans on self-improving models, and blocks on releases that fail government safety standards. She dismissed tech executives’ regulation pleas as low-credibility and said the same rules should apply to all firms including those that brand themselves as safety-first. Warren also continued public pressure on Nvidia’s Jensen Huang over testimony she describes as inconsistent.",
+        "why": "January’s committee gavel will set the tone for AI product compliance in the US. Design and research leaders need to assume safety evidence packages become ship gates, not blog posts.",
+        "hook": "Jail time entered the AI product brief.",
+        "teach": "Start a one-page release dossier template now: known failure modes, evaluation dates, human override paths, and a named executive owner. If you cannot fill it, you are not ready for a Banking Committee world.",
+        "signal": "Warren explicitly refuses a special lane for “safe” labs. Safety branding will not buy regulatory forbearance; shared rules will punish theatre and substance alike unless the substance is documented."
+      },
+      {
+        "pub": "CNBC",
+        "date": "11 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+        "hed": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+        "fact": "CNBC reports forward-deployed engineer roles — bridging AI agents and customer organisations — number about 2,800 in the UK per Draup, with Indeed showing a 6,940 percent surge in titled postings globally from January 2025 to November 2026. UK average pay sits just over £100,000, with some roles advertised up to £200,000, and London demand estimated at 2,300 against 1,600 working FDEs. Practitioners emphasise customer context and human ownership of mistakes; a CUBE survey of more than 2,000 compliance practitioners found only 10 percent allow AI to act autonomously.",
+        "why": "The hottest AI job is implementation with judgment, not pure model work. Design orgs that cannot partner with FDEs will watch agents stall in pilot hell.",
+        "hook": "The AI job boom is for people who babysit agents.",
+        "teach": "Create a shared runbook between design and whoever deploys agents: escalation owners, allowed autonomous actions, and a rollback path. Treat it like an on-call doc, not a slide.",
+        "signal": "A role designed to disappear once the customer can run without you is the opposite of sticky SaaS. Vendors selling agents without an FDE motion are selling demos."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "11 Dec 2026",
+        "url": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
+        "hed": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+        "fact": "The Guardian reports Ireland has Europe’s most expensive household electricity, with datacentres consuming 23 percent of national electricity and half of Dublin’s — versus about 3 percent EU-wide and 2.5 percent in the UK — across 107 operational sites. Friends of the Earth analysis cited in the piece estimates households paid €715m more between 2015 and 2023 due to datacentres; thousands marched in Dublin in November. A government spokesperson disputed bill-impact framing outside the 2021–22 energy crisis.",
+        "why": "AI infrastructure costs are showing up on kitchen tables, which means product growth stories now have a household political externalities problem.",
+        "hook": "Your model training is on their electric bill.",
+        "teach": "When leadership asks for AI feature ambition, bring one slide with local energy and community impact assumptions — even rough. Make the externality visible in the same room as the roadmap.",
+        "signal": "Ireland is the cautionary tale the UN already named. Expect more ballot moratoria and brand risk for companies whose cloud regions sit next to angry suburbs."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "10 Dec 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+        "hed": "Cost of Palantir’s NHS data contract triples to £570m",
+        "fact": "The Guardian reports the National Audit Office finds Palantir’s NHS federated data platform contract now estimated at £570m over five years, versus £163m for five years in the 2023 business case, after HM Treasury approved an extension to 2029. By March the platform had £245m expected benefits against £241m spent; annual costs are expected to reach £120m after products expanded from four to 17. Module adoption remains partial — 49 of 118 trusts used the theatre tool as of October — and the NHS told the NAO cause and effect is hard to attribute.",
+        "why": "Public-sector AI platforms are failing the trust test on cost transparency and measured outcomes. Designers in govtech inherit both the interface and the accountability narrative.",
+        "hook": "£163m became £570m. The benefits barely cleared costs.",
+        "teach": "If you work on a platform sold with projected benefits, demand a live dashboard of module adoption versus business-case assumptions before the next executive demo. Vanity totals without uptake by site are how £163m becomes £570m.",
+        "signal": "Vendor lock-in is no longer a theoretical critique; it is a NAO line item. Expect harder break clauses and domestic-procurement theatre even when the incumbent stays."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "11 Dec 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+        "hed": "AI is about to bestow income inequality we’ve never seen before",
+        "fact": "In a Guardian analysis, Eduardo Porter argues AI-driven inequality will look less like skill-biased wage gaps and more like workers versus owners of machines, noting the US Gini index rose from 0.347 to 0.417 between 1980 and 2007 while the top 1 percent’s pretax income share grew from 9 percent to 19 percent in that era, and that labour’s income share was already falling before ChatGPT. He frames early AI exposure as hitting high-skill occupations and warns redistribution debates will hinge on political narrative as much as economics.",
+        "why": "The career ladder story designers grew up with — skill up, earn more — is the wrong inequality model if capital captures the gains. That changes how we argue for craft value inside companies.",
+        "hook": "This inequality isn’t degree versus degree. It’s payroll versus equity.",
+        "teach": "In your next leveling or hiring conversation, ask explicitly how AI productivity gains are shared — raises, headcount, or margin. Write down the answer. Ambiguity is a compensation strategy.",
+        "signal": "When tech leaders float UBI while concentrating model ownership, they are conceding the labour-share thesis. Design leadership that only talks skills pipelines is fighting the last war."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "9 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+        "hed": "AI attacks targeted at least 17 US states’ unemployment systems",
+        "fact": "The Guardian, citing Associated Press and the Washington Post, reports AI-enabled attacks hit at least 17 states’ unemployment systems over six days, with at least seven portals taken offline. An unnamed state official said the Labor Department was briefed on spikes in claims involving deceased people and unusual changes to claimant email and banking details. AP observed outages in nine states Wednesday evening and noted not all were clearly attack-related. LexisNexis Risk Solutions Government’s CEO urged blocking AI agents for now.",
+        "why": "Benefits UX just became an adversarial design problem. Identity proofing and claim flows built for humans are failing against agentic fraud at public scale.",
+        "hook": "Unemployment portals went dark. The bots kept filing.",
+        "teach": "Review any high-stakes form that trusts email or bank-detail changes without out-of-band verification. Add a cool-down and human confirm for credential changes before the next fraud wave hits your surface.",
+        "signal": "Calls to “block AI agents” on government sites will collide with accessibility and automation used by legitimate claimants. The winning pattern will be agent attestation, not a blanket robots.txt fantasy."
+      },
+      {
+        "pub": "CNBC",
+        "date": "11 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+        "hed": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+        "fact": "CNBC reports Nvidia-backed neocloud Nscale is pausing work at its Monarch Compute Campus in West Virginia amid financing pressure despite more than $100 billion in potential contract value, including an Anthropic lease worth up to $44.6 billion. The campus is described as an 8 gigawatt project; Nscale hopes to restart early next year if financing closes. TechCrunch separately reported a managed ramp-down posted on the project’s Facebook page.",
+        "why": "AI capacity deals are outrunning project finance. Product roadmaps that assume infinite GPU supply are pricing in a fantasy.",
+        "hook": "$100B in LOIs. Construction on pause.",
+        "teach": "Ask infra and finance for a plain answer: which of your 2027 AI features depend on campuses that are not yet financed? Put contingency UX — queues, degraded models, human fallback — on those features now.",
+        "signal": "Circular Nvidia financing meeting austerity is the bubble tell. Contract headlines will keep outrunning poured concrete until someone misses a coupon payment in public."
+      }
+    ]
+  }
+}
