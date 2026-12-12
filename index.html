@@ -378,7 +378,13 @@ img{max-width:100%}
     <input class="search" id="q" type="search" placeholder="Search this edition…" aria-label="Search stories in this edition">
     <ul class="archive" id="archive">
       <li>
-        <button class="ed-link" type="button" data-ed="2026-09-07" aria-current="true">
+        <button class="ed-link" type="button" data-ed="2026-12-12" aria-current="true">
+          <span class="d">12 Dec 2026</span>
+          <span class="m">Sat · 26 stories</span>
+        </button>
+      </li>
+      <li>
+        <button class="ed-link" type="button" data-ed="2026-09-07">
           <span class="d">7 Sep 2026</span>
           <span class="m">Mon · 24 stories</span>
         </button>
@@ -441,6 +447,482 @@ img{max-width:100%}
     <p class="empty" id="empty" hidden="">Nothing in this edition matches that filter.</p>
 
     <div id="editions">
+
+      <!-- ############ EDITION 2026-12-12 ############ -->
+      <article class="edition" data-ed="2026-12-12" data-label="Saturday, 12 December 2026">
+
+        <section class="beat" data-beat="ai">
+          <div class="beat-head"><h3>AI &amp; Tooling</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Wired</span> · <span>12 Dec 2026</span> <span class="flag">Top story</span></div>
+              <h4 class="hed"><a href="https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security" target="_blank" rel="noopener">AI Security Risks Have Created a ‘Closing Window of Peril’</a></h4>
+              <p class="fact">In a Wired interview published 12 December, former CISA director Jen Easterly says the US is in a “closing window of peril,” that AI labs “know how to make these capabilities more powerful” but “don’t know how to make them safer,” and that without constraints traditional cryptography could be “severely weakened, if not broken, within the next six months to a year.” She frames the core issue as product safety requiring binding regulation, not voluntary corporate citizenship. Views are hers, not confirmed intelligence findings.</p>
+              <p class="why"><b>Why it matters</b>This is the clearest public translation yet of the crypto scare into product language: alignment talk is a distraction; seatbelts and liability are the analogy. Designers shipping agentic and crypto-adjacent flows suddenly sit inside a national-security product-safety argument.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The former cyber chief just called your AI feature a seatbelt problem.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>For every AI surface that can act, store, or export: write the failure mode in plain language a non-engineer can read, plus the undo and the human who owns it. If you cannot name those three, you are shipping power without a safety affordance.</p>
+                    <p><span>Signal</span>Easterly’s six-to-twelve-month crypto clock, set against her point that CISA has no Senate-confirmed director, means the communications vacuum is now a design constraint. Expect sudden, poorly socialised protocol changes; products that treat encryption and agent permissions as invisible plumbing will break in public.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video" target="_blank" rel="noopener">Google’s SynthID Detector is checking for C2PA metadata now</a></h4>
+              <p class="fact">The Verge reports that Google’s SynthID Detector can now surface C2PA content credentials—producer, apps used, assets, and edit timeline—alongside SynthID watermarks. Google said HeyGen will begin using SynthID, and Google Cloud made its Verify AI API generally available for images, checking generative characteristics plus C2PA signatures, signing entity, model name, and recorded edit history. First-party capabilities as described by Google and relayed by The Verge.</p>
+              <p class="why"><b>Why it matters</b>Provenance UX is consolidating into one inspector that reads both invisible watermarks and signed edit history. That is the control you should design against, not a sparkle badge.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Detection just became a timeline, not a binary flag.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your product publishes or moderates AI media, wire a credentials panel that shows tool chain and edit history when C2PA is present, and an honest “no credentials” state when it is not. Stop treating SynthID-only checks as enough coverage.</p>
+                    <p><span>Signal</span>C2PA’s wider tool support (Adobe, Canon, Nikon, Sony) versus SynthID’s shorter partner list means provenance will arrive as messy, partial metadata long before it arrives as a clean trust badge. The product that wins is the one that designs for incomplete credentials.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Engadget</span> · <span>12 Dec 2026</span> <span class="flag">Reported, not confirmed</span></div>
+              <h4 class="hed"><a href="https://www.engadget.com/2337885/how-much-energy-one-ai-question-uses" target="_blank" rel="noopener">How much energy does one AI question actually use?</a></h4>
+              <p class="fact">Engadget compiles company and research estimates for a median text prompt: Google’s technical paper at 0.24Wh, OpenAI CEO Sam Altman stating about 0.34Wh for ChatGPT, and independent Devera figures putting a short Claude 3.7 Sonnet prompt at 0.95Wh. Google claimed a 33x drop in energy per prompt over 12 months; IEA notes images use roughly 10x more energy and video hundreds to thousands of times more. Engadget flags that figures are largely 2025, company-reported, and contested on water use.</p>
+              <p class="why"><b>Why it matters</b>Designers keep getting asked for an AI energy line in sustainability reviews. This is the first clear, attributed range you can put on a slide without inventing a number—and the caveats are the story.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Your median prompt is roughly 11 seconds of TV. Your video gen is not.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Separate text, image, and video generation in any AI cost or impact UI. Show users which mode they are about to run, and default creative tools to text or low-res drafts before high-res or video passes.</p>
+                    <p><span>Signal</span>The gap between company median-prompt PR and agentic/reasoning workloads is where greenwashing lives. Any dashboard that quotes 0.3Wh while shipping multi-step agents is measuring the brochure, not the product.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>10 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman" target="_blank" rel="noopener">Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman</a></h4>
+              <p class="fact">TechCrunch reports enterprise AI agent security startup Runlayer raised a $90 million Series B at an $850 million valuation, totaling $132 million raised. The product wraps Model Context Protocol servers with security and governance, giving agents identities, permissions, and audit trails. Iconiq led; Satya Nadella and Mustafa Suleyman personally invested. Company and investor claims about customer preference are not independently audited.</p>
+              <p class="why"><b>Why it matters</b>MCP went from protocol curiosity to procurement surface. The money is betting that agent UX without identity, permission, and audit is unsellable to enterprises.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Agent access control just raised at unicorn-adjacent speed.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Map every tool your agent can call as a permission with a human-readable name, a scope, and a revoke path. If engineering cannot list those today, your Monday ticket is the permission inventory—not a new prompt.</p>
+                    <p><span>Signal</span>Runlayer’s fight with Rippling building a rival after evaluating the product is the tell: agent governance is becoming table stakes infrastructure that big buyers would rather own. Expect design systems to grow an “agent role” object the way they grew RBAC.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>9 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us" target="_blank" rel="noopener">ChatGPT is once again Apple’s most downloaded free iPhone app in the US</a></h4>
+              <p class="fact">TechCrunch reports Apple’s 2026 US year-end rankings put ChatGPT first among free iPhone apps, with Google Gemini second—up from tenth last year—ahead of TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut. On iPad, YouTube led free apps and Procreate led paid. Rankings are Apple’s published download lists, not retention or revenue.</p>
+              <p class="why"><b>Why it matters</b>AI chatbots officially out-downloaded the social graph on iPhone this year. Distribution no longer needs a social network as the front door.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The App Store’s free chart is now an AI chart.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Stop assuming your mobile AI feature needs a social feed to get tried. Design a first-run that answers one job in under 30 seconds, then earn the right to ask for contacts, notifications, or sharing.</p>
+                    <p><span>Signal</span>Gemini’s jump from tenth to second is the competitive story under ChatGPT’s headline. Platform defaulting and OS integration—not model demos—are rearranging consumer attention faster than brand campaigns.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>12 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman" target="_blank" rel="noopener">AI fan films have none of their low-budget predecessors’ human charm</a></h4>
+              <p class="fact">The Verge’s Charles Pulliam-Moore reviews Sujal Jaiswar’s AI-generated Desi Batman shorts—1–5 minutes each, reportedly costing 2,500–5,000 rupees ($24–57) with consumer tools—and argues they mimic the look of homemade Indian fan cinema without the collaborative craft that made earlier low-budget tributes resonant. Critical essay; production costs as reported.</p>
+              <p class="why"><b>Why it matters</b>A rare craft critique that separates style transfer from authorship. Useful ammunition when stakeholders equate “looks like a film” with “is a film.”</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">AI can cosplay fan film. It still can’t fake the crew.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>In creative reviews, score AI drafts on intent and constraint, not polish. Ask what human decision only a person on that set or brief could have made—and if the answer is none, the piece is still a mood board.</p>
+                    <p><span>Signal</span>The comparison to Supermen of Malegaon is the senior read: audiences can feel missing labour. As AI video gets cheaper, the premium shifts from production value to visible human process—making of, credit, constraint.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>9 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil" target="_blank" rel="noopener">Former product chief at X launches trust infrastructure startup called Foil</a></h4>
+              <p class="fact">TechCrunch reports Nikita Bier, former head of product at X, and Alain Meier co-founded Foil to help enterprises tell benign automation from abusive bots. Offerings named include Foil Detection for fraud and Foil Agent Browser for agents navigating the web “reliably and without” the usual bot traps, per the company. Funding details are not the focus of the piece; capabilities are as characterised by founders.</p>
+              <p class="why"><b>Why it matters</b>The bot war moved from social feeds into commerce and agent browsing. Trust UX is becoming infrastructure, not a moderation queue.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The guy who fought X’s bots is now selling agent passports.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your product will be hit by agents, design a machine-readable policy page and a human challenge path as a pair. Decide which actions agents may take silently, which need proof of personhood, and which always require a human.</p>
+                    <p><span>Signal</span>Bier’s line that old defenses assumed scarce intelligence is the strategic shift: CAPTCHA-era UX assumed bots were dumb. Agent-era UX has to assume competent non-humans with goals—and redesign consent, rate limits, and abuse reporting accordingly.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="beat" data-beat="ux">
+          <div class="beat-head"><h3>UX Craft &amp; Research</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>10 Dec 2026</span> <span class="flag">Top story</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims" target="_blank" rel="noopener">Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims</a></h4>
+              <p class="fact">TechCrunch reports Rocket Money agreed to pay $27.5 million ($25M FTC consumer relief, $2.5M to five states) to settle allegations it advertised average savings over $700 a year that its own data did not support, and that cancelling Premium could require navigating as many as 15 screens. The FTC’s 2024 dark-patterns report found nearly 76% of subscription apps used at least one dark pattern. Settlement is proposed and subject to court approval; Rocket Money disputes framing and says it has already changed practices.</p>
+              <p class="why"><b>Why it matters</b>A concrete, attributed cancellation-screen count turns “dark patterns” from a vibes critique into a compliance checklist item for every subscription flow on your roadmap.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Fifteen screens to cancel. Twenty-seven-and-a-half million reasons not to.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Count the steps from settings to confirmed cancellation in your product today. If it exceeds the signup path, rewrite it so cancel is same-channel, same-effort, and free of save-face interstitial gauntlets.</p>
+                    <p><span>Signal</span>The FTC is no longer only chasing Big Tech giants—Rocket Money puts mid-funnel fintech and “helpful” subscription managers on the same enforcement map. Savings claims tied to UX promises are now exhibit A.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Ars Technica</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client" target="_blank" rel="noopener">Discord is ditching Electron for a new Rust-based client</a></h4>
+              <p class="fact">Ars Technica reports Discord has begun early-access rollout of Discord Phoenix, a Rust client using the GPUI framework, to Nitro subscribers across Windows, macOS, iOS, Android, and Linux. The move drops Electron/Chromium overhead after memory complaints; Ars notes GPUI relies on AccessKit for screen-reader exposure and that Zed’s docs still flag accessibility maturity concerns for the pre-1.0 framework.</p>
+              <p class="why"><b>Why it matters</b>A mainstream consumer app is betting that performance wins justify rebuilding accessibility on a younger stack. That tradeoff will show up in every design-system performance debate this year.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Faster chat is easy to demo. AccessKit regressions are not.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your team proposes a non-Chromium UI rewrite, add an a11y parity gate before performance KPIs: screen reader labels, focus order, and high-contrast states must match the old client on a written checklist.</p>
+                    <p><span>Signal</span>Phoenix shipping to Nitro first means paying users become the canaries for assistive-tech breakage. Expect “performance redesign” pitches that quietly redefine who gets a stable accessibility surface.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Engadget</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others" target="_blank" rel="noopener">Meta’s Oversight Board wades into ‘creep glasses’ debate after creator films himself harassing others</a></h4>
+              <p class="fact">Engadget reports Meta’s Oversight Board took two UK cases of a Facebook creator filming and harassing people on the street with Meta smart glasses; the posts drew more than 1 million views and over 150 reports, yet Meta left them up until the board engaged. Meta added a “harassing pranks” prohibition in September after the videos posted. The board seeks public comment on wearables, non-consensual recording, and monetisation incentives.</p>
+              <p class="why"><b>Why it matters</b>Hardware LED indicators failed as a social contract. Policy and review UX are being asked to do the job the product’s recording affordances did not.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">A million views, 150 reports, and the videos stayed up.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>For any capture product, define the escalation path when bystanders report non-consensual recording: auto-hold on threshold reports, visible recording state that cannot be spoofed in-app, and a human review SLA. Document it before the Oversight-Board equivalent writes it for you.</p>
+                    <p><span>Signal</span>The board explicitly tying virality and monetisation to harassment incentives is the product lesson: creator economics that reward confrontation will route around recording lights. Trust UX has to price in incentive design, not just LED placement.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>12 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/news/why-was-2026-such-a-disappointing-year-for-rebrands" target="_blank" rel="noopener">Why was 2026 such a disappointing year for rebrands?</a></h4>
+              <p class="fact">Creative Bloq’s Daniel John argues 2026 was a lean year for bold rebrands after 2024–25 politicised logo fights, citing Instagram’s wordmark system, KFC’s safer refresh (Colonel Sanders “growing a neck”), Coca-Cola type tweaks, and Apple Music’s watery icon process as the year’s notable moves—more “brand tweak era” than reinvention. Opinion essay with named examples.</p>
+              <p class="why"><b>Why it matters</b>A year-end craft read that names the chill effect: boards now treat radical identity work as reputational risk. Designers need language for ambitious systems work that is not a logo dump.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">2026 was the year brands learned to flinch.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Pitch the system, not the mark: ship a type, icon, and motion kit with one public hero asset. Make the board approve the operating system of the brand before they argue about a single wordmark screenshot.</p>
+                    <p><span>Signal</span>When presidential politics enter logo discourse, capital rotates to incrementalism. The agencies that win next year will sell risk-managed expression—controlled drama—rather than controversy-as-PR.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>12 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why" target="_blank" rel="noopener">I fear for the future of Adobe and Canva, and here's why</a></h4>
+              <p class="fact">Creative Bloq’s Tom May argues Adobe and Canva risk a Yahoo moment by embedding Photoshop, Lightroom, Express, Acrobat, and Canva brand kits inside Muse, Copilot, Claude, ChatGPT, and Gemini—letting users edit without opening the native apps. Opinion piece building on the same week’s Adobe-for-Muse and Copilot announcements; strategic reading, not a traffic study.</p>
+              <p class="why"><b>Why it matters</b>The distribution fight for creative tools is now chat-shaped. Interface ownership and file ownership are diverging.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Photoshop inside the chatbot is Yahoo powering search with Google.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Audit which of your workflows still require your canvas versus which can be completed as a chat side effect. Defend the canvas with unique inspection, multi-object control, and brand-system depth—not with another prompt box.</p>
+                    <p><span>Signal</span>If the blank chat becomes the default creative IDE, Adobe/Canva become model plugins with indemnity. Design-system teams inside those companies—and every competitor—should treat agent surfaces as the new homepage.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Engadget</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.engadget.com/2343836/apple-airpods-custom-eq-development" target="_blank" rel="noopener">The AirPods Custom EQ is simple. Apple says that's exactly what users wanted</a></h4>
+              <p class="fact">Engadget reports Apple acoustics leads saying Custom EQ arrived in iOS 27 only after fit, seal, and per-ear geometry compensation—because “personal preference is the last thing that anyone should need to adjust.” Competition already offered EQ; Apple framed automatic correction as the prerequisite. Company characterisation of user research, relayed by Engadget.</p>
+              <p class="why"><b>Why it matters</b>A clear product philosophy: fix the physics before you hand users knobs. Applicable far beyond audio.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Ship the correction first. Then ship the taste.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Before adding advanced controls to a preference panel, list the automatic adaptations you still owe the user. If seal, calibration, or context detection is weak, spend the sprint there—not on another slider.</p>
+                    <p><span>Signal</span>Apple publicly admitting it withheld EQ for years reframes “simple UI” as sequenced complexity. Competitors that dump full parametric EQ on day one may be asking users to compensate for unfinished sensing.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue" target="_blank" rel="noopener">Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds</a></h4>
+              <p class="fact">The Verge reports iFixit’s teardown of Snap’s Specs AR glasses ($2,195 preorder): arms pack Snapdragon AR2, storage, RAM, and batteries behind heat, knives, Torx screws, and glue; frames use additional tri-point screws and iFixit cracked a waveguide during disassembly, leaving little hope of a working reassembly. Repair narrative from iFixit via The Verge.</p>
+              <p class="why"><b>Why it matters</b>Wearables are repeating the glued-shut phone era at face-mounted prices. Serviceability is now a first-purchase UX attribute for glasses.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Two thousand dollars, and the teardown cracks the lens.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you design a wearable, put battery access and waveguide/module replacement on the industrial-design scorecard with a target time and tool list. If marketing cannot state a repair path, do not call the device premium.</p>
+                    <p><span>Signal</span>Glue plus exotic screws at this price point tells buyers the replacement unit is the repair plan. That will feed right-to-repair pressure and enterprise procurement checklists for AR pilots.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="beat" data-beat="product">
+          <div class="beat-head"><h3>Product &amp; Startups</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot" target="_blank" rel="noopener">Zoox co-founder’s newest project is a shape-shifting delivery robot</a></h4>
+              <p class="fact">TechCrunch reports Hyprlabs, founded by former Zoox CEO Tim Kentley-Klay, publicly showed Roobot—a large-tired delivery robot—with a model where restaurants pay a flat 10% platform fee, customers pay zero delivery fee, and the company claims each delivery costs it about 20 cents. Company-reported unit economics from a launch demo; not independently audited.</p>
+              <p class="why"><b>Why it matters</b>A delivery UX bet that the fee line—not the robot morphing—is the product. Zero customer delivery charge reframes who the interface is for.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The robot is the demo. The 10% fee is the product.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>When designing marketplace robots or agents, prototype the receipt and fee split before the chassis. Make restaurant and customer value props legible in the first screen of the order flow.</p>
+                    <p><span>Signal</span>Sub-dollar claimed delivery cost is an existence proof investors will wave at every logistics pitch. Watch for copycats that copy the fee story without the utilisation math—and dump ugly sidewalk UX on cities.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>12 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html" target="_blank" rel="noopener">Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go</a></h4>
+              <p class="fact">CNBC’s hands-on with Amazon-owned Fauna Robotics shows the 3.5-foot, 50-pound Sprout humanoid misfetching a drink in demo—grabbing La Colombe instead of Red Bull, then dropping the can—while CEO Rob Cochran calls it “early days.” Amazon acquired Fauna in March after Astro; terms undisclosed. Demo observation by CNBC.</p>
+              <p class="why"><b>Why it matters</b>A major platform’s home-robot story is still failing basic fetch reliability on camera. Expectations management is part of the product.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Amazon’s cute humanoid still drops the can.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>For embodied AI demos and waitlists, design a capability card that states success rate, failure recovery, and what a human must still do. Never let marketing imply general fetch if the robot cannot identify three cans.</p>
+                    <p><span>Signal</span>Amazon buying approachable home robotics while warehouse robots already work shows the hard problem is social form factor and unstructured homes, not actuators alone. Design talent will cluster around failure communication.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser" target="_blank" rel="noopener">Matic is making a robot with arms</a></h4>
+              <p class="fact">The Verge reports Matic Robots teasing “Droid,” a child-sized autonomous housekeeper with arms for tidying, promised for a fuller reveal in spring 2027 and a CES debut next month. Co-founder Mehul Nariyawala says it inherits Matic’s home navigation and adds manipulation; it is not a vacuum replacement. Teaser and company statements; no ship date or price.</p>
+              <p class="why"><b>Why it matters</b>The robot-vacuum winners are graduating to manipulation. Tidying UX—where things go—is about to matter as much as coverage maps.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Your vacuum brand wants custody of the shoe pile.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you work on home or logistics products, start a “put-away ontology”: rooms, surfaces, and preferred homes for object classes. Robots will need that schema; so will the confirmation UI when they guess wrong.</p>
+                    <p><span>Signal</span>Separating the arm robot from the vacuum SKU is smart packaging: it avoids turning a beloved cleaner into a creepy humanoid overnight. Watch CES for whether “housekeeper” language survives contact with privacy reviewers.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>10 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits" target="_blank" rel="noopener">Meta adds paid plan to Edits with more storage and higher AI limits</a></h4>
+              <p class="fact">TechCrunch reports Meta launching Edits Plus at $4.99 a month for 200GB storage and higher AI limits (auto transitions, restyling, Edits assistant), plus a free Edits Cloud tier with 10GB. Aimed at CapCut competition; desktop Mac version already announced. Pricing and feature caps as stated by Meta.</p>
+              <p class="why"><b>Why it matters</b>Creator tools are standardising on storage-plus-AI-meter paywalls. The UX fight is sync control and cross-device continuity, not another effect pack.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">CapCut pricing pressure, now with a Meta badge.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you ship generative video features, publish a plain-language meter: what counts as an AI use, what happens at the cap, and how cloud offload chooses which projects leave the phone. Ambiguous meters become churn.</p>
+                    <p><span>Signal</span>Meta quoting creators forced to choose between projects and storage is an admission that device-local editing hit a ceiling. Cloud project graphs—deduped clips across edits—are the real platform lock-in.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>12 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review" target="_blank" rel="noopener">Teenage Engineering’s KO-Amp is almost a knockout</a></h4>
+              <p class="fact">The Verge’s review of Teenage Engineering’s $399 KO-Amp 35 finds strong tone and a busker-friendly input set, but criticises genre-preset-only controls and notes the built-in looper unlocks only with a $99 Bluetooth footswitch; TE claims about 12 hours battery at volume five, reviewer got about seven at eight. Hands-on review.</p>
+              <p class="why"><b>Why it matters</b>A classic TE lesson for hardware UX: delighting form with captive essentials. The looper behind an accessory paywall is the teachable moment.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The looper is in the box. The unlock is $99 extra.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Never ship a core workflow that requires an unbundled accessory without labelling that dependency on the product page and the first-run. If the feature is in firmware, the affordance to use it belongs on-device.</p>
+                    <p><span>Signal</span>Genre dials instead of parametric controls are a bet that presets beat craft for casual players—and a warning that accessory ecosystems can paper over incomplete primary UI.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Engadget</span> · <span>12 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.engadget.com/2338954/googlebook-december-2026-software-update-features" target="_blank" rel="noopener">4 new Googlebook features coming in the December 2026 software update</a></h4>
+              <p class="fact">Engadget reports Google’s December Googlebook OS update overhauls the Files app to pin local and Drive folders in the sidebar, among other fixes, after early reviews (including Dell XPS Googlebook) criticised inconsistent file management despite strong hardware and a 45 TOPS NPU across Acer, ASUS, Dell, HP, and Lenovo machines. Rollout described as gradual.</p>
+              <p class="why"><b>Why it matters</b>A same-season software apology tour for a hardware launch. File management remains the make-or-break desktop metaphor even on AI PCs.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">45 TOPS of NPU. Still could not pin a folder.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Before an AI-PC feature launch, run a files-and-windows smoke test with five real user tasks. If pinning, renaming, or cloud/local parity fails, slip the AI demo—not the basics.</p>
+                    <p><span>Signal</span>Google answering with a Files redesign weeks after launch shows OS maturity, not model demos, will decide whether “AI PC” sticks. Partners can ship silicon; only the desktop metaphor earns habit.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="beat" data-beat="industry">
+          <div class="beat-head"><h3>Industry &amp; Careers</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Guardian</span> · <span>12 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks" target="_blank" rel="noopener">Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks</a></h4>
+              <p class="fact">The Guardian reports a UK breach wave including Wizz Air (email addresses and password hashes), Jet2 (75,000 customers via Apexx payments; 23 with payment details accessed), Ryanair (about 500,000 names/contacts/booking refs on the same third-party platform), plus Premier Inn booking data and Gumtree contact details and hashed passwords. Experts cited say AI is making attacks more numerous; former UK CTO David Knott warns leaked identity data fuels convincing impostors.</p>
+              <p class="why"><b>Why it matters</b>Identity fragments across travel and classifieds are becoming raw material for social-engineering UX. Designers own the post-breach trust recovery surfaces.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Your booking reference is someone else’s phishing kit.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Ship a breach-mode pattern now: forced re-auth, clear “what was taken” copy, phishing examples using your real templates, and a one-tap freeze on high-risk actions. Do not invent this copy during an incident.</p>
+                    <p><span>Signal</span>Third-party payment platforms as the common blast radius means vendor risk is a product narrative, not just a security questionnaire. Expect users to demand which processors you use the way they demand which model trains on their data.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html" target="_blank" rel="noopener">Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds</a></h4>
+              <p class="fact">CNBC reports independent researcher Eaton Zveare found flaws in border-control systems in Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana that exposed passport scans, biometrics, and travel records of high-profile people including Sam Altman and Bill Gates, plus redacted files on royals and leaders. He claimed ability to approve or deny visas in some cases; said vulnerabilities were fixed after disclosure. CNBC notes it has not independently verified every claim.</p>
+              <p class="why"><b>Why it matters</b>Government identity UX failed in public on the same week consumer travel brands leaked. Passport-grade data is only as trustworthy as the weakest national portal.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The border desk was the vulnerability.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Treat government ID uploads in your product as radioactive: minimise retention, segment access, and show users a retention timer. If you must store scans, add a user-visible delete and an access log.</p>
+                    <p><span>Signal</span>Celebrity victims make the story travel, but the researcher’s visa-approval claim is the systemic shock: integrity of state decisions, not only confidentiality, broke. Digital public services need the same adversarial review as fintech.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints" target="_blank" rel="noopener">SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</a></h4>
+              <p class="fact">TechCrunch reports SpaceX plans a 64-foot (six-story) wall around the Southaven, Mississippi, power plant feeding its Colossus data centers, expected operational by end of January per the mayor, after more than a year of neighbour noise complaints and a lawsuit alleging near-constant noise. An existing shorter wall does not rise above turbine exhaust stacks. Local reporting relayed by TechCrunch.</p>
+              <p class="why"><b>Why it matters</b>Data-center conflict has moved from zoning hearings to literal walls. Community UX of infrastructure is now a construction problem.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">When the mitigation plan is a six-story wall, the product already failed the neighbours.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your company sites infra near homes, publish a live noise and outage dashboard for residents before you publish a render of a wall. Treat community telemetry as a product surface.</p>
+                    <p><span>Signal</span>Walls buy time; they do not buy trust. Expect more municipalities to demand operational limits and buyback programs rather than accept cosmetic barriers.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>12 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html" target="_blank" rel="noopener">Cyberattack onslaught has companies shuffling staff and racing to hire</a></h4>
+              <p class="fact">CNBC reports Sophos incident-response VP Dan Levesque opened 12 roles on a 33-person team (targeting ~50) amid AI-fueled attacks, with staff logging up to 40 overtime hours a week—“incident response’s Covid.” Article cites NSA crypto warnings, plant and unemployment outages, and a threat exec (unnamed) diverting staff; Terra Security’s CEO says some deals that normally take a year are closing in days, with ~20% of recent prospects wanting to onboard before year-end.</p>
+              <p class="why"><b>Why it matters</b>Hiring panic in IR is the labour-market expression of the same week’s breach headlines. Security capacity is the bottleneck, not awareness posters.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Incident response just got its pandemic metaphor.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Inventory which of your product’s on-call paths still assume a human IR team will be available same-day. Add degraded-mode UX for auth, payments, and support when security is saturated.</p>
+                    <p><span>Signal</span>Year-end rush procurement for offensive security tools means CISOs are buying speed, not strategy decks. Vendors that reduce human hours per incident will price like wartime infrastructure.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>11 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers" target="_blank" rel="noopener">SpaceX-inspired heat pump startup raises $320M to cool data centers</a></h4>
+              <p class="fact">TechCrunch reports Karman Industries raised $320 million at a $1.6 billion post-money valuation for turbomachinery heat pumps aimed at data centers. Karman claims its HPU moves 10 megawatts of heat, can replace five conventional chillers while using 10% less power, and uses CO₂ rather than water as the working fluid; Nvidia’s Rubin Ultra rack is cited as reportedly drawing 600 kW. Company claims on performance; rack figure attributed as report.</p>
+              <p class="why"><b>Why it matters</b>Cooling, not chips, is absorbing late-2026 climate-tech capital. Waterless claims are the community-politics feature.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The AI bottleneck raised at $1.6B—and it is a heat pump.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>When sustainability stakeholders ask about AI features, bring cooling and water alongside model choice. Add a simple infra footnote to AI impact one-pagers: compute is not the only ledger line.</p>
+                    <p><span>Signal</span>SpaceX-derived turbomachinery showing up in data-center HVAC is the industrialisation of the AI buildout. Local fights will increasingly hinge on water and noise, not GPU counts.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>12 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/news/2027-might-be-the-year-most-of-us-need-to-change-careers-and-im-not-exaggerating" target="_blank" rel="noopener">2027 might be the year most of us need to change careers (and I'm not exaggerating)</a></h4>
+              <p class="fact">Creative Bloq’s Tom May argues creatives should prepare for discontinuous career shocks—likening readiness to New Zealand earthquake kits—after watching what he took for a live-action show that was entirely AI-generated. He recommends a financial buffer, a second skill, an in-person network, and clarity on what cannot be automated. Personal essay and advice, not a labour-market study.</p>
+              <p class="why"><b>Why it matters</b>A mainstream design publication is normalising abrupt career contingency planning. That changes how mid-level designers should read upskilling rhetoric.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Pack the career go-bag before the ground gives way.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Block two hours this month to write your non-automatable proof: shipped decisions, stakeholder trust, and in-room research you can show. Keep artefacts outside any single employer’s drive.</p>
+                    <p><span>Signal</span>The useful part is not the 2027 prediction—it is the admission that adaptation time may compress to zero. Organisations that still run annual skill reviews are on pandemic-2020 timing.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </article>
+
 
       <!-- ############ EDITION 2026-09-07 ############ -->
       <article class="edition" data-ed="2026-09-07" data-label="Monday, 7 September 2026">
