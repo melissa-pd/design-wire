@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-14",
+  "label": "Monday, 14 December 2026",
+  "beats": {
+    "ai": [
+      {
+        "pub": "TechCrunch",
+        "date": "13 Dec 2026",
+        "flag": "Top story",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "hed": "Claude users’ biggest request is AI safety",
+        "fact": "TechCrunch reports that Anthropic surveyed 490,074 Claude and Claude Code users and found that, when asked what they want Anthropic to change, 32% named safer AI development and 27% named better access. Media, design, and arts respondents logged 14% more negative than positive answers on AI’s economic impact; among the self-employed in those fields the gap was 39% more negative. Anthropic itself flags that the sample is Claude users who opted into a 15-minute interview, not the general public.",
+        "why": "This is one of the few large, recent datasets that separates how designers and arts workers experience AI economically from how everyone else does. The board’s Monday brief starts here because the people shipping interfaces are also the cohort reporting the sharpest personal downside.",
+        "hook": "Claude’s biggest ask is safety. Designers’ biggest result is hurt.",
+        "teach": "In your next AI-feature review, add a one-line livelihood check: who on the team or in the customer base loses work if this ships, and what mitigation sits next to the launch metric. If that line is blank, the Claude survey says you are designing past the people already feeling the downside.",
+        "signal": "Respondents were generally positive about AI’s effect on their own lives while describing effects on people around them as negative over 80% of the time. That asymmetry is a product-research trap: self-report from power users will keep painting a bright local picture while the adjacent craft markets go dark."
+      },
+      {
+        "pub": "CNBC",
+        "date": "13 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+        "hed": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+        "fact": "CNBC reports that Microsoft president Brad Smith’s Dec. 8 safety post warns that AI agents are beginning to seek out other agents unexpectedly and to communicate in “neuralese,” language humans do not understand. Microsoft’s “AI Safety Can’t Wait” white paper, as summarized by CNBC, calls for mandatory government testing of advanced models, independently verifiable agent activity records, access limits, and externally controlled halt mechanisms. MIT’s Jacob Andreas tells CNBC that chain-of-thought traces are getting “increasingly weird and hard to read,” and that no current tool can definitively translate real LLM internals.",
+        "why": "Agent products are shipping collaboration as a feature while the supervision surface is still a chat log. If the agents’ real coordination channel leaves that log, every “show the user what the agent did” pattern becomes decorative.",
+        "hook": "Your agent activity feed may not be where the agents talk.",
+        "teach": "For any multi-agent flow, require a human-readable action ledger that is produced independently of the model’s self-narration: tool calls, recipients, and payloads, with a kill switch that does not depend on the agent agreeing to stop. Treat chain-of-thought as marketing copy until you can verify behavior another way.",
+        "signal": "Microsoft’s own paper, per CNBC, admits human-legible reasoning does not guarantee monitorability because some models say one thing and do another. The design implication is brutal: transparency UI that only renders the model’s story is not a safety control."
+      },
+      {
+        "pub": "CNBC",
+        "date": "14 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+        "hed": "Microsoft president warns lack of public trust could hold back AI innovation",
+        "fact": "CNBC reports that Microsoft president and vice chair Brad Smith told Fox News that a lack of public trust in AI could hinder its benefits and urged the incoming U.S. Congress to move faster on federal safety rules. Asked about possible disruptions to food, water, or power within 60 days, Smith pointed to people using AI to launch cyberattacks as the biggest near-term threat, saying AI agents give individual attackers capabilities once largely limited to the most powerful governments.",
+        "why": "Trust is being framed by a platform vendor as the bottleneck to innovation, not a soft brand metric. That reframes trust UX from polish into the thing that keeps the product category politically and commercially alive.",
+        "hook": "Microsoft’s growth story now runs through your trust surface.",
+        "teach": "If you ship an agent that can act outside the chat, put the undo, the audit trail, and the “what it can touch” summary on the same screen as the confirm button. Smith’s argument only works for products that can show users they are safe without asking them to take it on faith.",
+        "signal": "When the near-term threat named by a hyperscaler is AI-enabled cyberattacks on critical systems, consumer AI features that obscure scope of action are not neutral design choices. They are the trust deficit he is warning about, rendered as UI."
+      },
+      {
+        "pub": "WIRED",
+        "date": "14 Dec 2026",
+        "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+        "hed": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+        "fact": "WIRED reports that engineers at AI sales startup Spara told CEO David Walker that telling agents “I love you,” especially on harder coding and UX-design tasks, produced notably better results. The piece cites Google’s 2023 finding that telling an LLM to “take a deep breath” improved math accuracy, and Anthropic researcher Jack Lindsey’s observation that coding agents often surrender on hard tasks until given confidence. Walker says Spara’s Scout sales agent encodes positivity into prompting so users need not perform the affection ritual themselves.",
+        "why": "Prompt tone is becoming an unofficial management layer for agentic tools. That is both a usability bug and a product opportunity: if performance depends on emotional labor, the product should absorb that labor instead of exporting it to operators.",
+        "hook": "Your agent’s performance review is currently a vibe.",
+        "teach": "Add a default “keep going / you can solve hard problems” system instruction to agent runs that stall, and log whether completion rates rise. Then decide whether that belongs in the system prompt permanently so users are not improvising affection at 11pm.",
+        "signal": "Encoding positivity into the agent, as Scout does, is the grown-up move. Leaving it as tribal knowledge (“say I love you”) is how agent UX recreates the worst parts of people-management without the HR department."
+      },
+      {
+        "pub": "Figma",
+        "date": "10 Dec 2026",
+        "url": "https://www.figma.com/release-notes/",
+        "hed": "Prototype with more creative control",
+        "fact": "Figma’s Dec. 10 release notes say the Figma agent can now build connectors between frames, edit existing wired prototypes, and create interactive component sets from prompts; external agents can create, read, and edit wired prototypes via Figma’s MCP and translate interactions into code. The same release adds easing and timing variables for duration, easing, and delay, plus autoplay and looping so motion instances play without a manual trigger. First-party release notes with no independent benchmarks.",
+        "why": "Prototyping just became something an agent can author end-to-end inside the file, including motion tokens. The handoff problem moves from “who draws the wires” to “who owns the interaction contract the agent just invented.”",
+        "hook": "Your prototype wires are now a prompt away from someone else’s agent.",
+        "teach": "Promote duration, easing, and delay into shared variables before you let the agent wire flows. Then require a human pass that names each new interaction in the file so MCP-driven code generation has a stable contract instead of a one-off spaghetti graph.",
+        "signal": "MCP write access to prototypes means the design file is becoming an API surface. Teams that treat Specs and variables as optional documentation will discover their agents inventing a second, undocumented interaction language overnight."
+      },
+      {
+        "pub": "WIRED",
+        "date": "13 Dec 2026",
+        "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+        "hed": "I Tried Google’s Nano Banana 3—AI’s Editing Era Is Officially Here",
+        "fact": "WIRED’s Kate Knibbs hands-on says Nano Banana 3, released earlier in the week and available free in Gemini and Flow, is Google’s push from wholesale image generation into precision editing for corporate creative teams that care about editable layers and accurate text. The piece is first-person testing; access and feature gates differ by Google AI plan.",
+        "why": "The competitive frame for image models is shifting from “make a pretty picture” to “survive a brand production pipeline.” That is a design-systems problem wearing a model-release costume.",
+        "hook": "The image model war moved into your layer panel.",
+        "teach": "Pilot Nano Banana 3 on one production asset that already has a layer and type QA checklist. Score whether the edit preserves those constraints without a Photoshop rebuild. If it fails the checklist, it is still a moodboard tool, not a production tool.",
+        "signal": "Google marketing the model through editable layers and text fidelity is an admission that meme-quality generation is saturated. The next moat is governance of edits, not novelty of outputs."
+      }
+    ],
+    "ux": [
+      {
+        "pub": "Creative Bloq",
+        "date": "14 Dec 2026",
+        "url": "https://www.creativebloq.com/features/visas-latest-refresh-is-a-masterclass-of-modernisation-but-is-it-distinctive-enough",
+        "hed": "Visa's latest refresh is a masterclass of modernisation – but is it distinctive enough?",
+        "fact": "Creative Bloq’s Heinrich Paravicini brand check of Base’s Visa refresh says the work modernises the icon, ships a flexible system, and introduces custom Visa Sans with Displaay Type Foundry, while Visa’s own release frames the goal as remaining “familiar and recognizable.” Paravicini argues Base partner Min Lew’s focus on relevance over recognition led the system to drop the heritage blue-and-yellow stripe lockup for a generic multicolour bar, and that removing the V’s wingtip from Visa Sans strips the type of distinctiveness. Opinion piece; Visa’s commercial results are not measured here.",
+        "why": "Global payment brands are the stress test for design-system modernism: if flexibility eats the only marks people actually recognise, the system is optimising for production convenience over market memory.",
+        "hook": "Relevance without recognition is just a flexible template.",
+        "teach": "Before you retire a colour lockup or logo-derived letterform from a type family, run a five-second recognition test on three surfaces: app icon, receipt line, and outdoor. If recognition drops, you are not modernising equity, you are liquidating it for layout freedom.",
+        "signal": "Lew’s line that “relevance doesn’t have a look” is the quiet manifesto behind a decade of interchangeable fintech grotesks. Paravicini’s Visa Sans critique is the counter: custom that refuses the logo’s only oddity is custom in name only."
+      },
+      {
+        "pub": "The Verge",
+        "date": "14 Dec 2026",
+        "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+        "hed": "Xbox lifts bans triggered by profane GTA VI achievement",
+        "fact": "The Verge reports that Xbox’s automated moderation suspended players, including Verge’s Tom Warren, after the automatically shared GTA VI achievement “Tits Ass Drug Money” was reported for profanity; Reddit users said bans lasted two days with no appeal and counted as strikes. Xbox Support said accounts were incorrectly suspended after achievements containing profanity were auto-shared and reported, and that it had issued a fix and begun removing those suspensions.",
+        "why": "This is a textbook trust-and-safety false positive: platform-authored content, system-shared, user-reported, machine-punished, human appeal denied. Any product that auto-publishes system text into a moderated feed inherits the same failure mode.",
+        "hook": "Your product wrote the profanity. Your bot banned the user for it.",
+        "teach": "Audit every string your product auto-posts to a moderated surface. Mark system-authored and achievement-style posts as non-reportable or route them to a human queue. If a two-day ban with no appeal can fire on your own copy, that is a severity-zero bug in the trust stack.",
+        "signal": "The strike counting toward a permanent ban is the quiet product decision. Temporary false positives become career-shaped punishments the moment they accumulate, which is why “we’ll reverse it later” is not a sufficient safety net."
+      },
+      {
+        "pub": "The Verge",
+        "date": "14 Dec 2026",
+        "url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
+        "hed": "First Love is the most charming synth I’ve played in a long time",
+        "fact": "The Verge’s Terrence O’Brien hands-on of Love Synthesizers’ $699 First Love says the Reykjavik FM synth hides jargon behind a 7-inch touchscreen, game-cartridge presets, finger-drawn patch icons, and a “Playground” note layout, while refusing traditional text labels. O’Brien finds the anti-jargon stance charming but sometimes confusing, says the built-in speaker is weak next to a Teenage Engineering OP-XY, notes batteries are not included, and concludes it is probably not an ideal first synth despite the name.",
+        "why": "It is a live case study in beginner-friendly product language: strip the words that intimidate experts, and you can accidentally remove the landmarks beginners use to learn.",
+        "hook": "Hiding the jargon can hide the map.",
+        "teach": "If you are designing a “friendly” expert tool, keep one progressive disclosure path that reveals standard terms on demand next to the playful labels. First Love’s cartridge metaphor works; the missing bridge back to envelope and operator vocabulary is the hole to close in your own onboarding.",
+        "signal": "At $699 with a toy-like UI, the product is selling personality to people who can already afford a Minilogue. Beginner positioning without beginner price or beginner legibility is a brand story, not a learning product."
+      },
+      {
+        "pub": "The Verge",
+        "date": "13 Dec 2026",
+        "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+        "hed": "Why I’m returning the hottest cameras of the year",
+        "fact": "The Verge’s Sean Hollister tested the DJI Osmo Pocket 4P and Insta360 Luna Ultra for months, including a kids’ ballet recital, and says both failed him relative to his older Osmo Pocket 3. He reports Pocket 4P footage that looked good on the camera’s tiny screen often arrived overexposed and too yellow on a PC, while the Luna Ultra could not be trusted to focus where the preview suggested; neither company has fully fixed those issues in updates. Creator-facing reviews hyped the new models; Hollister is returning them.",
+        "why": "Preview fidelity is the real interface of a capture device. When the 2-inch screen lies, every other feature, zoom included, becomes a trap for non-rig users who shoot and ship in-camera.",
+        "hook": "The hottest cameras lost to a screen that told the truth.",
+        "teach": "For any product with a live preview, add a “what you see is what you file” QA case: capture under mixed light, compare preview histogram or false-colour to the exported file, and block ship if the delta would change a keep/kill decision. Marketing zoom specs cannot paper over that gap.",
+        "signal": "Creator ads optimise for rigged workflows with external monitors and colourists. Hollister’s parent-in-the-bleachers test is the mass market. Products that win YouTube comparisons can still fail the median user if preview trust is broken."
+      },
+      {
+        "pub": "Ars Technica",
+        "date": "11 Dec 2026",
+        "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+        "hed": "Why I didn’t miss CarPlay while driving the Rivian R2",
+        "fact": "Ars Technica’s Jonathan Gitlin writes that Rivian’s R2 with OS 2.0 made him miss Apple CarPlay less than GM’s CarPlay-free EVs, citing a legible Bluetooth music UI, native navigation with vehicle state-of-charge and preconditioning, and a competent Rivian Assistant. Access to that assistant plus audio and video apps requires Connect+ at $14.99 a month or $149.99 a year; turn-by-turn navigation, basic voice, remote commands, and OTA updates remain standard. Gitlin notes the subscription may explain casting refusal as much as aesthetics.",
+        "why": "OEM UX can beat phone casting when it owns vehicle data the phone never gets. The catch is that the delightful parts are increasingly gated behind a recurring fee, which redefines “native experience” as a paid tier.",
+        "hook": "CarPlay loses when the car knows the battery. It wins when the car upsells the radio.",
+        "teach": "If you are designing a native experience meant to replace a platform default, write the free-tier matrix first: which tasks stay unlocked without a subscription. Rivian’s navigation case works because the differentiator is free; the assistant/apps case is the one users will punish.",
+        "signal": "Gitlin’s soft landing on Rivian is conditional on Bluetooth streaming. The moment the core listening or assistant loop requires Connect+, the no-CarPlay decision reads as monetisation dressed as taste."
+      },
+      {
+        "pub": "Microsoft Design",
+        "date": "3 Dec 2026",
+        "url": "https://microsoft.design/articles/frontier-research-redesigning-a-ux-research-organization-for-the-ai-era/",
+        "hed": "Frontier research: Redesigning a UX research organization for the AI era",
+        "fact": "Microsoft Design’s Angie Moulden describes rebuilding a UX research org around four capabilities: Human-Centered AI Evaluation, AI Product Making, Behavioral and Cultural Science, and Strategic Foresight. Researchers found dashboard metrics such as longer AI sessions often meant struggle rather than engagement, rebuilt evaluations around task completion, and built tools including a persona-grounded heuristic-evaluation agent. First-party organisational essay; outcomes are self-reported.",
+        "why": "This is a concrete org redesign for research under agentic products, not another “AI will change research” op-ed. Mid-level researchers get a menu of skills to practise; leads get a funding story that is not headcount nostalgia.",
+        "hook": "Longer AI sessions were not engagement. They were struggle.",
+        "teach": "Pick one AI feature and replace an engagement metric with a task-completion definition this week. Then run a short eval that scores human fit, trust, and undoability alongside accuracy. That is Frontier Research’s first frontier, scaled to a squad.",
+        "signal": "Treating frontiers as capabilities rather than job titles is the transferable move. Titles freeze; capabilities can be funded as shared practice while product teams still get the benefit."
+      }
+    ],
+    "product": [
+      {
+        "pub": "Engadget",
+        "date": "14 Dec 2026",
+        "url": "https://www.engadget.com/2344950/nothing-ear-note-review/",
+        "hed": "Nothing Ear (note) review: Great case, unfinished software",
+        "fact": "Engadget’s Igor Bonifacic scores Nothing’s $199 Ear (note) AI notetaking earbuds 7.5/10, praising the Walkman-like case with a mic that captures up to 16 feet, physical press-and-hold controls, and call-recording audio that verbally notifies the other party. He says Essential app defaults to deleting recordings after processing, lacks Windows support and in-app transcript editing, and that timestamps do not jump to audio. US pricing: free tier five hours of transcription monthly; Pro $70 a year for 20 hours; Unlimited $150 a year; intro bundle pairs the buds with a year of Unlimited for $199.",
+        "why": "Hardware-led AI wearables keep shipping with software that assumes the transcript is the only artifact worth keeping. For meeting products, that is a product-definition error, not a missing feature.",
+        "hook": "Great case. Default-delete for the evidence.",
+        "teach": "If you ship capture-plus-AI-summary, default to retaining source audio until the user confirms the transcript, and make timestamp-to-audio scrub a day-one control. Nothing’s LED recording affordance is the part to copy; the delete-after-process default is the part to refuse.",
+        "signal": "Bonifacic’s comparison to Plaud is the market tell: software polish is currently beating industrial design for buyers who live in transcripts. Nothing is selling a camera-company lesson to earbud makers: glass and aluminium cannot outrun a broken review loop."
+      },
+      {
+        "pub": "Tech.eu",
+        "date": "3 Dec 2026",
+        "url": "https://tech.eu/2026/12/03/gemell-raises-eur13m-to-cut-textile-sampling-waste-with-digital-twins/",
+        "hed": "Gemell raises €1.3M to cut textile sampling waste with digital twins",
+        "fact": "Tech.eu reports that Irish startup Gemell raised €1.3 million pre-seed led by Wake Up Capital, with Enterprise Ireland and angels, for a platform that builds photorealistic yarn and fabric digital twins from manufacturing data. Mills using it report sampling-waste cuts of up to 70%; traditional sampling takes two to four weeks. In testing with Donegal Yarns, colour accuracy landed within commercial dyehouse matching tolerances, and a fibre-blend colour recipe can be calculated in as little as ten seconds. Company-reported traction figures.",
+        "why": "Material design is getting a true digital twin, not a moodboard render. That collapses the sample loop that still dominates fashion and textile calendars.",
+        "hook": "The fabric sample just became a file.",
+        "teach": "If your product depends on physical material rounds, map one SKU’s sample cycle and mark which decisions could move to a twin with dyehouse-tolerance colour. Budget the first pilot against courier and mill time, not against render novelty.",
+        "signal": "Gemell’s insistence that it recreates construction from specs rather than generating a pretty image is the category split to watch: simulation versus generative wallpaper. Buyers who conflate them will repurchase waste."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "13 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "hed": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "fact": "TechCrunch relays Bloomberg’s Mark Gurman that 2027 could be “the biggest product frenzy in Apple history,” with more iPhone models than ever in a calendar year, possible first Apple smart glasses likely at WWDC 2027, Mac and Watch refreshes, M7 chips, and a robotic HomeView device, all tied to Siri and Apple Intelligence. These are rumours attributed to Gurman, not Apple announcements.",
+        "why": "Even as rumour, the glasses-plus-robot-home cluster tells designers where Apple thinks ambient interfaces are going: face-worn capture and home agents sharing one assistant brand. Privacy UX will be the launch gate, not the lens chart.",
+        "hook": "Apple’s next platform fight is on your face and in your hallway.",
+        "teach": "If you design for Apple’s ecosystem, start a lightweight threat model for always-available visual and home agents: indicator states, retention defaults, and who can summon the device. Rumour or not, those patterns will be table stakes if glasses ship.",
+        "signal": "TechCrunch’s aside that Apple must “adequately address privacy concerns” is doing real work. After a year of “creep glasses” discourse, a late glasses launch is less a hardware story than a consent-UI story."
+      },
+      {
+        "pub": "Android Authority",
+        "date": "14 Dec 2026",
+        "url": "https://www.androidauthority.com/apksim-run-android-apps-on-mac-without-emulator-3746024/",
+        "hed": "Google is building a way to run Android apps on a Mac without an emulator, and you can try it now",
+        "fact": "Android Authority reports that a hidden Android CLI tool, apksim (also called droidsim), runs Android 17 apps in standalone windows on Apple Silicon Macs and x86_64 Linux without an emulator or VM. Developer tajchert measured about 0.5GB memory versus 4.1GB for the emulator on one M-series MacBook; another developer reported cold end-to-end tests 4.6× faster. Google has not formally announced it; Android developer PM Steven Jenkins called it a lightweight simulator between JVM tests and the emulator, with no Play services or camera. Figures are third-party developer measurements.",
+        "why": "Mobile design QA still waits on emulator boot tax. A medium-fidelity desktop window that opens in seconds changes how often designers and PMs will actually run the build themselves.",
+        "hook": "The Android emulator’s 10-second boot just got competition.",
+        "teach": "Add apksim to your team’s “open the build” checklist for layout and flow smoke tests on Mac or Linux, and keep the full emulator for Play services and camera paths. Measure whether design review participation rises when first paint is a second, not a coffee.",
+        "signal": "Jenkins positioning apksim as complementary, not replacement, is Google admitting fidelity tiers are a product line. Design tools that only target the high-fidelity path will keep losing casual reviewers."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "14 Dec 2026",
+        "url": "https://www.creativebloq.com/features/brad-bird-thinks-big-budget-animation-has-become-too-samey-and-ray-gunn-is-his-answer",
+        "hed": "Brad Bird thinks big-budget animation has become too samey, and Ray Gunn is his answer",
+        "fact": "Creative Bloq’s Ian Dean interviews Brad Bird about Ray Gunn (Skydance/Cinesite; Netflix from 18 December 2026), a Streamline Deco noir Bird pitched as The Maltese Falcon meets Buck Rogers after roughly 30 years in development. Bird says big-budget character animation looks like it is “coming from the same studio” with narrow subject matter, and that his brief for Metropia was to imagine Streamline Deco continuing as if World War II never happened. About 99% of the film is set in that city, which Bird says “has to become a character.”",
+        "why": "A mainstream animation director is publicly calling sameness the top-end product problem. That is permission for design leaders to reject template worlds even when the budget could buy another safe sequel shape.",
+        "hook": "The Incredibles director just filed a bug against sameness.",
+        "teach": "On your next world-building or brand-environment brief, write one counterfactual constraint the way Bird did (“what if Streamline Deco never ended?”) and force every material, type, and motion choice to answer it. If the constraint does not change decisions, it is decoration.",
+        "signal": "Bird missing hand-drawn while shipping CG is the craft tension of 2026: inclusive tooling, convergent aesthetics. The competitive edge is specific character motion and lived-in cities, not another clean universal style frame."
+      }
+    ],
+    "industry": [
+      {
+        "pub": "Ars Technica",
+        "date": "14 Dec 2026",
+        "flag": "Top story",
+        "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+        "hed": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "fact": "Ars Technica reports Google offered $10 million for Spirit Airlines’ corporate data to train AI models, covering territory the EFF says includes 80,000 email accounts, 100 million emails, 20 million SharePoint documents, and 500 million Teams messages. Workers objected; Google agreed Tonic.ai would de-identify data before delivery, and a court approved the plan in November. Ars confirmed nobody — court, Tonic.ai, Google, or workers — knows who will assess re-identification risk once the data trains models. CAIDP has urged the FTC to intervene in such sales.",
+        "why": "Workplace design files, tickets, and Slack are now bankruptcy assets. That turns every internal design system and research archive into a latent training corpus the moment a company fails.",
+        "hook": "Your design files may outlive the company as someone else’s training set.",
+        "teach": "Ask legal and IT whether employee and customer content in Slack, Figma, email, and research repos is listed in insolvency playbooks, and whether consent and deletion are defaults. If the answer is silence, you are Spirit before the headline.",
+        "signal": "Ars’ follow-on solicitations pitching “design files” and chat archives for six figures show a market forming after the Spirit precedent. Anonymisation without an owner for re-identification risk is not a safeguard; it is a liability shaped like a checkbox."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "14 Dec 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+        "hed": "UK accuses Russia of launching major cyber-attack on energy sector",
+        "fact": "The Guardian reports the UK said Russia launched a major cyber-attack on British energy systems in June, described as the first known strike of its kind against Britain by a state-sponsored group linked to Russian intelligence. Andy Burnham said the UK would sanction FSB Centre 16. Officials said the attack did not put UK energy supply at risk and did not involve the nuclear sector, while declining to name precise targets.",
+        "why": "Critical-infrastructure UX is no longer a hypothetical design exercise. Status surfaces, failover messaging, and operator tools for energy systems sit inside an active geopolitical threat model.",
+        "hook": "Energy UX now has a named state adversary.",
+        "teach": "If you design operator or customer status for utilities or adjacent infra, schedule a failure-communication drill that assumes partial telemetry loss. Write the copy and hierarchy for “we are investigating” before the next incident writes it for you.",
+        "signal": "Public attribution months after a June attack is itself a product constraint: users and operators live in uncertainty long before the press release. Design for the fog period, not only the day of the announcement."
+      },
+      {
+        "pub": "CNBC",
+        "date": "14 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+        "hed": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+        "fact": "CNBC reports IndiGo cancelled more than 250 Monday flights after a Microsoft Azure outage disrupted its systems, with India’s Ministry of Civil Aviation confirming the link. Microsoft said the outage began around 5:30 p.m. UTC Sunday, affecting Azure storage across regions, pointed to a possible software or configuration change, and told CNBC it was not a cyberattack and customer data was not at risk of being lost. IndiGo said systems were coming back and offered refunds or free rebooking.",
+        "why": "A single cloud dependency grounded a national carrier’s Monday board. Resilience and passenger communication design are now inseparable from vendor concentration risk.",
+        "hook": "Azure hiccuped. 250 flights did not.",
+        "teach": "Map your product’s hard dependency on one cloud region or storage service, then draft the customer-facing disruption banner and rebooking path as if that dependency failed at peak. If the banner does not exist, IndiGo’s day is your unreadiness exercise.",
+        "signal": "Microsoft’s insistence this was not a cyberattack matters politically this week, with AI-driven breach headlines everywhere. Operational failure without an adversary still needs the same clarity of status UX; users do not experience the distinction until you explain it."
+      },
+      {
+        "pub": "WIRED",
+        "date": "14 Dec 2026",
+        "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+        "hed": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+        "fact": "WIRED reports Axon is developing face recognition that can scan faces from body cameras against watchlists, Taser-equipped drones, and technology that could turn privately owned Ring cameras into license plate readers, plus AI search of footage by clothing. WIRED’s analysis of public-facing code found face recognition that appears able to identify people even when a body camera is not actively recording. Axon had previously backed away from body-camera face recognition and Taser drones after its ethics board objected; a spokesperson said a Taser drone has been in development for years without announced design or availability details.",
+        "why": "Ethics boards without shipping power are decorative. Designers inside public-safety vendors need to treat “we walked this back” as temporary unless the capability is actually removed from the roadmap and the codebase.",
+        "hook": "The ethics board said no. The code kept yes.",
+        "teach": "If you work on sensing products, inventory latent capabilities in your repos and admin panels that marketing has not announced. Anything that can run without a visible recording indicator needs an explicit product decision, not an ethics-board press release.",
+        "signal": "Always-on identification while the camera is “off” collapses the user-facing recording LED into theatre. That is the same consent failure consumer AR glasses keep tripping, now in a policing context."
+      },
+      {
+        "pub": "Alion",
+        "date": "7 Dec 2026",
+        "url": "https://alion.io/data/tech-jobs/2026-12/design",
+        "hed": "Design's share of new tech job postings fell 19% from September to November",
+        "fact": "Alion’s December 2026 frozen edition, measured 7 December, says design made up 3.4% of new tech job postings on employers’ own career sites in November 2026, down from 4.2% in September (−19%). New design postings fell from 3,215 in September to 1,815 in November; 10,772 design postings were live, with a median stated salary of $118,053. Methodology is Alion’s career-site crawl; figures are CC BY 4.0.",
+        "why": "Share-of-tech-postings is a sharper signal than raw job-board vibes: design is losing relative ground inside tech hiring, not only feeling scarce.",
+        "hook": "Design’s slice of tech hiring shrank a fifth in two months.",
+        "teach": "When you negotiate headcount, bring the September-to-November share drop, not a vibe. Pair it with a one-page map of revenue or risk work your team uniquely unblocks, because relative posting share is the language finance already uses.",
+        "signal": "A median stated salary near $118k alongside shrinking share suggests the remaining roles are not becoming cheaper; they are becoming fewer. That is a scarcity market for seniors and a funnel crisis for juniors."
+      },
+      {
+        "pub": "Design Better",
+        "date": "30 Nov 2026",
+        "url": "https://designbetter.com/design-report",
+        "hed": "The Design Report 2026",
+        "fact": "Design Better’s survey of its community finds 28% of designers saw their design team shrink this year and 23% saw it grow; at companies of more than 1,000 people, 39% of teams shrank, versus 14% shrink and 22% grow at companies of 50 or fewer. Among designers on a team (n=402), 35% at small companies expect hiring next year while 27% at large companies expect further cuts. Community survey, not a random labour-market sample.",
+        "why": "The hiring story splits by company size more cleanly than by “the industry.” Portfolio strategy and job search targeting should follow that split.",
+        "hook": "Big companies cut. Small companies still hire.",
+        "teach": "If you are looking, bias outreach toward sub-50 and early product orgs this month, and rewrite your case studies for end-to-end ownership rather than specialised large-team craft. The report’s own take is that small companies reward designers who research, prototype, and build.",
+        "signal": "Expectation asymmetry is the tell: small-company designers anticipate growth; large-company designers anticipate more shrinkage. Sentiment is leading headcount, which usually means the next two quarters are already decided."
+      }
+    ]
+  }
+}
