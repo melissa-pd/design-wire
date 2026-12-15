@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-15",
+  "label": "Tuesday, 15 December 2026",
+  "beats": {
+    "ai": [
+      {
+        "pub": "TechCrunch",
+        "date": "15 Dec 2026",
+        "flag": "Top story",
+        "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+        "hed": "Claude now lets you create widgets on iOS and Android",
+        "fact": "TechCrunch reports that Anthropic rolled out Claude widget creation for Pro, Max, and Ultra subscribers: users describe a mini-app in chat, then add it to the homescreen on Android 12+ or iOS/iPadOS 26.4 without an App Store submission. Widgets can draw on connected apps or websites as a knowledge base. The piece notes prior widget-generation moves from Nothing, Gemini on Android, and a reported Samsung effort.",
+        "why": "App-store gatekeeping still blocks shipped vibe-coded apps, so the homescreen widget is becoming the practical surface for personal software. That is a design-system problem: tiny canvases, glanceable state, and no install ritual.",
+        "hook": "Skip the App Store. Ship a widget from chat.",
+        "teach": "Prototype one recurring team need as a widget brief, not an app: what must be readable at arm’s length, what refreshes without opening Claude, and what never belongs on a homescreen. Write the glance hierarchy before anyone prompts the model.",
+        "signal": "When generation bypasses store review, the product liability shifts to whatever consent, data, and undo affordances you put on a 2×2 tile. Teams still designing only full-screen AI chat are about to look late."
+      },
+      {
+        "pub": "The Verge",
+        "date": "14 Dec 2026",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "hed": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "fact": "The Verge reports that OpenAI’s Skydive, in the ChatGPT macOS desktop app for Pro and business premium users outside the EEA, Switzerland, and the UK, drives the computer from a live screen video feed plus voice via GPT-6.1 Terra at what OpenAI calls 17× prior Voice speed. On OSWorld 2.1, OpenAI says tasks took about two minutes versus eleven previously. Skydive can annotate the screen with drawings and text, asks permission before actions such as sending messages or deleting files, and can be stopped with an on-screen control or Escape twice. OpenAI says captured media is not retained, though transcripts or summaries may be saved when safeguards flag risk; Windows support is reported via Bloomberg.",
+        "why": "Computer-use finally has a visible tutoring layer—overlays that show where to click—which turns agent control from a black-box cursor into a teachable interface pattern designers can evaluate.",
+        "hook": "The agent that circles the button before it clicks it.",
+        "teach": "For any agent that can act in your product, specify three interrupt affordances up front: a persistent stop control, a double-escape equivalent, and a permission gate before irreversible actions. Add whether the agent may draw on the user’s canvas, and how those marks clear.",
+        "signal": "Seventeen-times speed without matching trust UI is how you get silent destruction. The interesting competitive surface is not click rate; it is whether the agent narrates intent on the pixels before it commits."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "14 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "hed": "Google’s new Gemini agent takes on Muse and Instinct",
+        "fact": "TechCrunch reports Google launched a consumer Gemini agent in a new Agent tab that keeps one conversation thread, connects to Calendar, Gmail, and Drive, can research and monitor products, place orders via Universal Commerce Protocol, call businesses for availability or appointments, and—via a new Google Messages connector in the U.S.—summarise texts and draft replies. Gemini Live gains video-feed queries and shopping-list building in more than 70 languages. Rollout covers U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows. TechCrunch notes the confusing overlap with enterprise Gemini agent, Minis, and Tasks.",
+        "why": "Google is shipping the same agentic job description as Muse and Instinct while multiplying named surfaces. The design debt is product taxonomy, not model capability.",
+        "hook": "Google’s newest agent is the one that explains the other agents.",
+        "teach": "If your product has more than one agent entry point, draw a one-page map of which thread owns memory, which tools each can call, and where the user goes when two agents disagree. If you cannot finish that map, users cannot either—collapse or rename before you add another tab.",
+        "signal": "Calling businesses and drafting Messages replies moves agents from research sidekicks to social actors. The missing control is a durable audit of what was said on your behalf, not another capability demo."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "14 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "hed": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+        "fact": "TechCrunch reports Apple held Siri Recap and Live Rewind out of the 27.3 software update while leaving both in developer and public betas, saying it needs to refine them and address customer and community feedback. The Watch audio tools summarise conversations into action items or briefly rewind what was just said without saving raw recordings. The same release expands Siri AI language support, deepens natural-language control of Apple apps, adds Insights and Longevity tabs with a Health Age metric, Circle-to-Search-style Pencil queries, and Safari adaptive Dark Mode plus Vertical Tabs.",
+        "why": "Ambient listening remains the flashpoint wearable AI cannot soft-launch past. Apple choosing delay over ship is a rare public admission that the consent UI is not ready.",
+        "hook": "The Watch feature Apple marketed is the one it wouldn’t ship.",
+        "teach": "For any always-on capture feature, write the non-wearer’s experience as a primary user journey: what they see, hear, and can refuse in the first three seconds. If that journey only exists as a chime and a microphone icon, treat the feature as blocked, not polishable.",
+        "signal": "Shipping Health Age and Pencil search while parking Recap shows Apple can still sequence AI by social risk. Competitors racing pendant recorders without that brake are collecting tomorrow’s regulatory brief."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "15 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+        "hed": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+        "fact": "TechCrunch reports Neuralwatt raised a $7 million seed led by Blue Bear Capital for software that throttles GPU power every 100 milliseconds to favour efficiency over peak speed during uneven inference load. In a trial with Mercury Computing and a large U.S. utility, the company said a server group used 23.3% less power without slowing service. Neuralwatt estimates industry-wide install could double inference capacity without added power; claims are company-reported.",
+        "why": "Power, not model quality, is increasingly the binding constraint on AI features shipping to users. Software governors that trade milliseconds for megawatts will show up in latency budgets designers never owned before.",
+        "hook": "The next AI upgrade might be a slower GPU on purpose.",
+        "teach": "Add a power-sensitive latency tier to your AI feature spec: what delay is acceptable when the model is intentionally throttled, and how the UI discloses “working under power constraints” versus “broken.” Design the waiting state for the throttled path, not only the peak path.",
+        "signal": "If hyperscalers already do versions of this internally, the differentiator becomes who exposes the trade-off to product teams. Invisible throttling will look like random flakiness in your usability tests."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "14 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "hed": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "fact": "TechCrunch reports Perplexity CEO Aravind Srinivas said the company closed a round at a $35 billion valuation with substantial Nvidia backing, without disclosing round size. He wrote that enterprise is 48% of revenue including 52 Fortune 100 customers, that the company processed more than one quadrillion tokens year-to-date, and that 74% of those tokens were agent tasks in Computer or Teammates. Prior raise: $200 million at $20 billion in September 2025. Figures are as stated by the CEO.",
+        "why": "The consumer AI-browser narrative cooled; the money followed enterprise agents. Seventy-four percent agent tokens is a product mix signal, not a marketing line.",
+        "hook": "Three-quarters of Perplexity’s tokens are agents, not answers.",
+        "teach": "If you sell “search with citations,” measure what share of compute already goes to multi-step agent work, then redesign the default UI for that majority path instead of treating agents as a sidebar experiment.",
+        "signal": "Nvidia on the cap table plus FDE-heavy enterprise revenue is the post-browser business model: sell labour-shaped agents into accounts that can absorb token bills, then let consumer remain the brand halo."
+      },
+      {
+        "pub": "CNBC",
+        "date": "14 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+        "hed": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+        "fact": "CNBC reports Cloudflare CEO Matthew Prince told Mad Money he expects about two years of cybersecurity disruption as AI exposes long-hidden flaws, while arguing the internet becomes safer as those flaws are fixed. He linked urgency to Anthropic and OpenAI independently identifying weaknesses in widely used cryptography earlier in December, and said financial firms are treating upgrades like “Y2K every single day.” Cloudflare also announced a seven-year deal worth more than $8.6 billion with an undisclosed U.S. AI company and Cloudflare Everywhere for running platform pieces in customer data centres.",
+        "why": "AI-accelerated crypto breaks turn into product deadlines for every login, payment, and signed session your interfaces depend on. Designers will feel this as broken flows long before they read the CVE.",
+        "hook": "AI is finding the bugs that make your “secure by default” UI a fiction.",
+        "teach": "Inventory every user-facing flow that assumes today’s TLS and signing primitives will hold for two years. Mark which ones need a migration UX—re-auth, key rotation, or degraded mode—and schedule the copy before engineering finishes the crypto work.",
+        "signal": "Prince’s “scarier then safer” frame is a change-management brief: the firms that treat AI crypto discoveries as a design programme, not only a security ticket, will keep trust when the bad stories hit."
+      }
+    ],
+    "ux": [
+      {
+        "pub": "Smashing Magazine",
+        "date": "8 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+        "hed": "How To Make Your Design System Documentation AI-Ready",
+        "fact": "Smashing Magazine publishes Luke Murphy (zeroheight) on roughly 1,000 DS ARC agent runs against design-system docs. In zeroheight’s survey of 123 practitioners, 82% said their team uses AI, 59% said UI is being built outside the system, and only 17% rated docs “very AI-ready,” though 48% already run an MCP server. Murphy’s runs found props gaps most common, ambiguous prose answers varying across repeats, and “keyboard accessible” claims without named keys. He argues putting APIs on the page as data, stating must/must-not strength, documenting invalid combinations, and naming keys matter more than new plumbing. Survey and tool results are author-reported.",
+        "why": "Agents are now a primary consumer of your design system, and they fail on the same unspoken knowledge that new hires used to Slack for. Documentation quality just became a shipping blocker for AI-built UI.",
+        "hook": "Your MCP server is useless if the docs still assume a human who already knows.",
+        "teach": "Pick one core component today and add four machine-readable blocks: props with types and defaults as text, must/must-not rules with explicit strength, one invalid combination you never want generated, and a key-by-key keyboard table. Re-ask an agent the same question five times and ship only when the answers match.",
+        "signal": "Murphy’s Carbon example passed every agent job with a middling readability score because the answers existed somewhere the agent could still read. The lesson is fill gaps before you restructure—schema projects feel productive while the props table stays empty."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "15 Dec 2026",
+        "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
+        "hed": "Iconic music festival's anti-AI logo sparks fierce debate",
+        "fact": "Creative Bloq reports that Italy’s Sanremo Song Festival unveiled a hand-lettered Sanremo 77 identity by artist Marcello Maloberti after backlash against AI visuals at the 2026 edition. Artistic director Stefano De Martino framed the imperfect handwritten S-path and wordmark as putting gesture and craft back at the centre in the AI age. Domus coverage cited in the piece notes meme copies and AI “improvements,” arguing that attempts to reproduce the handwriting acknowledge the distinctiveness critics deny. Reactions and festival statements are as reported by Creative Bloq.",
+        "why": "A major cultural brand just made human irregularity the brand system, then watched the internet prove AI cannot fake the thing it was mocking.",
+        "hook": "They shipped handwriting as the anti-AI logo. The memes proved the point.",
+        "teach": "When a client asks for “AI-proof” brand work, specify one intentionally human production constraint—hand lettering, live ink, or uncorrected gesture—and put it in the master, not the moodboard. Test whether AI recreations collapse into generic polish; if they do, keep the constraint.",
+        "signal": "The logo-versus-art argument is a red herring. Sanremo bought a reproducible human signal that works at festival scale. That is identity strategy for a culture that no longer trusts perfect vectors."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "14 Dec 2026",
+        "url": "https://www.creativebloq.com/news/the-french-polices-ironic-acab-logo-cant-be-an-accident",
+        "hed": "The French police’s ironic ACAB logo can’t be an accident",
+        "fact": "Creative Bloq reports France’s Police Nationale launched a campaign slogan “Agir avec Courage Affronter avec Bravoure,” abbreviated ACAB—the same initials as the anti-police slogan “All Cops Are Bastards”—with captioning that words fade while commitment endures. The piece argues the overlap looks too perfect to be an oversight and may be an attempt to reclaim the acronym; social reaction included mockery and accusations of a failed reclaim. Creative Bloq’s reading is interpretive.",
+        "why": "Abbreviation collisions are a brand risk that spell-check never catches. When institutions play with charged acronyms, the second meaning becomes the product.",
+        "hook": "They abbreviated courage into the protest chant against them.",
+        "teach": "Run every new campaign acronym through a hostile-meaning checklist: protest slang, rival brands, and language-specific expansions. If a second reading exists in the market you serve, redesign the initialism before launch—do not bet on reclaim.",
+        "signal": "Whether accident or strategy, the feed treated it as content. Institutions that invent ambiguous short forms are volunteering to be memed; designers who green-light them own the blowback."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "14 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+        "hed": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+        "fact": "TechCrunch reports indie app PodTunes recreates four iPod generations on iPhone, with click-wheel sound, timed backlight dimming, and a battery icon tied to real charge; unfolding an iPhone Duo reveals an iTunes-like library. The 2001-era skin is free; other eras, custom finishes, and local file import are a $9.99 unlock. Streaming uses Apple Music, with 30-second previews for non-subscribers. The review notes centre-button scrolling has a learning curve.",
+        "why": "Foldables are unlocking nostalgia as a primary IA pattern—hardware posture changes the information architecture, not just the wallpaper.",
+        "hook": "Open the Duo, get iTunes. Close it, get an iPod.",
+        "teach": "If you ship on a foldable, storyboard the closed and open layouts as two products with one library, not one layout that stretches. Decide which tasks belong only to the wide state so the hinge becomes a mode switch users can learn.",
+        "signal": "Retro skins that honour hardware physics—wheel click, backlight timer—beat flat theme packs. The Duo is turning skeuomorphism into a form-factor feature, not a 2011 throwback."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "15 Dec 2026",
+        "url": "https://www.creativebloq.com/features/16-pro-tips-for-better-character-design",
+        "hed": "16 pro tips for better character design",
+        "fact": "Creative Bloq publishes concept artist Frunze Babakhanyan’s 16 working techniques for character design, emphasising silhouette-first review, shape language, flow lines, intentional focal points, props as character extensions, detail hierarchy, delayed reference use, and a roughly 60/30/10 colour split as a starting point. The piece originated in ImagineFX and is a practitioner how-to, not a controlled study.",
+        "why": "As AI image tools flood concept pipelines, the durable craft is still hierarchy and silhouette readability—the same skills agents cannot invent for you.",
+        "hook": "Fill the silhouette before you dress the character.",
+        "teach": "In your next character or mascot pass, ban internal detail for one round: fill the figure solid, check big/medium/small shape balance, then only restore detail at a single planned focal point. Kill any element that competes with that focal read.",
+        "signal": "Babakhanyan’s “explore without references first” is an anti-slop method. Teams that start in reference grids converge on the same tropes AI already averages; delayed references keep the design from being born generic."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "14 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+        "hed": "Disney+ will soon include TikTok videos from fans and creators",
+        "fact": "TechCrunch reports Disney+ will add curated TikTok fan and creator videos to its short-form “Verts” feed later this week under the companies’ partnership, starting with Avengers: Doomsday ahead of the film’s 18 December theatrical release. Select creators join a Disney Creator Ambassador Program with TikTok for events and career resources. Disney is also expanding Games Creator Collection content and in-app Fandango ticketing as it turns the streamer into a broader fan hub.",
+        "why": "Streaming apps are absorbing the promotional feed rather than linking out to it. That collapses critique, fandom, and ad unit into one surface.",
+        "hook": "The trailer comments just moved inside Disney+.",
+        "teach": "If you embed creator clips next to owned content, label promotional versus editorial clearly in the feed chrome—not only in legalese. Design a “why this clip” disclosure that survives a screenshot.",
+        "signal": "Verts-plus-ambassadors is a closed-loop hype machine. The UX risk is training fans that the in-app short feed is the review, which is great for opening weekend and brittle for trust."
+      },
+      {
+        "pub": "The Verge",
+        "date": "14 Dec 2026",
+        "url": "https://www.theverge.com/tech/1055993/google-meet-will-match-the-rest-of-your-desktop-with-a-new-dark-mode-option-launching-today",
+        "hed": "Google Meet will match the rest of your desktop with a new dark mode option launching today",
+        "fact": "The Verge reports Google Meet’s web client is gaining appearance settings so the redesigned homepage and pre- and post-call screens can use dark mode or follow the browser’s light/dark preference, avoiding a light-mode flash after hanging up. Details are as summarised from Google’s Workspace Updates blog.",
+        "why": "Theme continuity across call edges is a small accessibility and comfort fix that products keep shipping years late—and users notice every time they leave a call into a white blast.",
+        "hook": "Dark mode that survives the “leave call” flashbang.",
+        "teach": "Audit every interstitial around your core task—loading, empty, success, exit—for forced light surfaces when the shell is dark. Fix the seams before you add a new theme token.",
+        "signal": "Following the browser preference is the right default; per-app theme toggles that ignore system setting are how you recreate the flashbang on the next surface."
+      }
+    ],
+    "product": [
+      {
+        "pub": "TechCrunch",
+        "date": "15 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+        "hed": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "fact": "TechCrunch reports YC-backed Freebuff raised a $15 million Series A for an ad-supported AI assistant and coding agent using open-source models. The company cites more than 1 million users, about 300,000 monthly and 50,000 daily actives, a $7.5 million ARR with 10% week-over-week growth, unlimited usage in 16 countries and five free hours daily elsewhere, and non-developers now the majority. Planned “agentic ads” would let users opt into the agent integrating an advertiser’s API. Metrics are as stated by CEO James Grugett.",
+        "why": "Subscription AI is hitting a ceiling with students and side-project builders. Ads above the composer—and eventually ads the agent executes—are the next monetisation experiment.",
+        "hook": "Free AI, paid for by the agent installing the sponsor’s API.",
+        "teach": "If you explore ad-funded AI, separate display ads from agentic ads in the consent model: one is ambient chrome, the other is the product acting for a third party. Require an explicit, revocable opt-in before any advertiser action lands in the user’s project.",
+        "signal": "Agentic ads invert the trust model of coding agents. The moment the assistant’s incentive includes shipping a vendor integration, every “helpful suggestion” needs an attribution chip or the UX becomes covert distribution."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "14 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+        "hed": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+        "fact": "TechCrunch reports ClickHouse raised a $500 million Series E at a $25 billion valuation led by Goldman Sachs Alternatives Growth Equity, after a $400 million Series D at $15 billion in January. The company positions its database for petabyte-scale workloads pounded by concurrent AI agents, and says it now has more than 5,000 customers including Cisco, Lovable, Meta, Ramp, Sierra, Tesla, and Visa, up from 4,000 and a $250 million ARR cited in May. It acquired Langfuse for LLM observability after the prior round. Customer and revenue claims are company-reported.",
+        "why": "Agent concurrency is becoming a database product story. Observability of agent behaviour is bundling with the store that keeps their state.",
+        "hook": "The database raise is really an agent-load raise.",
+        "teach": "When you instrument an agent feature, decide whether traces live next to product analytics or next to the operational store. If product designers cannot open a failed agent run without an engineer, your evaluation loop will stay stuck in Slack screenshots.",
+        "signal": "Langfuse inside ClickHouse is the tell: agent eval is infrastructure spend, not a nice-to-have dashboard. Design-quality conversations will migrate into the same tools SREs already pay for."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "15 Dec 2026",
+        "url": "https://www.creativebloq.com/news/huions-new-kamvas-12-gen-3-brings-pro-level-pen-tech-to-a-beginner-drawing-tablet",
+        "hed": "Huion's new Kamvas 12 (Gen 3) brings pro-level pen tech to a beginner drawing tablet",
+        "fact": "Creative Bloq reports Huion’s Kamvas 12 (Gen 3) launched 15 December at $239 / £219 with stand ($229 / £209 tablet alone): a 12.2-inch 1920×1200 laminated pen display with PenTech 4.0 (16,384 pressure levels, 2g activation force, 60° tilt), two dials, five programmable keys, claimed 99% sRGB / 98% Display P3 / 95% Adobe RGB with average Delta E below 1.2 still subject to confirmation, 220 nits and 60Hz. Works with Windows, macOS, Linux, and compatible Android.",
+        "why": "Pro pen tech is trickling into the beginner price band, which changes what “student kit” means for digital art education and early-career portfolios.",
+        "hook": "The beginner tablet finally got the same pen as the big one.",
+        "teach": "When recommending starter hardware, prioritise activation force and lamination over pressure-level marketing. Spec a 2g-class pen and laminated glass in the brief; treat five-digit pressure counts as secondary.",
+        "signal": "Physical dials on a sub-$250 display are a quiet UX win against touch-only shortcut bars. Hardware that makes brush size tactile will keep beating gesture tutorials for new illustrators."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "15 Dec 2026",
+        "url": "https://www.creativebloq.com/reviews/maxon-cinema-4d-2027-review-finally-some-features-that-might-make-you-want-to-leave-autodesk-behind",
+        "hed": "Maxon Cinema 4D 2027 review: Finally, some features that might make you want to leave Autodesk behind",
+        "fact": "Creative Bloq’s Paul Hatton reviews Cinema 4D 2027, highlighting a new MoGraph-integrated Scatter tool, Liquid FX in the Unified Simulation System, Redshift enhancements, and expanded CAD imports. Standalone pricing is cited at £64.40 per month billed annually (£772.80/year) versus 3ds Max at £1,812/year. The verdict praises accessibility of Scatter and liquids while noting refinements still needed and some features behind Maxon Plus. Scores are the reviewer’s.",
+        "why": "Motion designers have been waiting for native scatter; shipping it inside existing Cloner/Fields mental models is how you actually migrate users, not another AI headline.",
+        "hook": "Scatter finally shipped. The AI hooks are not the reason to switch.",
+        "teach": "If you evaluate a DCC upgrade for your team, score how new tools attach to existing objects and tags before you score novelty. Prefer features that reuse Fields/Effectors-style patterns your artists already know over parallel AI panels they will ignore under deadline.",
+        "signal": "Hatton explicitly says ChatGPT/Claude hooks should not drive a switch. That is the market speaking: production features still beat assistant chrome in tool selection."
+      },
+      {
+        "pub": "Engadget",
+        "date": "14 Dec 2026",
+        "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+        "hed": "Apple's Siri AI is now on HomePod mini 2",
+        "fact": "Engadget reports Siri AI is live on HomePod mini 2 with HomePod Software 27.3, requiring a paired iPhone or iPad on iOS/iPadOS 27.3 and the same Apple Account for personal context from Messages, Mail, Photos, Calendar, and Notes. Users enable it in the Home app under the HomePod’s settings. Capabilities include natural conversation, multi-accessory home control in one request, and answering questions that need personal data such as a flight number in Mail.",
+        "why": "Speaker assistants with inbox and calendar reach change the privacy boundary of the living room. The setup chain—speaker OS plus phone OS plus account match—is the real UX.",
+        "hook": "Your HomePod can now read the flight in your Mail.",
+        "teach": "Document the exact enablement path for ambient AI features as a user-facing checklist: which devices must update, which account must match, and where the toggle lives. If that checklist needs more than three steps, redesign the gate before you market the capability.",
+        "signal": "Personal-context speakers make “who is in the room” a product requirement. Without a guest mode that visibly suspends Mail/Messages access, every demo is also a household consent failure."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "14 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "hed": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+        "fact": "TechCrunch reports Y Combinator startup Kara raised an $8.2 million seed led by Initialized Capital, with angels including Paul Graham, to replace copper heat spreaders on AI chips with CVD lab-grown diamond. The company is shipping sample plates and wafers and cites pilot agreements and purchase orders, but has not published its own performance data; TechCrunch notes a June 2026 chiplet study where a diamond heat spreader cut temperatures by more than 20°C. Kara plans a U.S. grow-and-bond facility.",
+        "why": "Cooling is now a materials-design problem sitting between chip packaging and the data-centre building. Startups pitching drop-in spreaders are competing with immersion and plasma schemes for the same bottleneck.",
+        "hook": "The AI cooling startup that wants diamond instead of copper.",
+        "teach": "When vendors pitch thermal breakthroughs, separate literature properties from shipped product data. Ask for the bonded diamond-on-silicon delta in a real package, not the textbook conductivity of diamond, before you change facility or hardware assumptions.",
+        "signal": "No first-party benchmarks yet is the story. Heat-spreader startups will over-index on material romance until a hyperscaler publishes a teardown-friendly result—and that is when packaging roadmaps actually move."
+      }
+    ],
+    "industry": [
+      {
+        "pub": "TechCrunch",
+        "date": "15 Dec 2026",
+        "flag": "Top story",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "hed": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "fact": "TechCrunch reports the UK Competition and Markets Authority told Meta to allow third-party AI agents on WhatsApp while its probe continues, after Instinct said Meta restricted WhatsApp access from 14 December. CMA CEO Sarah Cardell warned Meta may be reducing choice just as agents, including Meta’s Muse, come to market. Meta said its Business API ban applies to all assistants, Muse does not use that API, and users can get AI from app stores; Meta allows up to five personal agents via API key in limited countries with one-chat scope that cannot join groups. Instinct said it remains on WhatsApp in Europe, Brazil, and Turkey and launched on RCS in the U.S.",
+        "why": "Messaging distribution is the new app-store fight. Regulators are treating agent access to chat graphs as critical infrastructure for consumer choice.",
+        "hook": "WhatsApp can’t be Muse’s private agent store.",
+        "teach": "If your agent strategy assumes a single chat platform’s API, add a second transport this quarter—RCS, SMS, or a first-party app—and design the migration copy for users who lose the primary channel overnight.",
+        "signal": "Meta’s “use the app store” defence collides with how agents actually get daily habitual access: inside the chat people already open. CMA is writing the precedent that chat APIs are bottleneck facilities for AI."
+      },
+      {
+        "pub": "Engadget",
+        "date": "15 Dec 2026",
+        "url": "https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/",
+        "hed": "Meta fined $295 million for boxing out French ad company",
+        "fact": "Engadget reports France’s Autorité de la concurrence fined Meta €275 million (about $295 million) for abusing dominance in French online ads by repeatedly rejecting ad-verification firm Adloox (now P39) from the programme needed to monitor Meta ads, which regulators found was discriminatory and fatal to its business. The piece notes parallel pressure including the UK WhatsApp-agent order, an Italian fine, and a New Mexico Cambridge Analytica-related order.",
+        "why": "Ad verification is the accountability layer brands use to trust platform spend. Blocking it is an ecosystem design choice with antitrust consequences.",
+        "hook": "France just priced Meta’s closed verification garden at €275 million.",
+        "teach": "If you buy media on a walled platform, require a named third-party verification path in the insertion order. If the platform cannot name one you can use, treat measurement as self-reported and discount the channel in planning.",
+        "signal": "Stacking EU and UK actions in one week shows Meta’s distribution and ads controls being attacked as a single monopoly theory. Product partnerships that depend on Meta’s goodwill alone are carrying jurisdiction risk."
+      },
+      {
+        "pub": "WIRED",
+        "date": "15 Dec 2026",
+        "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+        "hed": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
+        "fact": "WIRED’s Rhett Allain calculates launch energy for SpaceX’s proposed Starmind orbital data centres after the FCC permitted up to a million space data centres. Using a 4,000 kg satellite mass, he estimates on the order of 1.36×10^17 joules total—about 287 megawatts averaged over 15 years as a lower bound—plus roughly 1.5×10^10 kg of methane for 20,000 Starship launches if fifty satellites fly per launch, and flags Kessler Syndrome and aluminium-oxide ozone risks from de-orbiting. Figures are the author’s physics estimates, not SpaceX disclosures.",
+        "why": "Orbital compute is being sold as clean and quiet. The energy bill moves to launch fuel and debris risk, which communities on the ground still pay for differently.",
+        "hook": "Free solar in orbit. Not-free methane to get there.",
+        "teach": "When a vendor pitches “green AI infra,” ask where the energy is spent across the full lifecycle—construction, launch, cooling, and end-of-life—not only the operating PUE slide. Reject pitches that start the carbon clock after the facility is already on.",
+        "signal": "FCC permission volume (a million satellites) is a narrative weapon. Physics explainers like Allain’s are how the public will stress-test AI infra promises designers and policymakers are otherwise asked to take on faith."
+      },
+      {
+        "pub": "Ars Technica",
+        "date": "14 Dec 2026",
+        "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+        "hed": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+        "fact": "Ars Technica reports Apple suspended App Store developers after EU sanctions on Russian and Belarusian crypto-asset entities, including people who had long since moved abroad. Developers in Argentina, Indonesia, and Turkey described months without human review, vague “digital assets” citations, and demands to remove apps—including a manual portfolio tracker—to regain accounts; enrollment country appeared sticky even after citizenship changes. Apple declined to explain disparate reinstatement outcomes; some accounts were restored after app removals or, in one case, without changes.",
+        "why": "Automated sanctions compliance without a residency-update path turns App Store policy into exile. Indie livelihoods hang on support UX Apple is not staffed to provide.",
+        "hook": "Leave Russia, keep the enrollment country forever.",
+        "teach": "If you run a marketplace, ship a documented country-of-record update flow with human SLA in days, not a sanctions email that only offers app deletion. Publish which app categories are in scope so builders can remediate without guessing.",
+        "signal": "Forcing sentimental or educational apps down to clear an automated flag teaches developers that compliance is capricious. That erodes the store’s legitimacy faster than the sanctions risk it claims to manage."
+      },
+      {
+        "pub": "CNBC",
+        "date": "14 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+        "hed": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+        "fact": "CNBC reports a Texas audit by ERCOT and the Public Utility Commission found planned data centres seeking grid connection project 184 gigawatts of peak demand by 2032—double last summer’s 91 GW record peak and enough that full connection could triple grid consumption. Auditors said about 150,000 acres would be used, 67% of facilities lack contracted compute customers, more than half have changed or expect to change ownership in two years, and the buildout implies about 600,000 construction jobs versus 74,000 permanent roles (eight temporary jobs per permanent hire). Projects plan about $4 trillion in capital investment and about $214 billion in expected public support, mostly sales-tax exemptions. Governor-elect Gina Hinojosa has called for a moratorium.",
+        "why": "The strongest official dataset yet on speculative AI real estate: land, power, tax expenditure, and a brutal temporary-to-permanent jobs ratio.",
+        "hook": "Eight construction jobs for every permanent data-centre hire.",
+        "teach": "When a region sells you “AI jobs,” demand the permanent-headcount number next to the construction peak and the share of megawatts with signed customers. If either is missing, treat the economic-development slide as a land flip, not a labour plan.",
+        "signal": "Sixty-seven percent without customers is the bubble tell inside a state audit. Design and policy fights over noise and bills are downstream of a speculative interconnection queue that has not cleared product-market fit."
+      },
+      {
+        "pub": "CNBC",
+        "date": "14 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+        "hed": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+        "fact": "CNBC reports JPMorgan global M&A chief Charlie Bouckaert said hyperscaler AI infrastructure capex—projected at $780 billion this year across Microsoft, Google, Amazon, Meta, and Oracle—will likely hit “maximum velocity” in 2027 then plateau for three or four years as capital-market constraints bite, even while he frames a longer 25-year AI application cycle. He warned valuations priced for steep growth can swing hard on small news, pointed to neocloud stress including Nscale’s paused West Virginia project, and expects adjacent deal flow in cybersecurity, power and utilities, and software. Views are Bouckaert’s, not a formal JPMorgan forecast.",
+        "why": "Wall Street is separating the physical build cycle from the application cycle. Product and design hiring plans that assume endless infra frenzy need a second scenario.",
+        "hook": "Maximum velocity in 2027. Then the plateau.",
+        "teach": "Build two 18-month roadmaps: one where infra spend keeps compounding, and one where tool budgets flatten while application AI still grows. Protect the craft and evaluation work that only pays off in the second scenario.",
+        "signal": "Bouckaert’s “fewer data centres initiated in 2031 than 2027” line is the second-order map for careers: the scarce roles migrate from shipping racks to shaping products on top of a finished pile of compute."
+      }
+    ]
+  }
+}
