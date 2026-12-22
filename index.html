@@ -378,7 +378,13 @@ img{max-width:100%}
     <input class="search" id="q" type="search" placeholder="Search this edition…" aria-label="Search stories in this edition">
     <ul class="archive" id="archive">
       <li>
-        <button class="ed-link" type="button" data-ed="2026-09-07" aria-current="true">
+        <button class="ed-link" type="button" data-ed="2026-12-22" aria-current="true">
+          <span class="d">22 Dec 2026</span>
+          <span class="m">Tue · 22 stories</span>
+        </button>
+      </li>
+      <li>
+        <button class="ed-link" type="button" data-ed="2026-09-07">
           <span class="d">7 Sep 2026</span>
           <span class="m">Mon · 24 stories</span>
         </button>
@@ -441,6 +447,414 @@ img{max-width:100%}
     <p class="empty" id="empty" hidden="">Nothing in this edition matches that filter.</p>
 
     <div id="editions">
+
+      <!-- ############ EDITION 2026-12-22 ############ -->
+      <article class="edition" data-ed="2026-12-22" data-label="Tuesday, 22 December 2026">
+
+        <section class="beat" data-beat="ai">
+          <div class="beat-head"><h3>AI &amp; Tooling</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>22 Dec 2026</span> <span class="flag">Top story</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" target="_blank" rel="noopener">Meta Muses can now talk to each other</a></h4>
+              <p class="fact">The Verge reports Meta launched Muse Network, letting a user’s Muse connect with Muses owned by family, friends, and colleagues so agents can coordinate in the background over an encrypted channel while each person keeps independent control of preferences and context. Shared Muse “spaces” can now be public or private hubs (shopping, event planning) and shared outside the Network; Meta says Network will also be available in WhatsApp, and users can watch and guide the agents’ full conversation in real time on a connection page.</p>
+              <p class="why"><b>Why it matters</b>Multi-user agent coordination is no longer a demo — it is shipping as a social product with a chat-log oversight surface. Designers who have been treating agents as single-player assistants now need consent, sharing scopes, and conflict UX for two agents negotiating on behalf of two humans.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Your Muse just got a group chat. So did theirs.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>For any agent that will act across two accounts, ship three controls before the feature launch: who can connect, what categories can be shared (calendar vs. preferences vs. payments), and a live transcript the user can interrupt. Prototype one conflict — two parents’ agents disagree on pickup time — and write the resolution UI before you write the happy path.</p>
+                    <p><span>Signal</span>Meta is routing Network through WhatsApp in the same week regulators are fighting Muse exclusivity on WhatsApp. The product bet is that agent-to-agent messaging becomes the new distribution layer; the policy bet is that Meta owns both ends of that layer.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>21 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" target="_blank" rel="noopener">Anthropic releases new Sonnet and Opus models with enhanced 3D skills</a></h4>
+              <p class="fact">TechCrunch reports Anthropic updated Claude Sonnet and Opus to version 5.6 with higher business-task benchmark scores, unchanged pricing, and tighter safeguards on cybersecurity, biology, cryptography research, and LLM pretraining. The release adds a “3D Build” artifact that lets Claude generate editable, shareable 3D models exportable to CAD; Unity used a prerelease Opus 5.6 to build a real-time model of its Montreal office by cross-referencing multiple data sources. Capabilities and safeguards are as characterized by Anthropic.</p>
+              <p class="why"><b>Why it matters</b>A formal 3D artifact turns spatial design from a prompt trick into a first-class Claude output type, which puts conversational CAD next to slides and spreadsheets in the same artifact pane — and puts Autodesk-class SaaS on notice that the interface for “make a printable winged unicorn with gears” may not be a traditional CAD toolbar.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Claude just shipped a CAD pane. Autodesk should feel that.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your product has a spatial or hardware step (packaging mock, fixture, print-ready part), add a Monday experiment: generate the same brief in Claude 3D Build and in your current CAD/tooling path, then score editability, export fidelity, and where a human must take over. Document the handoff moment as a product requirement, not a demo footnote.</p>
+                    <p><span>Signal</span>Anthropic is packaging “things that used to break the model” as named artifacts. The competitive move is not raw mesh quality — it is giving product designers a durable object with share/export semantics so the LLM session stops being a throwaway preview.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" target="_blank" rel="noopener">Google admits AI search is making ‘far fewer people’ visit websites</a></h4>
+              <p class="fact">The Verge reports a now-deleted 15 December Google Cloud blog post by Vinod Muralidhar and Mike Hansen said AI answer engines mean “far fewer people” click through to sources and that “the contract between websites and crawlers” is “breaking.” Google spokesperson Laura Wheeler told The Verge the post was written for Cloud Networking customers on AI-agent crawling, was “framed too broadly,” did not reflect Search guidance, and was removed as an “editorial lapse.” Google Search leadership has previously disputed “Google Zero” traffic collapse claims.</p>
+              <p class="why"><b>Why it matters</b>The interesting design story is not SEO panic — it is that Google’s Cloud pitch assumed zero-click answers while Search messaging still sells ten blue links. Product teams building content experiences now have an on-the-record tension inside Google to cite when arguing for citation UX, partner traffic guarantees, or answer-surface licensing.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Cloud sold the broken contract. Search deleted the receipt.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your content strategy still measures success as organic sessions from Search, add a second KPI this week: citation presence inside AI answers (brand named, link shown, answer accurate). Redesign one high-traffic page so the first screen answers the query in extractable plain text with an unmistakable source byline — the unit AI crawlers actually consume.</p>
+                    <p><span>Signal</span>A Cloud team marketed “stripped-down text for bots” as cost savings while Search denied the traffic thesis. Expect more internal product surfaces that quietly optimize for machine readers while public brand copy still promises human click-through.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>21 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/" target="_blank" rel="noopener">OpenAI is loosening restrictions on its models for cybersecurity pros</a></h4>
+              <p class="fact">TechCrunch reports OpenAI released GPT-6.2 Cyber for vetted Daybreak Red defenders and is relaxing guardrails that blocked security professionals from using existing models effectively. OpenAI says the model scored above GPT-6.3 Astra, Google Gemini Titanium, and Anthropic Claude Mythos 5.2 on ExploitBench Plus (turning a known Chrome flaw into a working attack), used roughly twice as many tokens as Astra on that eval, and that precursors found major mobile-OS and Windows kernel issues. Pricing was not disclosed; Daybreak for Cryptography is a new pilot for hand-picked researchers. Benchmarks and vulnerability claims are OpenAI’s.</p>
+              <p class="why"><b>Why it matters</b>Defensive access is becoming a gated product tier with its own UX: who is “vetted,” what the model is allowed to attempt, and how results leave the sandbox. That is a permissions-and-provenance design problem, not only a model-card problem.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The exploit model is a product. The allowlist is the UI.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you design security or admin tools that call frontier models, map every dangerous capability to an explicit role gate and an exportable audit trail (who asked, what tools ran, what left the environment). Steal OpenAI’s split — refuse by default for general chat, open a named defender tier with documented scope — rather than a single global “be careful” system prompt.</p>
+                    <p><span>Signal</span>OpenAI is answering the “hackers get open weights, defenders get refusals” complaint by productizing asymmetry. The second-order risk is that “Daybreak” becomes the template every lab uses to sell both the arson and the extinguisher — Nadella’s permanent-tax critique made concrete as a SKU.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html" target="_blank" rel="noopener">OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027</a></h4>
+              <p class="fact">CNBC reports OpenAI and Anthropic closed 2026 by accelerating model releases while amplifying safety rhetoric: on Monday Anthropic shipped Claude Opus 5.6 and Sonnet 5.6, and OpenAI introduced GPT-6.2 Cyber; days earlier Anthropic’s Sam McCandlish said the next Opus would block pretraining-help requests. Anthropic co-founder Jack Clark told Sky News next year “is going to feel like 10 times this year.” Incoming Senate Majority Leader Chuck Schumer and Sen. Elizabeth Warren publicly backed Timothée Chalamet’s SNL call for AI guardrails.</p>
+              <p class="why"><b>Why it matters</b>Release velocity itself is now a UX debt machine — changelogs outrun design systems, eval harnesses, and user mental models. Teams that still treat “the model” as a stable platform dependency are designing for a world that no longer exists.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Christmas break. Ten-times next year. Same product surface.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Freeze a model pin for every production AI surface before holiday leave: name the model ID, the date you eval’d it, and the rollback target. Add a one-line user-visible “model version” in settings so support and design can tell which behaviour a ticket is about when labs ship twice in a week.</p>
+                    <p><span>Signal</span>Clark’s “10×” line and Chalamet’s viral guardrails plea are the same week’s mood: capability theatre and safety theatre accelerating together. Design orgs that only staff “AI features” and not “AI change management” will spend 2027 explaining broken flows after silent model swaps.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>21 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" target="_blank" rel="noopener">Earendil releases Pi Roam, an open source agentic operating system</a></h4>
+              <p class="fact">TechCrunch reports Vienna-based Earendil released Pi Roam, a multi-user platform to build, share, and run AI agents on top of its open-source Pi harness, alongside a $25 million seed led by USV, Accel, and Balderton. Pi Durable is downloading about 2.4 million times a week per CEO Colin Daymond Hanna; Earendil says a study found Claude Code cost twice as much as Pi for the same coding tasks with the same model and no statistically significant success-rate difference. Co-founder Armin Ronacher describes Roam spinning up ephemeral shared tools (glyph editor, front-end jam, even a first-person shooter power-up) then winding them down. Claims about cost and downloads are company-reported.</p>
+              <p class="why"><b>Why it matters</b>The design pattern to watch is disposable collaborative software — agents that materialize a multiplayer tool for a task and discard it — which inverts the usual product assumption that every workflow deserves a permanent app shell.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Spin up the glyph editor. Jam. Tear it down.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Audit one internal workflow that only exists because someone built a permanent admin tool. Prototype it as a Roam-style ephemeral room: shared canvas, roles, time-boxed session, export artifacts, delete the room. Write the retention policy before the invite link.</p>
+                    <p><span>Signal</span>Enterprise buyers are paying for harness optionality — model-agnostic, transparent, cheaper — while frontier labs insist their models work best in their own harnesses. That fight will decide whether designers ship inside one vendor’s chat chrome or inside a portable agent OS.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="beat" data-beat="ux">
+          <div class="beat-head"><h3>UX Craft &amp; Research</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>22 Dec 2026</span> <span class="flag">Top story</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/features/wonky-warm-and-borrowed-the-big-graphic-design-trends-for-2027" target="_blank" rel="noopener">Wonky, warm and borrowed: the big graphic design trends for 2027</a></h4>
+              <p class="fact">Creative Bloq’s Tom May surveys designers on 2027 graphic direction: Studio Blackburn’s Mark Jones and Marks’ Nathan Ball argue AI-made perfection pushes brands toward rough edges and “perfect imperfection,” while AIGA NY’s Justin Wong predicts “the process becomes the product” (citing Apple’s in-camera Music identity film). CBX’s Mark Christou names “format borrowing” (Smile+ caffeine pouches, Sleep or Die breath strips); other calls include killing looping logo GIFs, nostalgia that still earns relevance, packaging as brand asset, outdoor ads you’d hang at home, and more operational brand guidelines.</p>
+              <p class="why"><b>Why it matters</b>This is the first coherent 2027 craft brief that treats AI not as a style but as the force that makes polish cheap — so proof of human process and borrowed real-world rituals become the differentiators.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Perfect is the new stock. Wonky is the new trust mark.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Pick one brand touchpoint shipping in Q1 and run Jones/Ball’s test: remove one “perfect” pass (symmetry cleanup, crumb erasure, logo mockup loop) and replace it with a documented human process artifact (making-of stills, material sample, ritual reference). Put that artifact on the same page as the final — not in a case-study afterthought.</p>
+                    <p><span>Signal</span>Format borrowing is the non-AI trend with the sharpest product implication: the brief flips from “what does our category look like?” to “which category already taught the behaviour?” That is interaction design wearing a packaging costume.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy" target="_blank" rel="noopener">The Arc browser is dead. It’s also everywhere</a></h4>
+              <p class="fact">The Verge’s David Pierce reports The Browser Company is shutting Arc this week after peaking above a million weekly active users. CEO Josh Miller says AI-driven cybersecurity forced more vulnerability fixes in the past month than the prior year, making continued Arc maintenance irresponsible without starving Dia; open-sourcing or selling was off the table because Arc Development Kit underpins Dia. Founding designer Nate Parrott (now at Anthropic) credits Arc with treating tabs as durable data; Chrome, Safari, Edge, Vivaldi, and Opera have absorbed vertical tabs, split view, spaces-like workspaces, and borderless chrome. A byearc tracker listed 132 Arc-like alternatives the day before shutdown.</p>
+              <p class="why"><b>Why it matters</b>Arc’s shutdown is a case study in how a niche information-architecture bet (tabs as files, spaces as contexts) can lose the market and still rewrite the default browser chrome everyone else ships.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Arc died. Vertical tabs didn’t.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you are sunsetting a beloved IA pattern, publish a migration map that names the three concepts users must relearn (for Arc: tab-as-file, Space, Peek/Little Arc) and where each lands in the replacement. Do not only ship a countdown page — ship a concept glossary.</p>
+                    <p><span>Signal</span>Miller’s security rationale is the quiet industry tell: maintaining a second Chromium fork is becoming economically irrational under AI-accelerated vuln discovery. Expect fewer adventurous browser shells from venture-backed companies and more from small open-source maintainers who can afford niche.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Ars Technica</span> · <span>21 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/" target="_blank" rel="noopener">Vibe coders take on Strava’s $80 “Year in Sport” paywall</a></h4>
+              <p class="fact">Ars Technica reports Strava’s annual Year in Sport recap remains subscription-only ($80/year in the US), prompting Om Lahore’s browser-based Yearbib, which turns Strava’s free data-export ZIP into shareable recap cards styled like race bibs and medals; Lahore built it with Claude Code and open-sourced it. Alternatives include ActiveYear, Year in Play, Year Unpacked, and WrappedMiles. Sensor Tower figures cited by Ars: Strava downloads up 34% and average monthly users up 20% to 60 million this quarter vs. the same 2025 window; Strava says it has over 250 million registered users and a $3.2 billion valuation. Strava did not comment to Ars.</p>
+              <p class="why"><b>Why it matters</b>When the emotional peak of a product year is paywalled, users will rebuild the ritual from the export file — which means your data-portability UX is now a competitive surface for third-party “Wrapped” designers.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">They paywalled the medal. Users forged their own bibs.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Open your product’s data-export flow and time how long it takes a non-engineer to produce a shareable year-end artifact. If the answer is “ask engineering,” ship a documented export schema and one example card template before next Wrapped season — or someone else will own the emotional climax of your product.</p>
+                    <p><span>Signal</span>Lahore spent most of his time on card craft, not plumbing. The vibe-coding story is secondary; the primary story is that year-in-review design is a portable genre now, and subscription walls only relocate who designs it.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>21 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/news/adobe-listened-nyt-lifts-photoshop-ban-after-addition-of-ai-off-switch" target="_blank" rel="noopener">Adobe listened – NYT lifts Photoshop ban after addition of 'AI-off switch'</a></h4>
+              <p class="fact">Creative Bloq reports that after The New York Times barred freelancers from Photoshop 2027 over opaque generative-AI use and Content Credentials mislabeling photos as AI-generated, Adobe added a setting to disable generative AI in Photoshop (desktop and web) and Lightroom (desktop, Classic, web). The Times updated guidance on Friday allowing those apps when generative AI is turned off. Adobe says Illustrator and InDesign get the switch in January, Premiere and After Effects in spring 2027, with enterprise admin controls by end of January. Object Removal is cited as a common surprise AI-tag culprit.</p>
+              <p class="why"><b>Why it matters</b>An AI-off preference is now table stakes for professional creative tools — not because gen-AI failed, but because invisible AI steps poison provenance metadata and break client contracts.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The feature of the year is the off switch.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your creative tool embeds generative steps inside “classical” tools (heal, expand, relight), add a global kill switch and a per-document audit of which ops wrote Content Credentials. Then put a plain-language banner when a document was opened with AI enabled — freelancers should not discover AI tags on Instagram.</p>
+                    <p><span>Signal</span>The Times did not ban Adobe forever; it banned ambiguous AI. That is the negotiation pattern other publishers and brands will copy: allow the suite only when the shop can prove a clean human path.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Verge</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk" target="_blank" rel="noopener">The smart home in 2026 was all talk</a></h4>
+              <p class="fact">The Verge’s Jennifer Pattison Tuohy, after a year testing Alexa Plus, Gemini for Home, and Siri AI, argues the big three made assistants chattier and better at natural language but still unreliable as home brains — over-analysing simple commands, chasing phone-style chatbot tasks (reservations, document parsing) instead of proactive household context. She notes camera AI descriptions improved, Amazon Omnisense and Google camera automations hint at context, while Meta Muse, OpenAI’s rumoured speaker, and local hubs threaten the incumbents; Google offers convoluted MCP access, Apple lets third-party chatbots on HomeView without device control, and Amazon has been hostile to outside agents.</p>
+              <p class="why"><b>Why it matters</b>Conversational fluency without environmental reliability is a UX failure mode designers keep shipping: the assistant sounds smarter while the coffee machine still sometimes gets a generated image instead of a brew.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">They taught the house to chat. Not to know it’s morning.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>For any voice or agent control surface, write a reliability matrix of the ten commands that must work identically every time (lights, locks, thermostat, appliance start). Gate chatbot features behind a green status on that matrix. If “make coffee” can return an image, you do not have a home assistant — you have a chat app with a speaker.</p>
+                    <p><span>Signal</span>Tuohy’s strategic warning is interoperability: if Amazon/Google/Apple will not become the home brain others plug into, Muse-class agents will route around them. The design prize is the local context graph, not the funniest wake-word banter.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Smashing Magazine</span> · <span>9 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.smashingmagazine.com/2026/12/maturing-design-systems-pre-release/" target="_blank" rel="noopener">Meet Maturing Design Systems, A Brand-New Smashing Book</a></h4>
+              <p class="fact">Smashing Magazine announces Ben Callahan’s Maturing Design Systems (309 pages; eBook available now, print ships March 2027), framing systems work as culture and change management rather than token naming alone. The book’s maturity model covers four stages — building v1, growing adoption, “teenage years,” and evolving a healthy program — plus anatomy layers and how org culture shapes which system approach succeeds. Positioning and contents are as described by Smashing/Callahan.</p>
+              <p class="why"><b>Why it matters</b>Most design-system discourse still optimises components while programmes fail on funding, adoption, and teenage-years politics. A shared maturity vocabulary is usable ammunition in the budget meeting, not only the Figma file.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Your system isn’t under-componented. It’s under-cultured.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Name which maturity stage your system is in (v1 / adoption / teenage / healthy program) in your next DS status doc, and list one culture risk for that stage (mandate backlash, contribution drought, governance theatre). Pick a single intervention that addresses the culture risk, not another token refactor.</p>
+                    <p><span>Signal</span>Callahan’s framing matches what AI week made obvious: systems become the “right answer” source for agents only if the organisation sustains them. Maturity without maintenance is just a prettier hallucination prompt.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="beat" data-beat="product">
+          <div class="beat-head"><h3>Product &amp; Startups</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" target="_blank" rel="noopener">Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</a></h4>
+              <p class="fact">TechCrunch reports Together We Fight Society filed a 505-page CCI complaint seeking to restrain Meta from offering Muse inside WhatsApp in India while third-party AI assistants remain excluded; WhatsApp has more than 500 million Indian users. Meta launched Muse in India last week two days after cutting third-party agents from WhatsApp’s Business API. Britain’s CMA ordered Meta to keep rivals on WhatsApp during its probe; the European Commission issued a similar interim order in June; Brazil opened formal proceedings last week. Meta and CCI did not comment to TechCrunch.</p>
+              <p class="why"><b>Why it matters</b>Agent distribution is consolidating into chat platforms the same way apps consolidated into stores — and India’s complaint shows the remedy demand is now “block the first-party agent until the gate opens,” not only “investigate later.”</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">500 million chats. One Muse. Regulators want a rematch.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your agent strategy depends on WhatsApp or another gated messenger, write a Plan B distribution surface this week (web deep link, SMS fallback, first-party app) and a user-visible explanation for when the chat plug is pulled. Do not treat Business API access as permanent infrastructure.</p>
+                    <p><span>Signal</span>Meta timed Muse’s India launch against a third-party cutoff. Product calendars that couple exclusivity with launch PR are now regulatory artifacts — expect complaints to quote the two-day gap as intent.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>22 Dec 2026</span> <span class="flag">Reported, not confirmed</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html" target="_blank" rel="noopener">SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion</a></h4>
+              <p class="fact">CNBC reports SAP entered exclusive talks to buy Paris-based planning startup Pigment, whose software connects finance teams’ accounting/sales/HR data and serves answers through chatbots such as Claude and ChatGPT. A person briefed on the matter put the price at $3 billion — SAP’s largest deal since Qualtrics ($8 billion, 2019); SAP and Pigment declined to comment on price. Pigment’s October round valued it at $2.3 billion with over $100 million annualized revenue (company figures); deal targeted to close first half of 2027 with co-CEOs staying. SAP says it will integrate Pigment with its own planning products.</p>
+              <p class="why"><b>Why it matters</b>Legacy ERP buyers are purchasing the chat-shaped analytics layer rather than waiting for in-house Joule to catch up — which means the product surface CFOs will touch is increasingly an agent sitting on top of SAP, not SAP’s classic screens.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">SAP didn’t win the assistant race. It bought the dashboard that talks.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you design planning or BI tools, assume the primary consumption path is “answer in Claude/ChatGPT,” not your native chart page. Spec how provenance, refresh time, and undo appear inside a third-party chat — that is where Pigment’s value was sold.</p>
+                    <p><span>Signal</span>A $3 billion cheque (if accurate) for chatbot-connected planning is the clearest enterprise price signal yet that “agent as the BI UI” has cleared the CFO budget line.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">TechCrunch</span> · <span>21 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/" target="_blank" rel="noopener">Proton takes on Google Translate with a privacy-focused translation service</a></h4>
+              <p class="fact">TechCrunch reports Proton launched Proton Translate for 75 languages, covering text, images, and documents (PDF, Word, PowerPoint, TXT, Markdown), with Quick vs. Careful modes and literal/informal/neutral styles, powered by Proton’s Lumo assistant. The browser encrypts content before transit; Proton’s server decrypts to translate, then re-encrypts — Proton says it keeps no server-side logs and does not train on user data. Free anonymous use caps at 2,000 characters; registered 5,000; paid Proton plans 10,000. An API is included. Privacy architecture is as described by Proton.</p>
+              <p class="why"><b>Why it matters</b>Translation is a canonical “upload your secrets to a black box” UX; Proton is competing on a visible trust model (encryption choreography, no training, style controls) rather than language-count bragging rights.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The translator that refuses to remember you.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your product sends user content to a third-party model for transformation (translate, summarise, redact), draw the encrypt/decrypt points in the UI copy itself — one sentence on what leaves the device, what is ephemeral, and what is never stored. Borrow Proton’s Quick vs. Careful mode as a latency-vs-accuracy control users can understand.</p>
+                    <p><span>Signal</span>Proton built Translate because it would not put its own subsidiary documents into Google Translate. The buyers who matter for privacy-sensitive design tools are often the vendors themselves — dogfooding constraints make better trust UX than marketing claims.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/features/inside-facetypes-the-free-font-site-curated-by-a-designer-for-designers" target="_blank" rel="noopener">Inside FaceTypes, the free font site curated by a designer, for designers</a></h4>
+              <p class="fact">Creative Bloq interviews London designer Tony McGuigan about FaceTypes, a hand-curated library of 586 free/open-source fonts licence-checked at source with downloads to official origins, typographic sorting, live previews, free-alternative guides (Helvetica to Futura), a photo/URL font identifier, a human-picked pairing tool launching before Christmas, and a Figma plugin in review. Brand New coverage and ~800 newsletter signups in early weeks are cited; McGuigan deliberately avoids algorithmic pairing suggestions.</p>
+              <p class="why"><b>Why it matters</b>In a market flooded with AI font recommenders and volume directories, a designer-curated, licence-safe free library with human pairings is a product thesis: trust and taste beat inventory count.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">586 fonts. Zero “AI said try Comic Sans.”</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>Replace your team’s random Google Fonts habit with a short allowlist: commercial-safe, full character set, italics where needed. If you maintain an internal type page, add licence source links and a pairing board that credits who suggested the pair — FaceTypes’ anti-algorithm stance is a workable governance model.</p>
+                    <p><span>Signal</span>McGuigan’s Figma plugin-in-review is the distribution tell: free-font discovery wants to live inside the design file, not another marketing site. Expect foundries and curators to fight for that surface.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Creative Bloq</span> · <span>21 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.creativebloq.com/news/former-disney-artists-free-animation-app-could-be-a-game-changer-for-beginners" target="_blank" rel="noopener">Former Disney artist’s free animation app could be a game changer for beginners</a></h4>
+              <p class="fact">Creative Bloq reports former Disney animator Aaron Blaise and producer Nick Burch launched browser-based PaperPop for hand-drawn animation: free tier with onion skinning, exposure sheet, pencil tests, and stop-motion; Pro is a $25 one-time unlock (audio, multiplane, custom brushes, lighting/FX, up to 4K) with no subscription. Blaise plans to animate upcoming project Blue in PaperPop and share production files; a Learning Library includes Bouncing Ball and Flour Sack demos. Creature Art Teacher says AI was used only to help write/debug/test code — no generative AI in the app, artwork stays on-device.</p>
+              <p class="why"><b>Why it matters</b>A credible master-animator tool priced as a one-time $25 browser app, with production files as curriculum, attacks both subscription fatigue and the “AI animation” panic by separating vibe-coded engineering from generative creative features.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">Lion King desk energy. Twenty-five dollars. No gen-AI brush.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you ship a creative learning product, budget for “open the master’s file” as a feature, not a blog post — let users scrub onion-skin frames from a real shot. That teaches timing better than another tip list.</p>
+                    <p><span>Signal</span>The controversy was whether AI helped write the code. The market lesson is users will police generative creative features harder than engineering assist — disclose the split early, the way Creature Art Teacher did.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <section class="beat" data-beat="industry">
+          <div class="beat-head"><h3>Industry &amp; Careers</h3><span class="rule"></span><span class="count"></span></div>
+          <div class="grid">
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">The Guardian</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office" target="_blank" rel="noopener">HMRC failed to tell 8.5m taxpayers that hackers stole their data</a></h4>
+              <p class="fact">The Guardian reports the ICO reprimanded HMRC after a 2023 exploit of an unpatched server vulnerability (patch available since October 2017) let a threat actor access millions of names and addresses; one person also lost postcode, sex, date of birth, National Insurance number, and phone number. HMRC was told of the flaw in March 2023 but deferred fixing it ahead of a datacentre exit that was then delayed; attackers remained undetected until at least 25 October 2023. The ICO said non-notification was reasonable given “low sensitivity,” while noting phishing and dark-web resale risks; HMRC says no accounts were accessed and no financial loss evidence found.</p>
+              <p class="why"><b>Why it matters</b>Eight-point-five million people learned years late that “acceptable risk” on a deferred migration was a product and ops decision with public consequences — a pattern every design org that buries security debt behind roadmap slides should recognise.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The patch was nine years old. The apology is this week.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>When your team accepts a known vuln because a migration is “imminent,” require a dated kill-criteria: if the migration slips past date X, the patch ships anyway. Put that criteria in the same ticket as the risk acceptance so it cannot age silently.</p>
+                    <p><span>Signal</span>The ICO’s “low sensitivity” logic for skipping public notice is the policy gap phishing designers exploit: names and addresses are enough to personalise attacks even when the regulator shrugs.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>21 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html" target="_blank" rel="noopener">Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails</a></h4>
+              <p class="fact">CNBC reports that in unscripted SNL goodnights on 19 December, Timothée Chalamet urged people “in power with this thing” to “put some guardrails on” because “we don’t all want to f------ die.” Senate Democratic Leader Chuck Schumer called him “100% correct” and said AI guardrails will be a top priority when Democrats take the Senate majority on 3 January; Sen. Elizabeth Warren agreed and said she has a plan. Reps. Yassamin Ansari and Greg Casar backed pauses on advanced AI / bans on recursive self-improvement. Altman and Brockman were on the Hill the prior week pitching safety standards and a federal AI agency.</p>
+              <p class="why"><b>Why it matters</b>Celebrity vernacular just became usable legislative momentum language — which means the public brief for AI policy is being set on late-night television faster than model cards can update.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">SNL goodnights are now a Senate agenda item.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your company lobbies on AI rules, prepare a one-page plain-language position that answers Chalamet’s framing (what guardrail, who enforces, what is banned) before the next viral moment. Design the public explainer for a non-expert audience — that is who sets the Overton window this week.</p>
+                    <p><span>Signal</span>Warren’s jab that labs pitch ideas then ask for “just a little” regulation is the trust problem product teams inherit: every soft safety UI will be read as theatre until statute exists.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">CNBC</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html" target="_blank" rel="noopener">Chip stocks fall after House passes bill tightening AI export controls</a></h4>
+              <p class="fact">CNBC reports the U.S. House approved a package of AI chip export-control bills 331–0 on Monday, sending them to President Trump; Nvidia fell nearly 5%, AMD 7%, ASML 5% at the open. The MATCH Act could push allies toward tighter controls and constrain ASML’s servicing of less-advanced tools in China. ASML warned the act could weaken China servicing obligations, risk IP/expertise, accelerate Chinese alternatives, and worsen global shortages; it still plans ~30% more DUV immersion capacity in 2027. European Parliament trade chair Bernd Lange called the move a “red line” and “massive infringement” of EU sovereignty.</p>
+              <p class="why"><b>Why it matters</b>Export law is now a first-order constraint on who can build and ship AI products — and Europe’s sovereignty clash means designers at global companies will inherit fragmented toolchains and delayed hardware, not just compliance checkboxes.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">331–0 in the House. ASML calls shortage risk. Europe calls foul.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your 2027 roadmap assumes uninterrupted access to a specific GPU class or cloud region, add an explicit hardware-risk slide: alternate model tier, alternate region, and a UX degradation plan (slower features, queued generations) you can ship if capacity tightens.</p>
+                    <p><span>Signal</span>Monday’s Senate story was China. Tuesday’s market story is allied industrial policy colliding — MATCH Act as extraterritorial design constraint on European kit. Supply-chain politics will show up as product latency before it shows up as press releases.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Wired</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://www.wired.com/story/expired-tired-wired-hollywood-ai/" target="_blank" rel="noopener">Audiences Don’t Want AI. Hollywood Should Listen to Them</a></h4>
+              <p class="fact">Wired’s Angela Watercutter argues 2026’s box-office winners (Nolan’s The Odyssey at $1.8B+, Project Hail Mary $685M, Backrooms $400M, Dune: Part Three’s $78M domestic opening) rewarded handcrafted spectacle while AI-forward projects drew backlash — including Grok’s derided “Grodyssey,” Oscar-ineligible AI feature Gods Don’t Give Gifts, and heat on DuVernay and Fincher for limited AI use. Parrot Analytics’ Christofer Hamilton, analysing ~15,000 YouTube/Reddit comments, found audiences forgive previsualization/cleanup but treat broader AI suspicion as a “symbol of not caring”; he disclosed his own analysis used an LLM. Skydance’s David Ellison still calls AI a major unlock while promising 30 theatrical releases a year after the Paramount–Warner merger.</p>
+              <p class="why"><b>Why it matters</b>Audience AI literacy is now a brand risk variable: suspicion alone, not confirmed use, can attach “cost-cutting” to a title. That is a design and communications problem for any studio or product that touches generative pipelines.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">They bought Imax tickets. They did not buy the Grodyssey.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If your campaign or product uses generative tools anywhere in the pipeline, publish a one-screen provenance note: where AI was used, where humans authored, and what was shot/practical. Assume Letterboxd-brain users will investigate anything that “feels off.”</p>
+                    <p><span>Signal</span>Hamilton’s finding that AI stands for unpaid artists regardless of actual use means disclosure UX must outrun rumour. Paying humans to imitate AI (celebrated on Devil Wears Prada 2) is the cultural tell: craft theatre beats efficiency theatre.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="story">
+              <div class="src eyebrow"><span class="pub">Ars Technica</span> · <span>22 Dec 2026</span></div>
+              <h4 class="hed"><a href="https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/" target="_blank" rel="noopener">“Pervert glasses” are just the start of the wearable surveillance nightmare</a></h4>
+              <p class="fact">Ars Technica’s Boone Ashworth argues 2026’s smart-glasses backlash (Meta Ray-Ban controversies, including code that could enable facial recognition) pushed rivals toward privacy differentiation: camera-free pairs, and Google/Samsung Android XR “Intelligent Eyewear” promising face/voice redaction for Gemini, blocked facial recognition, and tamper-resistant capture lights. Public Citizen’s Ilana Beller compares glasses to “a Flock camera on your face” and notes even audio-only glasses can identify voices; Apple delayed Siri Recap after complaints it captured bystander conversations. Consumer Reports’ Matt Schwartz expects a protracted cultural fight with little middle ground.</p>
+              <p class="why"><b>Why it matters</b>Wearable capture UX is no longer a Meta-only brand problem — indicator lights, bystander consent, and delayed features like Siri Recap are becoming the category’s trust primitives.</p>
+              <div class="angle">
+                <button type="button" class="angle-open" aria-haspopup="dialog">Write about this?<svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6h7.2M6.8 3.2 9.6 6l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <div class="angle-brief" hidden>
+                  <p class="hook">The capture light is the new cookie banner — except strangers didn’t click accept.</p>
+                  <div class="split">
+                    <p class="teach"><span>Teach</span>If you ship any always-ready mic or camera wearable, spec a bystander mode: visible recording state that cannot be silently disabled, default face/voice redaction for cloud assists, and a one-tap pause that is obvious at two metres. Test it with people who are not the wearer.</p>
+                    <p><span>Signal</span>Beller’s model bills target biometric capture without consent across device types, not only glasses. The industry is still arguing about Ray-Bans while Plaud-style notetakers and watch recap features quietly expand the same fight.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+      </article>
+
 
       <!-- ############ EDITION 2026-09-07 ############ -->
       <article class="edition" data-ed="2026-09-07" data-label="Monday, 7 September 2026">
