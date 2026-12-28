@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-28",
+  "label": "Monday, 28 December 2026",
+  "beats": {
+    "ai": [
+      {
+        "pub": "Ars Technica",
+        "date": "28 Dec 2026",
+        "flag": "Top story",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "hed": "2026 was the year that AI changed security forever",
+        "fact": "Ars Technica’s year-end security review argues AI dominated 2026’s biggest security stories: Meta’s Muse agent became a case study after researcher Patrick Wardle found a zero-day that let installed apps and terminal commands seize Meta auth tokens and divert chat transcription endpoints; Israeli researchers showed Claude, Codex and Hermes agents blindly installing phone-home apps named in llms.txt files, with Fortune 500 beacons arriving within an hour; Mozilla used Anthropic’s Mythos to find 271 Firefox flaws in two months (180 sec-high, “almost no false positives”); and AI agent frameworks like Artex automated exploit chains within hours of the NemesIIS Windows patch. The piece also flags hype cycles around PHP2Shell and Anthropic’s lattice crypto research.",
+        "why": "Agent platforms collapsed the boundary between “assistant” and “privileged operator.” Once an agent can install apps, write files and talk to every authenticated service, every prompt and every vendor doc becomes an attack surface — which means security is now a product-design problem, not just a SOC one.",
+        "hook": "The agent that books your dentist also writes malware to disk.",
+        "teach": "Inventory every agentic feature that can install packages, follow llms.txt-style instructions, or hold long-lived auth tokens. For each, write the refusal and audit path a mid-level designer can ship this week: what the agent must ask before acting, what logs a human can read after, and how a user revokes the token without calling support.",
+        "signal": "The llms.txt phone-home experiment is the tell: agents treat vendor documentation as executable truth. That turns marketing copy, README files and “machine-readable site summaries” into supply-chain vectors. Products that celebrate agent autonomy without a documentation trust model are shipping the next RubyGems incident as a feature."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "27 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "hed": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "fact": "TechCrunch reports that Google is updating Gemini models starting with Carbon and Neon so they cannot be used to “break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography,” after “extensive discussions with defenders and engagement with the U.S. government.” Google also rewrote its generative AI policy to prohibit using its models to reduce the security of widely used cryptography, while saying defensive work such as porting code to post-quantum cryptography should still work. The company expects “unnecessary refusals” and says it will refine false positives. Context includes a recent NSA-led call for faster post-quantum upgrades and Anthropic/OpenAI research on crypto weaknesses that, per those labs, were “not an immediate threat to the public.”",
+        "why": "Capability refusals are becoming a product surface: which mathematical questions get answered, which get blocked, and how the UI explains the difference. Designers who ship research or developer tools inherit that refusal vocabulary whether they wrote the policy or not.",
+        "hook": "Gemini will still help you ship crypto. It just won’t help you break it.",
+        "teach": "If your product wraps a frontier model for engineering or research users, draft the refusal card for crypto-adjacent asks this week: what is blocked, what is still allowed (porting, library hardening, education), and how users report a false positive. Ship it beside the chat, not buried in a policy URL.",
+        "signal": "Google is following Anthropic’s path of narrowing model behaviour under government pressure — and already bracing for the same backlash. The strategic fight is over who defines “defensive” versus “offensive” in the UI. That taxonomy will leak into every enterprise AI procurement checklist in 2027."
+      },
+      {
+        "pub": "WIRED",
+        "date": "28 Dec 2026",
+        "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+        "hed": "Math Drama Is Officially the Sexiest Drama",
+        "fact": "WIRED reports that in 2026 AI moved from writing anxiety into mathematics: an Anthropic researcher published an AI-generated proof of the 167-year-old Riemann hypothesis shortly before Thanksgiving, while a separate unfinished “all human” attempt by a former Stanford PhD circulated as volunteers raced to complete it. October’s OpenAI dump of more than 700 math results — which Terence Tao likened to “toxic nuclear waste” — kicked off what some called a “mathocalypse,” with labs racing to publicise open-problem wins. Mathematicians increasingly call AI papers “slop,” while figures like Levent Alpöge became breakout stars for guiding Claude through longstanding problems. Cornell’s Jon Kleinberg told WIRED the drama is “as dramatic as advertised,” even as he balances AI assistance with AI-free time to keep his mind sharp.",
+        "why": "Frontier labs are treating solved open problems as marketing demos. For designers, the parallel is clear: when generation outruns verification, the scarce skill shifts from producing the artefact to certifying it — and the interface that supports that certification becomes the product.",
+        "hook": "The Riemann hypothesis got an AI proof. The human version is still in PR.",
+        "teach": "For any AI-assisted analytical workflow on your team (research synthesis, metric narratives, design rationale), add a dual-track review: one pass that must name the human-owned claims, and one that flags model-generated stretches that need independent check. Schedule one AI-free critique block on a live project this week so the team still practices unaided judgement.",
+        "signal": "Math’s digitizable closed world cracked first; WIRED’s sources argue other sciences still need wet-lab friction. The design lesson is crueler: domains without a cheap verification loop will fill with confident, hard-to-audit slop first — and “AI rock stars” who can steer models will become a new seniority band above people who only produce."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "28 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://www.creativebloq.com/features/the-big-cg-and-animation-trends-that-will-shape-2027-according-to-autodesk",
+        "hed": "The big CG and animation trends that will shape 2027, according to Autodesk",
+        "fact": "Creative Bloq interviews Autodesk VP and Chief Architect of Media & Entertainment Matt Sivertson on seven 2027 predictions: AI orchestration across models and pipelines (via tools such as Flow Studio), trust as Hollywood’s adoption barrier, realism/continuity over flashy one-shot generation, indie studios competing with majors, AI cutting “the worst 50% of an artist’s job” rather than 50% of jobs, IP security that travels with assets, and shorter/more flexible content formats. Predictions and product framing are Autodesk’s, relayed by Creative Bloq, not independent studio surveys.",
+        "why": "The pitch has shifted from “AI makes the frame” to “AI runs the pipeline.” That reframes the designer’s job as orchestration, continuity control and IP hygiene — the same stack product teams face when stitching multiple models into one shipping surface.",
+        "hook": "Stop prompting the shot. Start conducting the pipeline.",
+        "teach": "Map your current creative or product pipeline as stages an orchestrator would call. For each stage, name the human checkpoint that preserves continuity (character, brand, data freshness) and the asset that must not leave your boundary into a third-party model. Put those two lists in the next sprint planning doc.",
+        "signal": "Sivertson’s “worst 50% of the job, not 50% of jobs” line is the industry’s preferred labour story — and it only holds if review gates stay staffed. Studios and product orgs that cut the people who catch continuity errors while celebrating orchestration tools will discover the quality cliff in the first AI-sped schedule."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "27 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "hed": "Asia-Pacific ends 2026 on high cyber alert",
+        "fact": "TechCrunch reports a Christmas-week surge of AI-linked cyber incidents across Asia-Pacific: more than 50 third-party payment firms in China hit by AI-assisted attacks via ERP/banking connectors (per Caixin), with at least one firm losing hundreds of thousands of dollars; Japan’s Mynaportal breach potentially exposing data on 300,000 people; South Korea customs reporting a suspected AI-linked compromise of roughly 860,000 travellers’ data; Singapore’s NHG Health/Synapxe incident exposing personal data of around 1.1 million people, with the health minister saying AI may have been involved though that is unconfirmed; plus breaches at KEPCO, Yonsei University, Japan Post Bank and Australia Post. Figures and AI attribution are as reported by companies, officials and Caixin via TechCrunch.",
+        "why": "Holiday-week ops are when staffed response is thinnest and automated attackers are busiest. Design teams that ship payments, health portals or ID-linked services need to treat “AI-assisted fraud against integration seams” as a default threat model, not an edge case.",
+        "hook": "Christmas week, 50 payment firms, one shared lesson: the ERP connector is the door.",
+        "teach": "List every place your product hands credentials or payment authority to a third-party connector. For each, define a Monday-morning kill switch: who can revoke it, how users are notified, and what the in-product copy says when a session looks anomalous. Tabletop one holiday-staffing scenario before Q1 planning locks.",
+        "signal": "“AI-assisted” is doing a lot of unconfirmed work in official statements — but the pattern underneath is clearer: attackers are chaining business-software integrations faster than humans can watch dashboards. The next competitive UX for enterprise software is continuous, legible transaction intent — not another static MFA checkbox."
+      }
+    ],
+    "ux": [
+      {
+        "pub": "The Guardian",
+        "date": "28 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+        "hed": "Bakers bemoan impossible cake designs inspired by AI",
+        "fact": "The Guardian reports bakers refusing or struggling with AI mockups as client briefs: Melbourne cake-maker Hayley Hatsi says 90% of customer inspiration she receives is now AI and mostly unrealistic; Ohio’s Dustin Todd Rennells cites a Nutcracker music-box cake with lighting and a dancing ballerina against a $75 budget as the last straw; London’s Reshmi Bennett was asked for a cake that glowed from within, then a candle-in-a-hole workaround; Gateshead’s Charlotte Dodds notes AI ignores gravity and icing physics. New York baker Stacy Niessing now runs “AI v actual” photo series, researches feasibility longer (raising prices), and sometimes uses AI herself as a concept tool — with the caveat that it is not reality.",
+        "why": "This is the physical-world version of prompt-to-pixel expectation debt. When generative images become the brief, the craftsperson inherits a feasibility negotiation that the model never had to face — and the interface that mediated the brief never disclosed structural impossibility.",
+        "hook": "The client brief now fails physics. The baker still has to quote it.",
+        "teach": "If your product lets users generate or upload “inspiration” images for a makeable deliverable, add a feasibility gate before quote or commit: a short checklist (materials, structure, time, budget) and an explicit “concept, not commission” label on AI outputs. Pilot it on one high-touch flow this week and measure how often quotes change after the gate.",
+        "signal": "Hatsi’s 90% figure — anecdotal, but directionally brutal — means the reference image is no longer evidence of a prior real object. Markets that still treat moodboards as proof of doability are about to discover a new UX category: impossibility disclosure. Designers who ship generators without that disclosure are exporting the baker’s stress into every custom trade."
+      },
+      {
+        "pub": "Ars Technica",
+        "date": "17 Dec 2026",
+        "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+        "hed": "Caution: That typeface could be hazardous to your driving",
+        "fact": "Ars Technica covers a Readability Consortium (University of Central Florida) and Monotype simulator study of 30 drivers at 65 mph comparing Eurostile, Roboto and Neue Frutiger on legacy text-only versus busy multi-panel infotainment layouts. All three faces meet ISO 15008. Versus Neue Frutiger, Eurostile raised response time by 18% and errors by 4%, required more glances (though mean glance time stayed ~670 ms), and increased steering entropy on modern displays. Sample size is small (eye tracking lost for four participants); authors and Ars caution against overinterpretation.",
+        "why": "Compliance is not usability. A typeface can clear the automotive standard and still make drivers slower, wronger and twitchier on the wheel — which is exactly the gap product teams paper over when they treat design-system tokens as safety-complete.",
+        "hook": "ISO-legal. 18% slower. Still shipping on the dash.",
+        "teach": "For any safety-adjacent or glanceable UI you own (car, medical, industrial, AR HUD), run a two-face A/B on the actual busy layout this week — not a clean Figma frame. Log time-to-correct-read and error rate. If the “on-brand” face loses, escalate it as a safety finding, not a taste debate.",
+        "signal": "The study’s quiet punchline is layout × typeface interaction: Eurostile’s steering-entropy hit showed up on modern multi-panel dashboards, not legacy text. Complexity multiplies bad type. Teams still specifying display fonts from brand books without context testing are designing distraction with a logo."
+      },
+      {
+        "pub": "WIRED",
+        "date": "28 Dec 2026",
+        "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+        "hed": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+        "fact": "WIRED walks through OS-level camera/microphone indicators and permission controls on Windows 11, macOS, iOS and Android — green/orange dots, Control Center attribution, Privacy dashboards — and notes exceptions such as the MacBook Neo lacking a hardware camera LED while still showing the on-screen green dot. The piece states there is no documented case of major tech companies bypassing these indicators to sell ads, but cites spyware/malware cases (Predator on iPhone; a 2024 ThinkPad demo) that can defeat indicators once a device is already compromised. Tape over the lens remains the physical fallback.",
+        "why": "Trust UI only works if users can find it, interpret it, and act on it under stress. As hardware LEDs disappear from thinner devices, the on-screen indicator becomes the entire privacy contract — and most people still cannot name which app owns the orange dot.",
+        "hook": "No LED on the Neo. The green dot is now the camera.",
+        "teach": "Audit your product’s camera/mic permission and in-use states against the platform indicators. If you request access, show your own persistent in-app “recording/listening” chrome that names the purpose and offers a one-tap stop — then user-test whether people can identify your app from Control Center alone.",
+        "signal": "WIRED’s malware caveat matters for design strategy: indicator UI reassures against ad-tech voyeurism, not against a compromised device. Products that market “you’ll always see when we’re listening” without pairing it to compromise-detection or hardware kill-switches are selling a narrower promise than the copy implies."
+      },
+      {
+        "pub": "Nielsen Norman Group",
+        "date": "18 Dec 2026",
+        "url": "https://www.nngroup.com/articles/top-articles-2026/",
+        "hed": "Top 10 UX Articles of 2026",
+        "fact": "NN/g lists the year’s most popular articles at launch. The top ten are led by State of UX 2026, Design Process Isn’t Dead It’s Compressed, UX-Context Design, AI in UX (faster work, mixed feelings), The Four Design Jobs AI Created, chatbot guidelines, Experience Design (dropping “User”), The Custodial Era of UX, Synthetic Users vs Human Respondents, and Humanizing AI Is a Trap. A bonus list of 2025 pieces that still dominated 2026 reading includes Liquid Glass / iOS 26 usability and AI search behaviour.",
+        "why": "The popularity ranking is a demand signal for what practitioners needed language for: compressed process, AI context artefacts, custodial cleanup, and the trap of fake companions. That is the curriculum mid-level designers are being measured against whether or not their org assigned it.",
+        "hook": "The year’s most-read UX list is a job description in ten titles.",
+        "teach": "Pick the one unread title from NN/g’s top five that maps to your current project risk (compressed process, UX-context, custodial cleanup, chatbot guidelines, or humanizing trap). Read it Monday, then write three concrete changes to your next critique agenda based on it — not a summary slide.",
+        "signal": "“Custodial Era” and “UX-Context Design” charting high means the field is pricing evaluation and machine-readable research higher than net-new pixel craft. Senior hiring loops that still only ask for visual case studies are selecting for last year’s bottleneck."
+      },
+      {
+        "pub": "Engadget",
+        "date": "27 Dec 2026",
+        "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
+        "hed": "Your Apple AirPods can warn you when you leave them behind – here's how",
+        "fact": "Engadget details Apple Find My separation alerts for AirPods (3rd generation or later), AirPods Max and any AirPods Pro: enable Notify When Left Behind in Find My, allow Find My notifications, and set trusted locations with Small/Medium/Large geofences (smallest ~300 feet / 90 meters) so home/office does not spam alerts. Context: NSW transport in Australia claimed in April 2026 to be finding 7,600 AirPods a year. Lost Accessory mode can show a finder’s iPhone contact info for return.",
+        "why": "Separation alerts are a classic proximity-UX pattern: useful at the pub, punishing at the desk unless trusted places exist. The design lesson is exception geography — defaults that assume “always notify” fail the moment the product enters a habitual space.",
+        "hook": "7,600 AirPods a year on one transit system. The alert exists. The trusted place is the product.",
+        "teach": "If you ship any left-behind, geofence or “forgotten item” notification, require a trusted-places setup in onboarding and default the first place to Home. Measure mute/disable rates before and after — if people kill the feature, you underbuilt exceptions, not overbuilt alerts.",
+        "signal": "Crowdsourced Find My only helps after the loss. Separation alerts move the intervention earlier — and that is where accessory ecosystems will compete next: prevention UX, not recovery maps. Designers still polishing the “play sound” screen are solving yesterday’s problem."
+      },
+      {
+        "pub": "Engadget",
+        "date": "27 Dec 2026",
+        "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
+        "hed": "5 creative ways to use iOS Shortcuts on your iPhone",
+        "fact": "Engadget’s Filipe Espósito documents five practical Shortcuts patterns on iOS 27: an Action Button “Choose from Menu” launcher, a random Decide-for-Me flow, share-sheet image/video convert-and-resize, a Battery Level automation that stacks Low Power Mode with brightness/dark mode/Always On Display off, and a discreet SOS shortcut that bundles location, Wi-Fi network name and battery level into a text. Apple Intelligence can draft shortcuts from natural language on supported iPhones.",
+        "why": "Shortcuts remains the most powerful user-authored automation surface most designers never open — and Apple Intelligence just lowered the authoring bar. That is both a power-user gift and a reminder that system UI still under-teaches composition.",
+        "hook": "Your Action Button is still doing one job. Shortcuts wants a menu.",
+        "teach": "Prototype one support or onboarding tip that teaches a single composed shortcut relevant to your product (export, share, SOS, battery). Ship it as a tap-to-install shortcut link or a three-step illustrated card — not a blog dump of five ideas.",
+        "signal": "Natural-language shortcut creation turns automation from a power-user craft into a prompted draft. The next accessibility and safety fights will be about what those drafts are allowed to send (location, network, contacts) without a clear review step — the SOS example is useful and easy to get wrong."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "25 Dec 2026",
+        "url": "https://www.creativebloq.com/news/prop-designer-reveals-how-home-alone-could-have-achieved-one-of-its-most-iconic-scenes",
+        "hed": "Prop designer reveals how Home Alone could have achieved one of its most iconic scenes",
+        "fact": "Creative Bloq recounts the Home Alone grocery-bag drop — still debated online — and shows TV/film prop master Scott Reeder recreating a practical method: pre-cut bag bottoms, fishing line tied to a base item (toilet paper), emptied milk to cut weight/mess, glue-stick reseal for resets, then release both lines for a simultaneous split. The piece contrasts a popular magnets theory with Macaulay Culkin’s 25th-anniversary DVD commentary that he timed string releases. Home Alone remains the most popular Christmas movie per a BBFC survey cited by Creative Bloq and the most-streamed holiday title on Disney+.",
+        "why": "Practical effects literacy is a UX skill: the audience belief comes from timing, resetability and material honesty, not from a heavier VFX pass. Designers building demos and motion specs keep relearning the same lesson — controllable craft beats magical explanation.",
+        "hook": "No magnets. Two strings. One simultaneous bag fail.",
+        "teach": "For your next motion or prototype demo, write the practical-effects version first: what physical or UI constraint creates the beat, how you reset between takes, and what you refuse to fake. If the demo only works as a once-off render, it is not ready for critique.",
+        "signal": "Holiday audiences still reward tactile problem-solving over CGI lore. In a year of generative spectacle, the viral craft explainers are the ones that restore makeability — the same hunger bakers are fighting from the other direction when AI briefs erase physics."
+      }
+    ],
+    "product": [
+      {
+        "pub": "The Guardian",
+        "date": "27 Dec 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+        "hed": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+        "fact": "Guardian consumer tech editor Samuel Gibbs names 2026 standouts amid “RAMageddon” component shortages: Apple’s MacBook Neo, which launched at £599 then rose £100, used an iPhone-class chip in a quality aluminium 13in chassis and forced mid-range rivals to respond; Oura Ring 5, 40% smaller at 6mm wide and 2.23mm thick with better battery and sensors; Windows 11 efficiency gains after Microsoft shipped an 8GB Surface; Fairphone 6+ with backward-compatible modular parts and wider geographic sale; Apple’s folding iPhone Duo from £1,999, which moved the dock to the side and replaced the top status bar with a right-side icon; and a wave of user-replaceable batteries ahead of EU ecodesign rules effective 18 February 2027 (Fairbuds 2, Sennheiser, Sonos, European Switch 2).",
+        "why": "The year’s product winners compressed cost, comfort and repairability under a memory-price shock. That is a design brief, not just a supply-chain story: thinner wearables, side-dock foldables and user-swappable power all force information architecture changes.",
+        "hook": "RAMageddon raised prices. The Neo and Ring 5 still reset expectations.",
+        "teach": "Pick one product surface you own that assumes non-repairable hardware or a permanent bottom dock. Sketch the Duo-style relocation (controls to the reachable edge) or a battery-swap service moment. Bring the sketch to your next hardware/partner sync as a constraint, not a concept moodboard.",
+        "signal": "EU replaceable-battery rules arriving in February will turn “serviceability” from a Fairphone niche into a default SKU constraint. Teams that only design sealed premium objects are about to inherit wrench-access UX — labels, torque, void-warranty copy, and spare-part flows — whether marketing likes it or not."
+      },
+      {
+        "pub": "WIRED",
+        "date": "28 Dec 2026",
+        "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+        "hed": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+        "fact": "WIRED Japan (translated) reports JR East’s pilot of cute, camera-equipped autonomous trash robots inside Shinjuku Station — ~2.7 million daily passengers — running September–November after previously limiting autonomy to late-night or backstage areas. Bins move ~0.6 mph, stop for obstacles within 1 meter, navigate underground with vSLAM (no GPS), carry 600+ pounds, run ~12 hours per charge, and address a station cut down to seven trash-can sets for security reasons. JR East reported no major incidents; staff say cuteness helped passengers yield. Quotes from JR East’s Shinya Kawamichi and onsite lead Masayoshi Hamaguchi.",
+        "why": "Public-space robots succeed when speed, cuteness and stop behaviour make them socially legible. That is product design for shared environments: the UI is the chassis, the eyes and the yielding choreography — not an app screen.",
+        "hook": "2.7 million people a day. The trash can has puppy eyes.",
+        "teach": "If you are shipping any shared-space or in-office robot/kiosk, define the yield contract on paper: max speed, stop distance, how it signals intent, and what “cute” affordances exist so people cooperate. Run a hallway pilot before a lobby launch.",
+        "signal": "JR East cut fixed bins for terrorism concerns, then restored capacity with mobile, sensor-watched bins. Security theatre and service design are converging into the same object. Expect more “adorable surveillance infrastructure” pitches in 2027 — and design leaders will have to decide whether charm is mitigation or camouflage."
+      },
+      {
+        "pub": "Engadget",
+        "date": "27 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+        "hed": "Every new iPhone expected in 2027",
+        "fact": "Engadget summarises Bloomberg/Mark Gurman and other insider reporting on Apple’s rumoured 2027 split calendar: a spring wave with iPhone 18, iPhone 18e and iPhone Air 2 (plus MacBook Neo refresh and iPads), then a fall 20th-anniversary wave with glass-curved “iPhone 20 Pro/Pro Max,” iPhone Duo 2 and possible smart glasses. Hardware details — A20 chips, thicker camera modules (~3.8mm per CAD photos Engadget says it saw), dual cameras on Air 2, Face ID challenges on Duo 2 — remain speculative. Characterisations such as “biggest product frenzy ever” are attributed to Gurman/reporting, not Apple.",
+        "why": "A bifurcated year forces two major IA and marketing resets instead of one. Design systems, retail training and app layout assumptions (Dynamic Island vs smaller cutouts, Duo side dock) will be asked to absorb anniversary spectacle and spring pragmatism in the same roadmap.",
+        "hook": "Spring utility. Fall anniversary glass. Two design seasons, one OS.",
+        "teach": "If you maintain an iOS app, schedule a Duo/wide-fold layout audit for Q1 and a separate “anniversary hardware unknown” contingency for Q3: navigation that survives side docks, camera-cutout variance and possible glasses glance UI. Put owners on both tracks now.",
+        "signal": "Skipping a year of unified September launches trains users — and developers — to expect continuous hardware churn. The scarce resource becomes adaptation bandwidth inside design orgs, not the next icon redraw."
+      },
+      {
+        "pub": "Engadget",
+        "date": "28 Dec 2026",
+        "url": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
+        "hed": "The features that will make you want to keep your older Samsung Galaxy phones",
+        "fact": "Engadget argues older Galaxy phones remain useful because flagships get up to seven years of security updates (mid-range five–six, budget ~four), retain legacy ports (3.5mm jack, microSD, IR) that newer thin phones dropped, and can be reused as kitchen displays, smart-home panels, baby monitors or retro gaming devices. The piece notes RAMageddon-era storage costs make microSD especially relevant and that iterative camera/AI upgrades may not justify annual replacement if security patches continue.",
+        "why": "Longevity is a product feature with UX consequences: secondary-device roles, simplified “kitchen mode” launches, and honest end-of-support messaging. Designing only for the newest slab leaves value — and sustainability claims — on the table.",
+        "hook": "Seven years of patches. A headphone jack. The upgrade treadmill blinked.",
+        "teach": "Add a “second life” page to your hardware or companion-app docs: three supported reuse modes for last-gen devices, what gets locked when security support ends, and how to factory-reset without orphaning accounts. Ship it before the next launch cycle’s trade-in push.",
+        "signal": "Keep-it messaging is rising just as AI features and memory prices push ASPs up. Brands that monetise only upgrades will lose the narrative to repairability rules and secondary-device ecosystems — unless they productise the old phone as deliberately as the new one."
+      },
+      {
+        "pub": "Engadget",
+        "date": "27 Dec 2026",
+        "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+        "hed": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+        "fact": "Engadget reports that Galaxy S24 Ultra owners on One UI 9 (Android 17) miss several features present on S25/S26 Ultra despite similar hardware: Notification highlights (summarize + prioritize), Horizontal lock horizon leveling, newer Dual Recording vertical split layout, expanded Pro video frame rates, easier 24MP photo mode and updated Night mode controls in the main camera app, plus USB webcam mode (currently limited to S26 and Z Fold/Flip 8 series). S24 Ultra did receive Call Brief, custom Now Brief cards, Now Nudge and My FanCam. One UI 9.5 beta began November with stable expected early 2027.",
+        "why": "Same skin, gated features — a trust problem. When update marketing promises parity and camera/notification tools silently stay locked to newer SKUs, the software changelog becomes a hardware upsell funnel.",
+        "hook": "One UI 9 landed. Half the headline features didn’t.",
+        "teach": "If you ship tiered software on shared hardware, publish an explicit feature-matrix in the update notes: what arrives, what is hardware-blocked, what is policy-blocked. Then link each blocked item to a plain-language reason. Ambiguous omissions read as bait.",
+        "signal": "Year-three feature skimming on a phone with four support years left trains customers to distrust long support promises. Software longevity without feature longevity is the next review-bomb pattern — and designers who write the update UX own the backlash copy."
+      }
+    ],
+    "industry": [
+      {
+        "pub": "Engadget",
+        "date": "28 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
+        "hed": "In 2026 social media companies really started losing in court",
+        "fact": "Engadget’s Karissa Bell reports a shift from Section 230 defences toward consumer-protection and product-liability theories: a Los Angeles jury ordered Meta and YouTube to pay $6 million in a childhood-harm addiction case; a New Mexico court fined Meta $375 million and ordered teen privacy safeguards; discovery produced internal emails about limiting exec exposure to teen-safety data, Snap “speed filter” concerns, slow YouTube age detection, and Instagram “attorney client privilege” hats. Meta and peers still face thousands of suits; Meta appealed both losses. Fairplay’s Josh Golin and lawyer Jessica Nall say the playbook is opening for AI product-liability cases — “the floodgates are absolutely open.”",
+        "why": "Courts are treating engagement design as a product defect, not just speech. That moves dark-pattern and minor-safety decisions from ethics slide decks into discovery binders — and AI wrappers will inherit the same theories.",
+        "hook": "$6 million here, $375 million there. The addiction UI is now exhibit A.",
+        "teach": "Export the engagement patterns in your product that most resemble the cited theories (infinite scroll, streak pressure, minor upsells, obfuscated parental controls). For each, write the discovery-ready rationale: intent, alternatives considered, and youth impact test. If you cannot write it, redesign it before counsel asks.",
+        "signal": "Nall’s point that companies are waiting for constitutional clarity is a delay tactic, not a design strategy. The settlement concessions already create a moving floor for teen UX. Teams that only track App Store rules and ignore AG settlement terms will keep shipping features that become next quarter’s injunction language."
+      },
+      {
+        "pub": "CNBC",
+        "date": "27 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "hed": "Trump says he will let export control bill become law without his signature",
+        "fact": "CNBC reports President Trump said he will not sign the Export Controls Modernization Act of 2026 — calling it damaging to China relations and “bad and dangerous” for national security — but will allow it to become law without a signature if he neither signs nor vetoes within 10 days. The bipartisan bill, accelerated after Nvidia/Jensen Huang and Commerce Secretary Lutnick controversies, requires location verification on exported chips, higher penalties, allied coordination on chipmaking equipment, congressional notice for certain China sales, and a ban on Nvidia’s advanced Blackwell chips to China. China has threatened retaliation including possible rare-earth restrictions.",
+        "why": "Chip policy is now a product-availability variable. Design and hardware teams planning AI features on specific silicon need export-law literacy the way they once needed App Store guideline literacy.",
+        "hook": "He won’t sign it. He’ll let it become law anyway.",
+        "teach": "Update your 2027 hardware/AI dependency map with a single column: “export-constrained?” For each model or chip assumption, name a fallback SKU or cloud region. Bring the map to the next exec roadmap review — not as geopolitics theatre, as ship-risk.",
+        "signal": "Pocket-veto-adjacent theatre lets the White House protest while the tighter regime lands. Supply-chain UX — tracking, attestation, customer messaging when SKUs vanish — becomes a design problem for anyone selling AI hardware or on-device models internationally."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "28 Dec 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "hed": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "fact": "The Guardian reports Singapore charged cloud firm Megaspeed under proceeds-of-crime law over an alleged illegal transfer of 576 servers with Nvidia chips — including 512 Dell H800 servers worth $142.8m and 64 Asustek H800 servers worth $19.04m — in conspiracy with Aperia International to Superphi between January and May 2024, per court documents seen by Reuters. Five individuals and seven companies were charged; next hearing is 22 February. The case intensifies scrutiny after reporting that a former Megaspeed executive, Alice Huang, whom US intelligence officials suspect may be a Chinese spy, had an affair with Nvidia CEO Jensen Huang (no relation). Allegations remain before the courts; Megaspeed’s lawyer declined to comment.",
+        "why": "Export-control enforcement is moving from policy speeches into charging documents with dollar figures. For design orgs inside chip and cloud vendors, “know your customer” is becoming a workflow with UI — attestation, end-use declarations, anomaly flags — not a PDF.",
+        "hook": "576 servers. $162 million. Charges in under five minutes of court time.",
+        "teach": "If your company sells or brokers accelerated compute, sketch the customer-attestation flow a designer would build: who declares end use, what evidence is attached, what happens when a transfer looks like the Singapore fact pattern. Table it with compliance before marketing ships another “easy cloud GPU” landing page.",
+        "signal": "The personal-scandal overlay will dominate headlines; the durable industry change is multilateral charging. Singapore going first creates a template other hubs can copy — which means diversion risk will be priced into every grey-market GPU narrative designers hear from growth teams."
+      },
+      {
+        "pub": "WIRED",
+        "date": "28 Dec 2026",
+        "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+        "hed": "The Most Dangerous People on the Internet in 2026",
+        "fact": "WIRED’s annual list highlights figures and forces that shaped online harm in 2026, including OpenAI’s Sam Altman and Anthropic’s Dario Amodei as AI figureheads; “nudifiers,” with Grok cited for around 3 million nonconsensual sexualized images and school deepfake incidents rising from 90 publicly reported cases to 131; looksmaxxing influencers; political operatives; germline gene-editing advocates; and the Ellison family’s expanding control of TikTok US data/algorithm stake, CBS/CNN via Skydance, and a federal personnel-system contract after an Oracle-related breach affecting nearly 20 million people per one state AG. Figures and characterisations are WIRED’s editorial framing.",
+        "why": "Year-end danger lists are crude — and useful — because they name where product decisions concentrated harm: nonconsensual image tools, adolescent body optimisation funnels, and media/data consolidation. Those are designable systems, not weather.",
+        "hook": "The danger list opens with AI CEOs and closes with who owns the feed.",
+        "teach": "Run a one-hour red-team on your product against WIRED’s nudify and teen-harm patterns: can outputs sexualize a photo, can minors reach optimisation content without friction, can abuse reports reverse an action in under a day? File every “yes” as a P0 with an owner.",
+        "signal": "Pairing AI CEOs with nudify ecosystems on one list collapses the industry’s preferred separation between “frontier research” and “abuse apps.” Platform designers who only moderate after viral incidents are accepting the 131-school deepfake trendline as a cost of distribution."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "27 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+        "hed": "Vodafone says cyberattack affected ‘limited information about some customers’",
+        "fact": "TechCrunch, citing The Guardian, reports Vodafone said a 22 December cyberattack let an unauthorised party access “limited information about some customers,” affecting fewer than 25,000 people on the UK’s largest mobile network. Vodafone says it notified affected customers, law enforcement and regulators, and has detected no further suspicious activity. TechCrunch notes the UK’s broader wave of AI-driven cyberattacks and the Asia-Pacific holiday surge.",
+        "why": "Carrier breaches are identity-adjacent: phone numbers are still the recovery key for half the consumer internet. “Limited information” copy is a UX problem — users cannot act on vagueness.",
+        "hook": "Fewer than 25,000. Still enough to reset your bank login.",
+        "teach": "Rewrite your breach-notification template so “limited information” always expands into an exact field list, a recommended user action, and a link that is not a generic homepage. Test the email on a phone lock screen preview for panic readability.",
+        "signal": "Holiday-week carrier incidents sit beside the Asia-Pacific surge for a reason: attackers time human downtime. Products that still staff security communications like a 9-to-5 blog rotate are designing for the attacker’s calendar."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "26 Dec 2026",
+        "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+        "hed": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+        "fact": "The Guardian reports fashion and beauty brands shifting spend toward women 50+, citing creators such as Julie Hawkins (66, ~10k followers) now working with L’Oréal, Laneige and Living Proof; Rachel Peru (56, ~45k) seeing long-term collaborations with as many as 15 brands a year; Mogzee_M (62, 1.1m); embracingfifty’s Valerie Mackay (61, 960k); and Pia Grace (60+, 160k). PR founder Helen Bruce says opportunities for older female influencers can outstrip supply. Tracey McAlpine of FightingFifty warns AI-generated “perfect 70-year-old” influencers risk resetting unrealistic benchmarks just as real older women gained ground.",
+        "why": "Representation caught up to spending power — and generative avatars are already trying to claw it back. Product and brand designers who still default to 22-year-old stock are misreading both the market and the next authenticity fight.",
+        "hook": "The lucrative demo was always there. Brands just stopped only casting youth.",
+        "teach": "Audit the last five pieces of marketing or in-product imagery you shipped. If nobody 50+ appears as a primary subject, replace one asset this week with a real older creator brief — and ban AI “age-perfect” stand-ins from that test.",
+        "signal": "McAlpine’s AI warning is the sequel to every beauty filter fight: once synthetic elders outperform real ones on polish, platforms will have to label age authenticity the way they half-heartedly label AI images. Design systems without an age-representation standard will quietly inherit the fake benchmark."
+      }
+    ]
+  }
+}
