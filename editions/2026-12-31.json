@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-31",
+  "label": "Thursday, 31 December 2026",
+  "beats": {
+    "ai": [
+      {
+        "pub": "The Guardian",
+        "date": "31 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+        "hed": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+        "fact": "The Guardian reports that Google’s FTC settlement over Gemini for schools and children under 13 — described as the largest COPPA settlement to date, at $1 billion — followed a complaint filed 16 December that quotes internal communications calling parental and school consent a “speed bump” to user acquisition. The FTC alleged Google turned Gemini on by default for education accounts after low voluntary uptake: when Gemini was later off by default for child-supervised accounts, it remained off for 99% of those accounts by May 2026, and student Gemini use earlier topped out at about 16,000 against roughly 170 million Workspace for Education users. The settlement also forced Google to offer schools a Search experience without Gemini after districts revolted at an opt-out that removed Search entirely. Google disputes the FTC’s characterisation of its safety processes.",
+        "why": "Default-on AI in education is not a feature launch — it is a consent redesign that treats the people least able to refuse as the growth channel. Designers shipping “helpful” assistants into captive contexts now have a public ledger of what regulators call steamrolling.",
+        "hook": "Consent was the speed bump. The fine was a billion dollars.",
+        "teach": "Audit every AI surface that ships to minors, students or supervised accounts: is it on by default, can a guardian refuse without losing a core product, and can you prove the opt-in rate if the default flips off? Put those three answers in the launch checklist before anyone cites “adoption.”",
+        "signal": "The 99% off-by-default figure is the quiet indictment of every AI growth deck that confuses captive activation with demand. When the only way to hit the curve is to remove the refuse button — or hold Search hostage — the product problem was never discovery; it was legitimacy."
+      },
+      {
+        "pub": "Wired",
+        "date": "31 Dec 2026",
+        "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+        "hed": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+        "fact": "Wired republishes a Conversation essay by nursing professor and former ICU nurse arguing that AI medical scribes — already common in doctor visits since emerging in 2023 — are now being tested for bedside nursing on hospital smartphones. The piece warns that a single “yes” to recording can blur across later check-ins with family, roommates and other staff in the room, and that hospital nursing captures many overlapping conversations rather than one clinic visit summary. First-person analysis and reported hospital testing, not a controlled clinical trial.",
+        "why": "Ambient documentation UX was designed for a quiet exam room. At the bedside it becomes continuous environmental capture — and consent UI that treats permission as a one-shot toggle fails the social reality of a shared hospital room.",
+        "hook": "You consented once. The phone kept listening through visiting hours.",
+        "teach": "If you design any ambient capture or “AI notes” flow, require a visible recording state, a time-bounded consent that re-prompts when new people enter the session, and a patient-readable transcript review before chart commit — then usability-test it with a clinician who is not on your payroll.",
+        "signal": "The shift from clinic scribe to nurse-phone scribe is how ambient AI leaves the appointment and enters the ward. Products that inherit clinical trust without redesigning consent for multi-party, multi-hour contexts will discover that “ambient” was always a euphemism for surveillance with better copy."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "31 Dec 2026",
+        "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
+        "hed": "2026 was the year AI plagiarism became a real problem in art and design",
+        "fact": "Creative Bloq’s year-end piece argues AI-enabled copycat covers, likeness theft and brand clones defined 2026 for working creatives, spotlighting a viral case in which a self-published novel appeared on Amazon and Barnes & Noble with a cover “uncannily similar” to Kailey Whitman’s art for Stephanie Garber’s A Curse of True Love — down to tagline — and noting the book remained listed after the author’s social profiles were deleted amid backlash. The piece also cites Vaseline (Unilever) facing accusations of copying an artist’s work in an AI-generated social advert among its “worst AI slop” contenders. Reporting of public complaints and platform listings, not a court finding of infringement.",
+        "why": "Marketplace enforcement still lags the generation loop. When a near-clone can ship to Amazon while the original illustrator is still refreshing the listing, “AI plagiarism” stops being a discourse topic and becomes a fulfillment bug.",
+        "hook": "Same cover, new ISBN, still for sale.",
+        "teach": "For any brand or publishing workflow that touches covers, campaigns or product imagery, add a pre-publish reverse-image and style-match pass against your own catalogue and known contractor work — and write the takedown SLA you expect from retailers before the next campaign uses generative fill.",
+        "signal": "The interesting failure is not that clones exist; it is that retail discovery UX still cannot distinguish homage from machine-assisted theft at listing time. Until storefronts treat visual provenance as a first-class SKU field, designers will keep winning arguments on Twitter and losing shelf space."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "30 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "hed": "How to get the AI pop-ups in your Google Docs to go away",
+        "fact": "TechCrunch’s Amanda Silberling documents how to dismiss Google Docs’ “write with Gemini” bottom bar (Gemini menu → bottom bar preferences) and how the broader Workspace “smart features” kill-switch lives inside Gmail settings under “Manage Workspace smart feature settings,” not in Docs itself. She also notes a Chrome extension, Bye Bye Gemini, that hides AI chrome across Search, Gmail, YouTube, Drive and more. First-person product walkthrough.",
+        "why": "When turning off the assistant requires leaving the app where it appears, the opt-out is a scavenger hunt by design. That is a documentation problem pretending to be user preference.",
+        "hook": "To silence Docs, open Gmail. Obviously.",
+        "teach": "Map every AI affordance you ship to a single settings destination that is reachable from the surface that shows the affordance. If the kill-switch lives in another product, treat that as a P0 IA bug and ship an in-context deep link this sprint.",
+        "signal": "How-to articles that exist only because the refuse path is illegible are free usability tests published by journalists. The teams that treat them as SEO rather than as severity-one findings will keep discovering that “smart features” became a synonym for dark patterns."
+      },
+      {
+        "pub": "CNBC",
+        "date": "30 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "hed": "Google says the Gemini hack was material. It hasn’t said why",
+        "fact": "CNBC reports Alphabet filed an SEC Form 8-K Item 1.05 disclosing a Christmas-holiday breach in which a hacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon via a vulnerability involving an employee credential in an isolated cloud testing environment. The company said products were functioning normally and did not spell out operational or financial impact; cybersecurity disclosure experts told CNBC the “material” designation may reflect IP and reputation risk more than immediate dollar loss. Alphabet went the formal SEC route rather than only a blog post.",
+        "why": "Model-weight theft is becoming a disclosure UX problem: what must investors know when the damage is latent? Design and security teams that only plan customer-facing incident banners are missing the regulatory audience.",
+        "hook": "Material to the SEC. Opaque to everyone else.",
+        "teach": "Draft a dual-audience incident template this week: one customer page that names systems affected and what users should do, and one investor/regulator appendix that states why the event is material even when uptime looks fine. Rehearse both with legal before the next red-team report lands.",
+        "signal": "Filing Item 1.05 without naming the dollar harm is Alphabet admitting that frontier-model IP can be material while still looking “green” on status pages. Expect more breaches where the dashboard says healthy and the 8-K says otherwise — a split-screen trust problem product orgs are not staffed for."
+      },
+      {
+        "pub": "Engadget",
+        "date": "30 Dec 2026",
+        "flag": "Reported, not confirmed",
+        "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+        "hed": "SpaceX reportedly used Anthropic's AI models to train Grok",
+        "fact": "Engadget relays a New York Times report that SpaceX spent more than a year using Anthropic’s Claude outputs to improve Grok via distillation, with more than a dozen current and former employees describing repeated cutoffs and workarounds; relations briefly improved around an April compute arrangement tied to Colossus 1, then Claude access was revoked again in November after Anthropic leadership allegedly complained. The Times report says projects involving hundreds of workers were shut down, with some uploading Claude answers “directly into Grok.” Anthropic did not immediately respond to Engadget. Single-outlet reporting based on unnamed sources.",
+        "why": "Competitive AI is now a terms-of-service drama with compute barter as the plot twist. Product teams that assume “API access” equals durable capability are building on a handshake that can vanish overnight.",
+        "hook": "Train on the rival. Lose the login. Repeat.",
+        "teach": "Inventory every production or eval pipeline that depends on a competitor’s model API. For each, write the replacement plan and quality bar you would need within 14 days of a ban — and stop treating distillation of a vendor you do not control as a roadmap item.",
+        "signal": "Distillation wars between labs make clear that the scarce asset is not another chat UI — it is reliable access to someone else’s frontier. Design orgs still debating prompt chrome are downstream of a supply chain that can be cut by a ToS email."
+      }
+    ],
+    "ux": [
+      {
+        "pub": "Wired",
+        "date": "31 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+        "hed": "The QR Code Backlash Is Back",
+        "fact": "Wired reports a November viral rant against restaurant QR menus reignited post-pandemic frustration, with cybersecurity adviser Jake Moore arguing many QR menus are built to “grab as much data as possible,” and marketing professor David DeFranza noting a static PDF menu differs sharply from web ordering platforms that observe, record and often track behaviour across sessions. The piece says businesses favour QR for printing cost, live price updates and staff time — while privacy policies remain the place users are told to look. Reporting and expert commentary, not a new survey dataset.",
+        "why": "The QR code stopped being a convenience glyph and became a distrust glyph. Hospitality UX that routes every diner through a tracked webview is relearning that a laminated menu was also a privacy feature.",
+        "hook": "I came to eat, not open a session cookie.",
+        "teach": "If your venue or client still uses QR-only menus, ship a dual path this week: a static PDF/no-login menu code beside any ordering webview, and a one-line table card stating what is collected when someone orders digitally.",
+        "signal": "Backlash is not nostalgia for paper — it is pattern recognition that “contactless” quietly became surveillance infrastructure. Expect more categories where the offline artefact returns as a premium trust signal, not a cost centre."
+      },
+      {
+        "pub": "Engadget",
+        "date": "31 Dec 2026",
+        "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+        "hed": "Every browser has to add this privacy switch in 2027",
+        "fact": "Engadget reports California’s Opt Me Out Act (SB 566) requires browsers to include a native setting that sends an opt-out preference for the sale or sharing of personal information, replacing buried extensions and site-by-site refusals. Chrome, Safari, Firefox and Edge have already added the toggle; Brave and DuckDuckGo turn it on by default. The EFF’s Privacy Badger is cited as a stopgap where the native switch is missing.",
+        "why": "Privacy preference finally moves into browser chrome — the one place users already believe settings live. That collapses a thousand “Do Not Sell” scavenger hunts into a single control, which is exactly what dark-patterned CMP banners were designed to prevent.",
+        "hook": "One switch. Every browser. California made it law.",
+        "teach": "Verify your product respects Global Privacy Control / browser opt-out signals end-to-end this week, not only a custom cookie modal. If your CMP ignores the browser signal, file it as a compliance bug, not a backlog nicety.",
+        "signal": "When the refuse control lives in the browser, sites lose the ability to redesign consent as a maze. The next battleground is whether publishers honour the signal silently or invent new friction — watch who ships “are you sure” after the OS already said no."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "31 Dec 2026",
+        "url": "https://www.creativebloq.com/news/somehow-instagrams-found-yet-another-way-to-upset-artists/",
+        "hed": "Somehow, Instagram's found yet another way to upset artists",
+        "fact": "Creative Bloq reports Instagram’s menu now surfaces AI-generated “About this Post/Reel” summaries that can misread symbolism, mistake a photo of an ant for a tattoo, invent fictional animals despite scientific names in captions, and auto-link third-party “sources” that artists say include rival businesses or AI image generators. There is currently no opt-out and no way for creators to edit or remove linked sources — only report bad sources. Meta’s summaries appear aimed at keeping users in-app and feeding recommendation/search understanding.",
+        "why": "The platform is inserting an unasked critic between the artist and the audience. Interpretation used to be the viewer’s job; now it is a model’s caption with ads attached.",
+        "hook": "Your tattoo is an ant. The AI is sure.",
+        "teach": "If you publish creative work on Meta surfaces, screenshot the AI summary on your top posts this week, log factual errors, and route them through report-plus-legal so you have a paper trail. For client work, add “platform AI description accuracy” to the post-publish QA checklist.",
+        "signal": "Authoritative machine readings of art are a soft replacement of critical thinking with engagement infrastructure. When creators cannot edit the machine’s gloss, the feed is no longer a gallery — it is a closed captioning system owned by the distributor."
+      },
+      {
+        "pub": "Creative Bloq",
+        "date": "30 Dec 2026",
+        "url": "https://www.creativebloq.com/news/the-best-designs-i-saw-this-year-werent-on-screens-and-we-can-all-learn-something-from-that",
+        "hed": "The best designs I saw this year weren’t on screens... and we can all learn something from that",
+        "fact": "Creative Bloq’s Joe Foley writes that the work that stuck with him in 2026 was encountered in person — among them De’Longhi’s Milan Design Week “world’s smallest coffee shops”: five working machines disguised as miniature city buildings by model-maker Simon Weisse (known for Wes Anderson’s Grand Budapest Hotel) — plus objects and places in Ibiza, Ostend and Reggio Emilia. First-person critic’s essay, not a ranked industry survey.",
+        "why": "Screen culture trains designers to judge craft through thumbnails. Physical scale, material and surprise still deliver the memorable hit — which is a reminder when every brief defaults to a Figma file.",
+        "hook": "The year’s best UI was a coffee machine in Milan.",
+        "teach": "Schedule one non-screen reference trip for your next project — a shop fit-out, packaging aisle or exhibition — and force the critique to name three qualities (material, scale, surprise) you cannot screenshot. Bring those words into the first design review.",
+        "signal": "Year-end essays that cannot remember a single digital piece are not anti-tech nostalgia; they are evidence that infinite scroll flattened emotional resolution. Brands still investing only in feed-native craft will keep winning impressions and losing memory."
+      },
+      {
+        "pub": "The Verge",
+        "date": "30 Dec 2026",
+        "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+        "hed": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+        "fact": "The Verge reports Snapchat will implement a 90-minute daily time limit for teens, nighttime restrictions, non-personalized feed options, quieter school-hour notifications, autoplay controls, take-a-break reminders and stronger age assurance as part of a child-safety settlement with US states. Snap will pay $350 million to 39 states and territories, potentially rising to $500 million if more join. The 90-minute cap excludes long-form video over 22 minutes, messaging, Snap Map location viewing/sharing and settings. Meta previously settled with a two-hour cross-app limit and a much larger payout structure.",
+        "why": "Teen safety UX is being specified in settlement PDFs: clocks, feed modes and what is exempt from the clock. Product designers should read the carve-outs as carefully as the headline limit.",
+        "hook": "Ninety minutes — unless it is a long video, a chat or a map.",
+        "teach": "If you ship any under-18 experience, draft an eligibility-and-limits matrix that lists what counts toward time caps and what does not, then pressure-test whether those exemptions recreate the addictive loop the cap was meant to break.",
+        "signal": "Settlement-driven time limits are becoming the industry standard the App Store never wrote. The strategic fight moves to exemptions and age-assurance accuracy — because a 90-minute cap with a messaging loophole is still a product designed to keep the session alive."
+      },
+      {
+        "pub": "Nielsen Norman Group",
+        "date": "30 Dec 2026",
+        "url": "https://www.nngroup.com/videos/5-qualities-designers-need-in-age-of-ai/",
+        "hed": "5 Qualities Designers Need in the Age of AI",
+        "fact": "Nielsen Norman Group published a five-minute video by Tony Alicea outlining five qualities designers need as AI reshapes the craft, organised as the acronym SUITS: substance-oriented, user-oriented, intent-oriented, tool-agnostic and self-authoring. NN/g summary page dated 30 December 2026.",
+        "why": "While vendors sell prompt fluency as the skill, NN/g is naming judgment qualities that survive model churn. That is a useful counterweight to tool-training theatre in design orgs.",
+        "hook": "SUITS: substance, users, intent, tools optional, authorship required.",
+        "teach": "Rewrite your team’s AI upskilling goals as SUITS behaviours: one exercise that forces a substance brief before tool choice, one that states user intent without naming a model, and one deliverable that must remain editable without the generator.",
+        "signal": "“Tool-agnostic” and “self-authoring” are polite ways of saying the market will keep swapping models and the designer who cannot work without one becomes interchangeable with it. Hiring screens that only test Midjourney fluency are already obsolete."
+      }
+    ],
+    "product": [
+      {
+        "pub": "Engadget",
+        "date": "31 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
+        "hed": "Google picked the wrong year to try premium laptops again",
+        "fact": "Engadget argues Google’s 2026 Googlebook push — Android on laptops meant to unify ChromeOS and Android — launched into a bad market: Acer’s Googlebook 14 started at $900 and peers ran $1,000–$1,299, matching MacBook Air pricing while Apple’s $599 MacBook Neo had already undercut the category months earlier. The review cites persistent sync and Chrome tab-group friction between Googlebook and Mac, plus a phone-laptop continuity pitch that felt half-baked at launch despite aggressive software updates since.",
+        "why": "Platform unification is a product story sold as hardware. When the cheapest SKU still costs Air money and basic browser state will not round-trip, the OS thesis dies in daily use.",
+        "hook": "$900 to learn Chrome tabs still do not sync.",
+        "teach": "Before green-lighting a “companion laptop” narrative, list the five continuity tasks users actually need (tabs, files, messages, auth, clipboard) and kill the launch if any fail a cross-device round-trip test on day one.",
+        "signal": "Googlebooks show the cost of shipping a strategic platform story into a year when Apple already occupied “good enough cheap laptop.” Spec sheets cannot rescue a continuity demo that loses to a USB-C cable and a MacBook Neo."
+      },
+      {
+        "pub": "The Verge",
+        "date": "30 Dec 2026",
+        "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+        "hed": "Trump signs ban on prediction market gambling involving war and death",
+        "fact": "The Verge reports the White House announced the president signed the Death Bets Act (S.4035), widening bans on what CFTC-registered prediction markets such as Kalshi and Polymarket can list — including contracts “reasonably expected to resolve principally based on a death of an individual.” The piece notes recent controversy around well-timed Polymarket wagers and a CFTC report that sports wagers and parlays made up about 86% of prediction-market volume through September. Cosponsors have also introduced a broader bill to ban sports and casino-style contracts.",
+        "why": "Prediction-market UX has been living in a grey zone between finance chrome and casino mechanics. Codifying death and war as off-limits forces product teams to redesign what “event contract” even means.",
+        "hook": "You can still bet on sports. You cannot bet on a body.",
+        "teach": "If you design any markets, forecasting or “odds” UI, add an explicit prohibited-resolution checklist (death, war, terrorism, assassination) to listing review and surface it in the creator flow before legal has to scrape it off the homepage.",
+        "signal": "Legislators are writing the ontology of allowable futures. The 86% sports volume figure tells you the industry already pivoted to gambling packaging — Death Bets is the conscience clause after the product-market fit arrived."
+      },
+      {
+        "pub": "Engadget",
+        "date": "30 Dec 2026",
+        "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+        "hed": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+        "fact": "Engadget previews Samsung’s 2027 Odyssey gaming lineup ahead of CES: the Odyssey OLED G8 offers 32-inch modes at 4K/360Hz, 1440p/520Hz and 1080p/680Hz; the OLED G9 is a 49-inch 32:9 Penta Tandem QD-OLED with 5,120×1,440 at 360Hz or 2,560×720 at 720Hz; Razer-collaboration 45-inch G9 variants and a 57-inch Dual UHD LCD ultrawide at up to 360Hz are also planned. FreeSync Premium Pro certification is in progress; OLED G-Sync Compatible badges are targeted.",
+        "why": "Displays are becoming mode-switchers more than fixed panels. The design problem moves from “what resolution” to “which compromise profile is the default when the user sits down.”",
+        "hook": "One panel. Three refresh personalities. Zero excuse for a muddy default.",
+        "teach": "If you design for large ultrawides or dual-mode displays, specify typography, HUD scale and safe margins per resolution mode — not just for native 4K — and test the 1080p/high-Hz profile users will actually pick for competitive play.",
+        "signal": "TV-sized monitors with mode menus are the hardware version of responsive design: the same surface claims multiple identities. Software that assumes a single logical resolution will look broken on the very screens enthusiasts buy to feel cutting-edge."
+      },
+      {
+        "pub": "9to5Mac",
+        "date": "30 Dec 2026",
+        "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+        "hed": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+        "fact": "9to5Mac reports 37signals confirmed an attacker accessed details from about 76,000 accounts across Basecamp, HEY, Fizzy and older products after an internal key was mistakenly published in public code for over a year. Exposed data included names, emails, plan info and, for some accounts, invoice history, billing address and card brand/last four/expiry — not passwords or full card numbers. Logs go back about a month; the company says it found no evidence of earlier use but cannot rule it out.",
+        "why": "A year-public key is a process failure dressed as an incident. Collaboration tools that preach simplicity still need secret hygiene that matches the trust customers place in “we don’t sell your data.”",
+        "hook": "The key was public for a year. The apology arrived in a day.",
+        "teach": "Run a secret-scan across every public repo and CI log your team owns this week; rotate anything that ever lived in a commit, and add a pre-commit / CI gate so a Basecamp-scale “oops” cannot sit unnoticed for twelve months.",
+        "signal": "Smaller trusted vendors are not exempt from commodity credential leaks — and customers will judge them harder because the brand promise was care. Expect more “we don’t have your passwords” letters that still include enough billing metadata to make phishing trivial."
+      },
+      {
+        "pub": "The Verge",
+        "date": "30 Dec 2026",
+        "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+        "hed": "The EPA won’t pull the plug on its online archive just yet",
+        "fact": "The Verge reports the EPA is postponing a planned 31 December shutdown of its searchable web archive of tens of thousands of historical records after opposition from health and environmental groups. The agency says the archive remains available while under review, but will immediately cut about 30,000 press-release pages said to exist elsewhere; it did not give a new full sunset date. Former EPA workers warned sunsetting would undermine credibility and public trust.",
+        "why": "Information architecture is civic infrastructure. Pulling a 30-year search index mid-administration fight is a UX decision with democratic consequences — delay is the least-bad acknowledgement of that.",
+        "hook": "The delete date slipped. The trust debt did not.",
+        "teach": "If you maintain any public docs, changelogs or policy archives, publish a retention and sunset policy that requires a mirrored export and a redirect map before anything older than five years can be removed.",
+        "signal": "Governments testing how quietly they can retire searchable history are stress-testing the same pattern enterprise knowledge bases use for “decluttering.” Designers who treat archives as cost centres are volunteering to make accountability harder."
+      },
+      {
+        "pub": "9to5Mac",
+        "date": "29 Dec 2026",
+        "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+        "hed": "Apple rolls out age confirmation for new Apple Accounts in California",
+        "fact": "9to5Mac reports Apple’s California age-assurance changes took effect for new Apple Accounts created in California on or after 29 December 2026, ahead of a 1 January 2027 state law. Adults must confirm they are 18+ to download 18+ apps; under-18s need an adult-confirmed birthday at account creation and Family Sharing to get 18+ apps; under-13s require a parent-managed Child Account. Age range is always shared with developers who request it for legal compliance, with no off switch.",
+        "why": "Age gates are moving from optional App Store prompts into account creation itself. That rewrites onboarding for an entire state’s worth of new users — and hard-codes developer-visible age ranges.",
+        "hook": "California new accounts now come with a birthday checkpoint.",
+        "teach": "Update your California acquisition funnel diagrams for January: new adult confirm, child account path, and what your app does when Apple shares an age range you did not previously store. Do not invent a second age quiz if the system signal already answers the legal question.",
+        "signal": "“Always shared with developers who ask” makes age a platform API, not a polite form field. Products that used to dodge youth compliance by never asking will inherit the answer anyway — and the liability that comes with acting on it."
+      }
+    ],
+    "industry": [
+      {
+        "pub": "CNBC",
+        "date": "31 Dec 2026",
+        "flag": "Top story",
+        "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+        "hed": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+        "fact": "CNBC reports cryptocurrency theft hit record levels in 2026: DefiLlama tallied $9.06 billion in hack losses versus $2.72 billion the prior year, while Chainalysis estimated more than $10 billion stolen through early December including personal wallets. Chainalysis said attacks on crypto services caused nearly $9 billion and personal wallets just over $1.3 billion. TRM Labs said software-flaw hacks more than quadrupled even as median loss per incident fell to $125,000 from $640,000, with AI tools cited as making smaller targets more attractive.",
+        "why": "Security failures scaled while average cheque size shrank — the signature of automated exploitation. Design and trust teams in fintech should read “smaller median loss” as more victims, not less risk.",
+        "hook": "Ten billion stolen. The median heist got smaller — and more frequent.",
+        "teach": "For any product that holds value or keys, add an AI-assisted threat note to your January risk review: assume scanners find yesterday’s dependency CVE before your sprint board does, and prioritise patch SLAs on internet-facing auth accordingly.",
+        "signal": "Falling median loss plus soaring totals means the industrialisation of crypto crime. The winners will not be brands with prettier wallets — they will be the ones whose recovery UX and cold-path design assume compromise is routine."
+      },
+      {
+        "pub": "Engadget",
+        "date": "31 Dec 2026",
+        "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+        "hed": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+        "fact": "Engadget reports a federal judge in Northern California refused Google, Meta and TikTok’s bid to block a California law — signed by Governor Newsom in September — that prohibits social platforms from offering users under 16 “psychologically exploitative features” that can drive compulsive use, including autoplay videos and personalized recommendations. Judge Edward J. Davila called the companies’ free-speech and Section 230 arguments unpersuasive; the EFF had opposed the law as a privacy and speech risk. Google said it plans to appeal. The law was set to take effect as the New Year began.",
+        "why": "Teen feed design is now a statutory category: autoplay and personalisation are named as exploitative for under-16s. That turns engagement patterns into compliance objects.",
+        "hook": "Autoplay for kids just lost in federal court.",
+        "teach": "Inventory every under-16 path in your product for autoplay, endless personalised ranking and one-tap re-engagement loops. Prototype a California-compliant mode that disables those patterns without hiding the rest of the product behind an age wall you cannot defend.",
+        "signal": "Platforms spent a decade arguing recommendation engines are speech; California is treating them as product mechanics that can be banned for minors. The appeal will be loud, but design orgs should assume “personalized for kids” becomes a regulated verb nationwide."
+      },
+      {
+        "pub": "The Guardian",
+        "date": "31 Dec 2026",
+        "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+        "hed": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+        "fact": "The Guardian’s Adam Popescu profiles Kris Tompkins’s decades of park creation in Patagonia and flags new pressure from politics and AI infrastructure — including reports that OpenAI signed a letter of intent on a $25 billion datacentre in Argentina as President Milei positions the country as a lightly regulated haven with energy and cooling advantages for servers. Feature reporting; the datacentre figure is presented as a signed LOI rather than a completed build.",
+        "why": "AI’s physical footprint is colliding with landscapes that were conserved as public goods. Designers who only meet AI as a Figma plugin are missing the land-use product decision happening upstream.",
+        "hook": "Rewilded parks. Twenty-five billion dollars of servers next door.",
+        "teach": "When your company publishes an AI sustainability or infrastructure page, demand a map: where capacity is planned, whose land and water it uses, and what community benefit is contractual — not a stock photo of a green hillside.",
+        "signal": "The LOI is a reminder that “the cloud” has neighbours. Conservation philanthropy’s multi-decade timelines are being stress-tested by capital that can promise a datacentre faster than a park can hire rangers."
+      },
+      {
+        "pub": "TechCrunch",
+        "date": "30 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+        "hed": "The worst hacks, breaches, and cyberattacks of 2026",
+        "fact": "TechCrunch’s year-end security roundup frames 2026 as the year cyber left the background: AI-accelerated attacks, open-source tooling, technical debt and security layoffs left CISOs “exhausted,” with some leaders expecting attacks to crest in 2027 or later. The piece positions digital conflict as intertwined with wars, government data weaponisation and botnets targeting democratic institutions. Editorial synthesis of the year’s incidents.",
+        "why": "When the annual breech list reads like a geopolitical digest, security UX and incident design become executive literacy — not a specialised team’s private language.",
+        "hook": "The year cybersecurity stopped being someone else’s ticket.",
+        "teach": "Put a one-page “if we are front-page hacked” runbook in your design team’s shared drive: status copy owners, customer FAQ, and which flows to freeze. Rehearse it once in January before the first real pager goes off.",
+        "signal": "Exhausted CISOs plus rising automation is a staffing and interface problem: fewer humans to interpret alerts means products must fail closed with clearer user messaging. Soft, vague incident banners will not survive 2027’s expected crest."
+      },
+      {
+        "pub": "CNBC",
+        "date": "30 Dec 2026",
+        "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+        "hed": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+        "fact": "CNBC reports four 2026 cyber incidents at banks in Singapore, India, Taiwan and Indonesia led to about $20 million in unauthorized transfers before recoveries, including Maybank reimbursing Singapore customers after S$227,000 ($175,000) left 138 accounts, roughly $10 million from Bank of Maharashtra accounts, about $8.6 million from Bank Jambi, and $1.27 million at Taiwan’s Bank SinoPac. A Singapore fintech chair warned consumers may face tighter transfer limits and more abrupt service suspensions in 2027. Maybank did not say whether AI played a role.",
+        "why": "Banking UX in 2027 may get slower on purpose. Friction that product teams spent years removing is returning as a security control — and customers will experience it as broken design unless it is explained.",
+        "hook": "Twenty million moved without permission. Limits are the new feature.",
+        "teach": "Prototype the “elevated risk mode” UI now: temporary lower send limits, delayed transfers, and plain-language reasons. Test comprehension with customers who are not security-literate before compliance forces a silent throttle.",
+        "signal": "Unauthorized-transfer clusters across Asia are a preview of global retail banking: speed was the differentiator, now controllable speed is. Designers who only optimise time-to-send will be blamed when risk engines slam the brakes without a narrative."
+      },
+      {
+        "pub": "Engadget",
+        "date": "31 Dec 2026",
+        "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+        "hed": "US lists which cybersecurity standards are most at risk from AI cracking",
+        "fact": "Engadget reports the NSA followed December guidance from NSA and CISA on AI risks to cryptographic standards by urging faster migration to post-quantum cryptography and publishing which standards are at highest risk of being cracked by AI; NIST posted a deprecation timeline. Unnamed US officials told Reuters the update was a roadmap for less-resourced organisations, not a panic signal, while the Financial Times cited concern about critical infrastructure still using vulnerable standards.",
+        "why": "Encryption migration just became an explicit AI story, not only a quantum one. Product roadmaps that treated PQC as a 2030 problem are being told the clock moved.",
+        "hook": "Frontier models vs yesterday’s crypto. NIST brought a calendar.",
+        "teach": "Ask your platform or security partner which algorithms your product still depends on that appear on the NSA/NIST risk or deprecation lists, and schedule the upgrade work in Q1 rather than parking it behind “quantum someday.”",
+        "signal": "Pairing AI cracking risk with PQC urgency collapses two future threats into one migration programme. Organisations that wait for a cinematic quantum breakthrough will discover the boring algorithms failed first — under automated attack, not sci-fi."
+      }
+    ]
+  }
+}
